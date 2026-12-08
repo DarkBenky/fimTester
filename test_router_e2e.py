@@ -225,7 +225,8 @@ def main() -> int:
                 records += [json.loads(line) for line in handle if line.strip()]
         infill = [row for row in records if row.get("path") == "/infill"]
         reasons = [row.get("reason") for row in infill]
-        check("infill is logged as infill", "infill" in reasons, str(reasons))
+        check("infill is logged with its model",
+              any(str(r).startswith("infill") and r != "infill-drop" for r in reasons), str(reasons))
         check("refused infill is logged as local-off", "local-off" in reasons, str(reasons))
         check("every record keeps a reason", all(row.get("reason") for row in records), str(reasons))
         busy = [row for row in records if row.get("reason") == "qwen4-busy"]

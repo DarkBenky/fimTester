@@ -94,6 +94,20 @@ def test_extract_code() -> None:
     check("unterminated fence still parses", r.extractCode("```python\nx = 1", "") == "x = 1")
 
 
+def test_merge_prompt_line() -> None:
+    request = {"input_prefix": "import numpy as np\n\n", "prompt": "def fibonaci(",
+               "input_suffix": ")\n\n"}
+    merged = r.parse_json(r.mergePromptLine(b"{}", request))
+    check("prompt folded into the prefix",
+          merged["input_prefix"] == "import numpy as np\n\ndef fibonaci(",
+          merged["input_prefix"][:40])
+    check("prompt cleared", merged["prompt"] == "")
+    check("suffix untouched", merged["input_suffix"] == ")\n\n")
+    body = b'{"input_prefix": "x", "prompt": ""}'
+    check("empty prompt keeps the body", r.mergePromptLine(body, r.parse_json(body)) == body)
+    check("garbage request keeps the body", r.mergePromptLine(body, None) == body)
+
+
 def test_local_toggle() -> None:
     original = (r.CONTROL_PATH, r.SYSTEMCTL, r.BIG_PORT, r.QWEN4_BIG_PORT, r.QWEN4_SMALL_PORT)
     directory = tempfile.mkdtemp()
@@ -145,6 +159,7 @@ def main() -> int:
     test_infill_messages()
     test_infill_payload()
     test_strip_fence()
+    test_merge_prompt_line()
     test_extract_code()
     test_local_toggle()
     test_qwen4_slot()

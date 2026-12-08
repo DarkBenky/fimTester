@@ -131,6 +131,8 @@ INFILL_SYSTEM = (
 INFILL_PREFIX_CHARS = max(200, _env_int("ROUTER_INFILL_PREFIX_CHARS", 2500))
 INFILL_SUFFIX_CHARS = max(200, _env_int("ROUTER_INFILL_SUFFIX_CHARS", 1200))
 INFILL_MAX_TOKENS = max(16, _env_int("ROUTER_INFILL_MAX_TOKENS", 160))
+# Ornith answers FIM in ~0.9 s median; past this it is not a keystroke any more
+INFILL_ORNITH_TIMEOUT_S = max(2.0, _env_float("ROUTER_INFILL_ORNITH_TIMEOUT_S", 8.0))
 # off by default: reasoning in a keystroke path costs seconds and buys nothing on
 # a completion. The switch exists so the same code path can be measured with it on.
 INFILL_THINKING = os.environ.get("ROUTER_INFILL_THINKING", "0").strip().lower() in {"1", "true", "yes"}
@@ -430,6 +432,24 @@ def forceModel(body: bytes, model: str) -> bytes:
         return body
     payload["model"] = model
     return json.dumps(payload).encode("utf-8")
+
+
+def mergePromptLine(body: bytes, request_obj: Any) -> bytes:
+    """Fold the typed line into input_prefix for the 8031 proxy.
+
+    llama.vscode splits the text before the cursor into input_prefix (finished
+    lines) and prompt (the line being typed). The proxy reads only input_prefix,
+    so without this Ornith is asked to complete an empty line.
+    """
+    if not isinstance(request_obj, dict):
+        return body
+    prompt = request_obj.get("prompt")
+    if not prompt:
+        return body
+    merged = dict(request_obj)
+    merged["input_prefix"] = str(merged.get("input_prefix") or "") + str(prompt)
+    merged["prompt"] = ""
+    return json.dumps(merged).encode("utf-8")
 
 
 def callSignature(call: dict) -> tuple[str, str]:
@@ -1302,28 +1322,59 @@ class Handler(BaseHTTPRequestHandler):
         self.respond(status, raw, {"content-type": "application/json"})
         return status
 
+    def ornith_infill(self, path: str, body: bytes, headers: dict[str, str],
+                      capture: StreamCapture) -> tuple[int, bytes]:
+        """Buffered /infill attempt on Ornith.
+
+        The answer is read before it is sent so a failure can still fall through
+        to qwen4; relay_local streams and cannot be retried once it answered.
+        """
+        connection = http.client.HTTPConnection(HOST, FIM_PORT, timeout=INFILL_ORNITH_TIMEOUT_S)
+        try:
+            connection.request("POST", path, body=body or None, headers=headers)
+            response = connection.getresponse()
+            raw = response.read()
+            status = response.status
+        finally:
+            connection.close()
+        if status == 200:
+            capture.feed_response(raw)
+            self.respond(status, raw, {"content-type": "application/json"})
+        return status, raw
+
     def relay_infill(self, upstream_path: str, body: bytes, headers: dict[str, str],
                      request_obj: Any, capture: StreamCapture) -> tuple[int, str, int]:
-        """Answer /infill from qwen4, Ornith, or a short queue. (status, reason, wait_ms).
+        """Answer /infill from Ornith, qwen4, or a short queue. (status, reason, wait_ms).
 
-        qwen4 first: 0.65 s median on the 3090 against 8.9 s on the 3060, and both
-        are far better than a dead endpoint. Ornith with its FIM LoRA answers when
-        qwen4 is busy or still loading, so a keystroke never queues behind a chat.
-        Nothing available means waiting INFILL_WAIT_S for a slot and then dropping:
-        an editor retries on the next keystroke, it does not want a stale completion.
+        The order follows placement. With qwen4 on the 3090 the 3060 is free, so
+        Ornith, the better FIM model (judge 5.03 against 2.82), answers first and
+        qwen4 is the fallback. With qwen4 on the 3060 Ornith cannot load next to
+        it, so qwen4 answers and Ornith is only reachable when that engine is
+        absent. Nothing available means waiting INFILL_WAIT_S and then dropping:
+        an editor retries on the next keystroke, it does not want a stale answer.
         """
+        order = ("ornith", "qwen4") if router.mode != "shared" else ("qwen4", "ornith")
+        ornith_body = mergePromptLine(body, request_obj)
         started = time.monotonic()
         deadline = started + INFILL_WAIT_S
+        ornith_attempted = False
         while True:
-            port = router.qwen4_port()
-            if port and router.reserve_qwen4():
-                try:
-                    return self.qwen4_infill(port, request_obj, capture), "infill", 0
-                finally:
-                    router.release_qwen4()
-            if router.probe(FIM_PORT):
-                status = self.relay_local(upstream_path, body, headers, FIM_PORT, capture)
-                return status, "infill-ornith", round((time.monotonic() - started) * 1000)
+            for target in order:
+                if target == "ornith":
+                    if ornith_attempted or not router.probe(FIM_PORT):
+                        continue
+                    ornith_attempted = True
+                    status, _ = self.ornith_infill(upstream_path, ornith_body, headers, capture)
+                    if status == 200:
+                        return 200, "infill-ornith", round((time.monotonic() - started) * 1000)
+                    continue
+                port = router.qwen4_port()
+                if port and router.reserve_qwen4():
+                    try:
+                        reason = "infill-qwen4-fallback" if ornith_attempted else "infill"
+                        return self.qwen4_infill(port, request_obj, capture), reason, 0
+                    finally:
+                        router.release_qwen4()
             if time.monotonic() >= deadline:
                 waited = round((time.monotonic() - started) * 1000)
                 self.respond(503, json.dumps({

@@ -14,9 +14,9 @@ def parse_args(argv):
     parser.add_argument("-samples", "--samples", type=int, default=100)
     parser.add_argument("-config", "--config", required=True)
     parser.add_argument("-seed", "--seed", type=int, default=854)
-    parser.add_argument("-jsonl", "--jsonl", default="results.jsonl")
-    parser.add_argument("-csv", "--csv", default="summary.csv")
-    parser.add_argument("-per-file-csv", "--per-file-csv", default="per_file.csv")
+    parser.add_argument("-jsonl", "--jsonl", default="data/results.jsonl")
+    parser.add_argument("-csv", "--csv", default="data/summary.csv")
+    parser.add_argument("-per-file-csv", "--per-file-csv", default="data/per_file.csv")
     parser.add_argument("-workers", "--workers", type=int, default=4)
     parser.add_argument("-timeout", "--timeout", type=float, default=60)
     parser.add_argument("-span-lines", "--span-lines", type=int, nargs=2, default=[1, 20],

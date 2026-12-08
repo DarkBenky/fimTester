@@ -1,0 +1,12 @@
+[Unit]
+Description=Periodically append new router traces to the Unsloth messages JSONL
+
+[Timer]
+# the router writes continuously, so a short cadence keeps the dataset close to current
+OnBootSec=5min
+OnUnitActiveSec=15min
+# catch up after a shutdown instead of skipping the window
+Persistent=true
+
+[Install]
+WantedBy=timers.target

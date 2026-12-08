@@ -13,14 +13,14 @@ from report import (PER_FILE_FIELDS, SUMMARY_FIELDS, per_file, read_jsonl,
 def parse_args(argv):
     parser = argparse.ArgumentParser(
         description="Rebuild the summary CSVs from a results JSONL, judging unscored rows first with -judge")
-    parser.add_argument("-jsonl", "--jsonl", default="results.jsonl")
-    parser.add_argument("-csv", "--csv", default="summary.csv")
-    parser.add_argument("-per-file-csv", "--per-file-csv", default="per_file.csv")
+    parser.add_argument("-jsonl", "--jsonl", default="data/results.jsonl")
+    parser.add_argument("-csv", "--csv", default="data/summary.csv")
+    parser.add_argument("-per-file-csv", "--per-file-csv", default="data/per_file.csv")
     parser.add_argument("-judge", "--judge", action="store_true",
                         help="score unscored ok rows first, reusing scores already in the judged file")
-    parser.add_argument("-judge-config", "--judge-config", default="judge.config.json")
+    parser.add_argument("-judge-config", "--judge-config", default="data/judge.config.json")
     parser.add_argument("-judged-jsonl", "--judged-jsonl", default=None)
-    parser.add_argument("-judged-csv", "--judged-csv", default="summary_judged.csv")
+    parser.add_argument("-judged-csv", "--judged-csv", default="data/summary_judged.csv")
     parser.add_argument("-workers", "--workers", type=int, default=4)
     return parser.parse_args(argv)
 

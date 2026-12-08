@@ -37,10 +37,10 @@ def parse_args(argv):
     parser.add_argument("-models", "--models", default=None)
     parser.add_argument("-remote-only", "--remote-only", action="store_true",
                         help="skip models whose endpoint is local (localhost / 127.0.0.1)")
-    parser.add_argument("-out-jsonl", "--out-jsonl", default="fim_format_results.jsonl")
-    parser.add_argument("-out-csv", "--out-csv", default="fim_format_summary.csv")
+    parser.add_argument("-out-jsonl", "--out-jsonl", default="data/fim_format_results.jsonl")
+    parser.add_argument("-out-csv", "--out-csv", default="data/fim_format_summary.csv")
     parser.add_argument("-judge", "--judge", action="store_true")
-    parser.add_argument("-judge-config", "--judge-config", default="judge.config.json")
+    parser.add_argument("-judge-config", "--judge-config", default="data/judge.config.json")
     parser.add_argument("-apply", "--apply", action="store_true")
     return parser.parse_args(argv)
 

@@ -1,0 +1,4342 @@
+[
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/glx_context.h",
+  "language": "c",
+  "start_line": 49,
+  "end_line": 51,
+  "start_byte": 1802,
+  "end_byte": 1890,
+  "cut": "lines",
+  "removed_text": "#define GLX_ACCUM_ALPHA_SIZE 17\n#define GLX_SAMPLES 0x186a1\n#define GLX_VISUAL_ID 0x800b"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/wl_init.c",
+  "language": "c",
+  "start_line": 740,
+  "end_line": 741,
+  "start_byte": 25550,
+  "end_byte": 25579,
+  "cut": "lines",
+  "removed_text": "#endif\n#if defined(__linux__)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/render/cpu/font.c",
+  "language": "c",
+  "start_line": 107,
+  "end_line": 109,
+  "start_byte": 2513,
+  "end_byte": 2600,
+  "cut": "lines",
+  "removed_text": "\t\t\tif (fread(rowData, 1, packedBytes, file) != packedBytes) {\n\t\t\t\tvalid = 0;\n\t\t\t\tbreak;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/examples/dos/debug_dos.c",
+  "language": "c",
+  "start_line": 49,
+  "end_line": 50,
+  "start_byte": 1302,
+  "end_byte": 1324,
+  "cut": "lines",
+  "removed_text": "\n    gdb_checkpoint();"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/fsr1/FidelityFX-FSR/sample/src/VK/FSR_Filter.h",
+  "language": "c",
+  "start_line": 21,
+  "end_line": 21,
+  "start_byte": 1194,
+  "end_byte": 1226,
+  "cut": "lines",
+  "removed_text": "#include \"PostProc/PostProcCS.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/machineLearning/tests/torchModel.py",
+  "language": "python",
+  "start_line": 36,
+  "end_line": 48,
+  "start_byte": 916,
+  "end_byte": 1357,
+  "cut": "block",
+  "removed_text": "for images, labels in train_loader:\n        images, labels = images.to(device), labels.to(device)\n\n        optimizer.zero_grad()\n        outputs = model(images)\n        loss = criterion(torch.log(outputs + 1e-8), labels)\n        loss.backward()\n        optimizer.step()\n\n        total_loss += loss.item() * images.size(0)\n        preds = outputs.argmax(dim=1)\n        correct += (preds == labels).sum().item()\n        total += labels.size(0)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/radarScreen/radarScreen.h",
+  "language": "c",
+  "start_line": 402,
+  "end_line": 413,
+  "start_byte": 17690,
+  "end_byte": 18158,
+  "cut": "block",
+  "removed_text": "for (int y = 0; y < targetHeight; y++) {\n\t\t\t\tfor (int x = 0; x < targetWidth; x++) {\n\t\t\t\t\tconst int px = radarUi->ScreenXPos + (int)targets[i].screenX + x;\n\t\t\t\t\tconst int py = radarUi->ScreenYPos + (int)(targets[i].distanceScreenZ * (radarUi->UIHeight - targetHeight)) + y;\n\n\t\t\t\t\tif (px < 0 || px >= radarUi->screenWidth || py < 0 || py >= radarUi->screenHeight) {\n\t\t\t\t\t\tcontinue;\n\t\t\t\t\t}\n\n\t\t\t\t\tradarUi->framebuffer[py * radarUi->screenWidth + px] = uiColor;\n\t\t\t\t}\n\t\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/util/threadPool.h",
+  "language": "c",
+  "start_line": 4,
+  "end_line": 4,
+  "start_byte": 57,
+  "end_byte": 76,
+  "cut": "lines",
+  "removed_text": "#include <stddef.h>"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/osmesa_window.c",
+  "language": "c",
+  "start_line": 213,
+  "end_line": 213,
+  "start_byte": 5448,
+  "end_byte": 5499,
+  "cut": "lines",
+  "removed_text": "void _glfwPlatformWaitEventsTimeout(double timeout)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/small_model.py",
+  "language": "python",
+  "start_line": 22,
+  "end_line": 23,
+  "start_byte": 1040,
+  "end_byte": 1168,
+  "cut": "lines",
+  "removed_text": "  - stateless: exactly one chat completion per call, no history;\n  - the endpoint is the local llama-server that also serves FIM"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/dos/vesa.c",
+  "language": "c",
+  "start_line": 199,
+  "end_line": 200,
+  "start_byte": 5935,
+  "end_byte": 6027,
+  "cut": "block",
+  "removed_text": "if (!((mode_info.bits_per_pixel == 32) || (mode_info.bits_per_pixel == 24)))\n      continue;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/perf.py",
+  "language": "python",
+  "start_line": 68,
+  "end_line": 73,
+  "start_byte": 2565,
+  "end_byte": 2846,
+  "cut": "block",
+  "removed_text": " not collapse_proc.stdout:\n        raise RuntimeError(\n            f\"stackcollapse-perf.pl produced no output.\\n\"\n            f\"returncode={collapse_proc.returncode}\\nstderr={collapse_proc.stderr[:500]}\\n\"\n            f\"perf script lines={script.stdout.count(chr(10))}\"\n        )\n "
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/close_code.h",
+  "language": "c",
+  "start_line": 29,
+  "end_line": 30,
+  "start_byte": 1126,
+  "end_byte": 1147,
+  "cut": "lines",
+  "removed_text": "#undef _begin_code_h\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/tests/test_supervisor_quick_ask.py",
+  "language": "python",
+  "start_line": 81,
+  "end_line": 82,
+  "start_byte": 2647,
+  "end_byte": 2694,
+  "cut": "lines",
+  "removed_text": "\n    def test_removed_chat_keys_rejected(self):"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/linux_joystick.h",
+  "language": "c",
+  "start_line": 58,
+  "end_line": 59,
+  "start_byte": 1876,
+  "end_byte": 1923,
+  "cut": "lines",
+  "removed_text": "    regex_t         regex;\n#endif /*__linux__*/"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/ui/editor/editor.h",
+  "language": "c",
+  "start_line": 433,
+  "end_line": 434,
+  "start_byte": 14379,
+  "end_byte": 14497,
+  "cut": "block",
+  "removed_text": "while (typeLen < (int)sizeof(selected->ObjectPathOrType) && selected->ObjectPathOrType[typeLen] != '\\0')\n\t\t\ttypeLen++;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_mouse.h",
+  "language": "c",
+  "start_line": 51,
+  "end_line": 53,
+  "start_byte": 1549,
+  "end_byte": 1772,
+  "cut": "lines",
+  "removed_text": "    SDL_SYSTEM_CURSOR_CROSSHAIR, /**< Crosshair */\n    SDL_SYSTEM_CURSOR_WAITARROW, /**< Small wait cursor (or Wait if not available) */\n    SDL_SYSTEM_CURSOR_SIZENWSE,  /**< Double arrow pointing northwest and southeast */"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/sound/sound.h",
+  "language": "c",
+  "start_line": 49,
+  "end_line": 60,
+  "start_byte": 1296,
+  "end_byte": 1656,
+  "cut": "block",
+  "removed_text": "if (system->soundCount >= system->soundCapacity) {\n\t\tint newCapacity = system->soundCapacity * 2;\n\n\t\tSoundObject *newSounds = (SoundObject *)realloc(system->sounds, newCapacity * sizeof(SoundObject));\n\t\tif (!newSounds) {\n\t\t\tprintf(\"Failed to reallocate sound array\\n\");\n\t\t\treturn -1;\n\t\t}\n\n\t\tsystem->sounds = newSounds;\n\t\tsystem->soundCapacity = newCapacity;\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_test_crc32.h",
+  "language": "c",
+  "start_line": 61,
+  "end_line": 62,
+  "start_byte": 1739,
+  "end_byte": 1746,
+  "cut": "lines",
+  "removed_text": "#endif\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/gen223/machineLearning/generateKernel.py",
+  "language": "python",
+  "start_line": 1514,
+  "end_line": 1515,
+  "start_byte": 75911,
+  "end_byte": 76046,
+  "cut": "block",
+  "removed_text": "def pixelShuffleKernelName(width, height, channels, upscale):\n    return f\"cnn2dPixelShuffle_w{width}_h{height}_c{channels}_r{upscale}\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_hints.h",
+  "language": "c",
+  "start_line": 384,
+  "end_line": 385,
+  "start_byte": 14542,
+  "end_byte": 14593,
+  "cut": "lines",
+  "removed_text": "#define SDL_HINT_ALLOW_TOPMOST \"SDL_ALLOW_TOPMOST\"\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/s1114/gk_mod.py",
+  "language": "python",
+  "start_line": 798,
+  "end_line": 818,
+  "start_byte": 37641,
+  "end_byte": 38833,
+  "cut": "block",
+  "removed_text": "if vec:\n        out.append(\"    const int g0 = get_global_id(0);\")\n        out.append(f\"    const int ox = g0 / {groups};\")\n        out.append(f\"    const int cq = g0 % {groups};\")\n        out.append(\"    const int oy = get_global_id(1);\")\n        out.append(f\"    if (ox >= {outW} || oy >= {outH}) return;\")\n        out.append(\"\")\n        out.append(f\"    const int base = ((oy * {poolSize}) * {width} + (ox * {poolSize})) * {channels} + cq * 4;\")\n        out.append(\"\")\n        out.append(\"    // one float4 covers 4 adjacent channels: max is exact, so the\")\n        out.append(\"    // vectorised reduction is bit-identical to the scalar one\")\n        out.append(\"    float4 m = (float4)(-INFINITY);\")\n        for j in range(poolSize):\n            for i in range(poolSize):\n                offset = j * width * channels + i * channels\n                index = \"input + base\" if offset == 0 else f\"input + base + {offset}\"\n                out.append(f\"    m = max(m, *(__global const float4*)({index}));\")\n        out.append(\"\")\n        out.append(f\"    *(__global float4*)(output + (oy * {outW} + ox) * {channels} + cq * 4) = m;\")\n        out.append(\"}\")\n        return \"\\n\".join(out) + \"\\n\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_atomic.h",
+  "language": "c",
+  "start_line": 6,
+  "end_line": 7,
+  "start_byte": 159,
+  "end_byte": 272,
+  "cut": "lines",
+  "removed_text": "  warranty.  In no event will the authors be held liable for any damages\n  arising from the use of this software."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_log.h",
+  "language": "c",
+  "start_line": 62,
+  "end_line": 64,
+  "start_byte": 1932,
+  "end_byte": 1960,
+  "cut": "lines",
+  "removed_text": " *  CRITICAL level.\n */\nenum"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/posix_tls.c",
+  "language": "c",
+  "start_line": 37,
+  "end_line": 42,
+  "start_byte": 1548,
+  "end_byte": 1756,
+  "cut": "block",
+  "removed_text": "f (pthread_key_create(&_glfw.posix_tls.context, NULL) != 0)\n    {\n        _glfwInputError(GLFW_PLATFORM_ERROR,\n                        \"POSIX: Failed to create context TLS\");\n        return GLFW_FALSE;\n    }\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/tests/testRay.c",
+  "language": "c",
+  "start_line": 13,
+  "end_line": 17,
+  "start_byte": 390,
+  "end_byte": 658,
+  "cut": "block",
+  "removed_text": "for (int col = 0; col < camera->screenWidth; col++) {\n\t\t\tfloat3 rayDir = ComputeRayDirection(camera, col, row);\n\t\t\tColor color = IntersectBBoxColor(objects, objectCount, camera->position, rayDir);\n\t\t\tcamera->framebufferLdr[row * camera->screenWidth + col] = color;\n\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/s029/proto_knobs.py",
+  "language": "python",
+  "start_line": 44,
+  "end_line": 51,
+  "start_byte": 1556,
+  "end_byte": 1821,
+  "cut": "block",
+  "removed_text": "def main():\n    open(CL, \"w\").write(gk.SKELETON_CL)\n    rows = []\n    for (w, h, c, k, n) in SHAPES:\n        for (tag, over) in VARIANTS:\n            rows.append(emit(tag, w, h, c, k, n, over))\n    with open(INC, \"w\") as fh:\n        fh.write(\"\\n\".join(rows) + \"\\n\")"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_events.h",
+  "language": "c",
+  "start_line": 469,
+  "end_line": 470,
+  "start_byte": 17580,
+  "end_byte": 17762,
+  "cut": "lines",
+  "removed_text": "    char *file;         /**< The file name, which should be freed with SDL_free(), is NULL on begin/complete */\n    Uint32 windowID;    /**< The window that was dropped on, if any */"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_opengles2.h",
+  "language": "c",
+  "start_line": 19,
+  "end_line": 19,
+  "start_byte": 859,
+  "end_byte": 935,
+  "cut": "lines",
+  "removed_text": "  3. This notice may not be removed or altered from any source distribution."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_version.h",
+  "language": "c",
+  "start_line": 87,
+  "end_line": 89,
+  "start_byte": 2796,
+  "end_byte": 2894,
+  "cut": "lines",
+  "removed_text": " *  This macro turns the version numbers into a numeric value:\n *  \\verbatim\n    (1,2,3) -> (1203)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_thread.h",
+  "language": "c",
+  "start_line": 158,
+  "end_line": 159,
+  "start_byte": 5674,
+  "end_byte": 5731,
+  "cut": "lines",
+  "removed_text": "extern DECLSPEC SDL_threadID SDLCALL SDL_ThreadID(void);\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/simulation/cSim/visualizeFlightPath.py",
+  "language": "python",
+  "start_line": 89,
+  "end_line": 90,
+  "start_byte": 2766,
+  "end_byte": 2773,
+  "cut": "lines",
+  "removed_text": "    ))\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_log.h",
+  "language": "c",
+  "start_line": 200,
+  "end_line": 201,
+  "start_byte": 6216,
+  "end_byte": 6319,
+  "cut": "lines",
+  "removed_text": "extern DECLSPEC void SDLCALL SDL_LogSetOutputFunction(SDL_LogOutputFunction callback, void *userdata);\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/render/cpu/ssr.c",
+  "language": "c",
+  "start_line": 34,
+  "end_line": 34,
+  "start_byte": 1148,
+  "end_byte": 1199,
+  "cut": "block",
+  "removed_text": "if (reflectStrength > 1.0f) reflectStrength = 1.0f;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_filesystem.h",
+  "language": "c",
+  "start_line": 18,
+  "end_line": 18,
+  "start_byte": 807,
+  "end_byte": 858,
+  "cut": "lines",
+  "removed_text": "     misrepresented as being the original software."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_keycode.h",
+  "language": "c",
+  "start_line": 223,
+  "end_line": 224,
+  "start_byte": 8999,
+  "end_byte": 9152,
+  "cut": "lines",
+  "removed_text": "    SDLK_KP_RIGHTPAREN = SDL_SCANCODE_TO_KEYCODE(SDL_SCANCODE_KP_RIGHTPAREN),\n    SDLK_KP_LEFTBRACE = SDL_SCANCODE_TO_KEYCODE(SDL_SCANCODE_KP_LEFTBRACE),"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/ab_plan.py",
+  "language": "python",
+  "start_line": 7,
+  "end_line": 11,
+  "start_byte": 145,
+  "end_byte": 324,
+  "cut": "block",
+  "removed_text": "def load(path, name):\n    spec = importlib.util.spec_from_file_location(name, path)\n    mod = importlib.util.module_from_spec(spec)\n    spec.loader.exec_module(mod)\n    return mod"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_opengles2_gl2platform.h",
+  "language": "c",
+  "start_line": 23,
+  "end_line": 25,
+  "start_byte": 774,
+  "end_byte": 817,
+  "cut": "lines",
+  "removed_text": "#define GL_APICALL  KHRONOS_APICALL\n#endif\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/wayland/generated/fractional-scale-v1-client-protocol.h",
+  "language": "c",
+  "start_line": 71,
+  "end_line": 72,
+  "start_byte": 2854,
+  "end_byte": 2951,
+  "cut": "lines",
+  "removed_text": "#ifndef WP_FRACTIONAL_SCALE_MANAGER_V1_INTERFACE\n#define WP_FRACTIONAL_SCALE_MANAGER_V1_INTERFACE"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_messagebox.h",
+  "language": "c",
+  "start_line": 9,
+  "end_line": 9,
+  "start_byte": 274,
+  "end_byte": 345,
+  "cut": "lines",
+  "removed_text": "  Permission is granted to anyone to use this software for any purpose,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/object/format.c",
+  "language": "c",
+  "start_line": 22,
+  "end_line": 22,
+  "start_byte": 405,
+  "end_byte": 406,
+  "cut": "lines",
+  "removed_text": "}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/xkb_unicode.c",
+  "language": "c",
+  "start_line": 495,
+  "end_line": 497,
+  "start_byte": 12203,
+  "end_byte": 12268,
+  "cut": "lines",
+  "removed_text": "  { 0x08de, 0x2227 },\n  { 0x08df, 0x2228 },\n  { 0x08ef, 0x2202 },"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/osmesa_monitor.c",
+  "language": "c",
+  "start_line": 45,
+  "end_line": 47,
+  "start_byte": 1737,
+  "end_byte": 1741,
+  "cut": "lines",
+  "removed_text": "{\n}\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/x11_window.c",
+  "language": "c",
+  "start_line": 1759,
+  "end_line": 1760,
+  "start_byte": 57041,
+  "end_byte": 57086,
+  "cut": "block",
+  "removed_text": "f (height)\n        *height = attribs.height;\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/cocoa_platform.h",
+  "language": "c",
+  "start_line": 136,
+  "end_line": 136,
+  "start_byte": 4824,
+  "end_byte": 4825,
+  "cut": "lines",
+  "removed_text": "{"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/nsgl_context.h",
+  "language": "c",
+  "start_line": 50,
+  "end_line": 51,
+  "start_byte": 1717,
+  "end_byte": 1737,
+  "cut": "lines",
+  "removed_text": "} _GLFWlibraryNSGL;\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_font.h",
+  "language": "c",
+  "start_line": 17,
+  "end_line": 18,
+  "start_byte": 730,
+  "end_byte": 858,
+  "cut": "lines",
+  "removed_text": "  2. Altered source versions must be plainly marked as such, and must not be\n     misrepresented as being the original software."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/macos/OSXViewDelegate.h",
+  "language": "c",
+  "start_line": 13,
+  "end_line": 28,
+  "start_byte": 267,
+  "end_byte": 821,
+  "cut": "block",
+  "removed_text": "interface OSXViewDelegate : NSViewController<MTKViewDelegate>\n{\n    @public SWindowData         *window_data;\n    @public SWindowData_OSX     *window_data_specific;\n\n    id<MTLDevice>               metal_device;\n    id<MTLLibrary>              metal_library;\n\n    dispatch_semaphore_t        semaphore;    // Used for syncing with CPU/GPU\n    id<MTLCommandQueue>         command_queue;\n\n    id<MTLRenderPipelineState>  pipeline_state;\n    id<MTLTexture>              texture_buffers[MaxBuffersInFlight];\n\n    int                         current_buffer;\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_config_macosx.h",
+  "language": "c",
+  "start_line": 168,
+  "end_line": 169,
+  "start_byte": 4943,
+  "end_byte": 4978,
+  "cut": "lines",
+  "removed_text": "#endif\n#ifndef SDL_VIDEO_OPENGL_CGL"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/tests/testRay.h",
+  "language": "c",
+  "start_line": 22,
+  "end_line": 23,
+  "start_byte": 625,
+  "end_byte": 661,
+  "cut": "lines",
+  "removed_text": "void RenderTaskFunction(void *arg);\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_filesystem.h",
+  "language": "c",
+  "start_line": 36,
+  "end_line": 36,
+  "start_byte": 1200,
+  "end_byte": 1218,
+  "cut": "lines",
+  "removed_text": "#ifdef __cplusplus"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/util/threadPool.c",
+  "language": "c",
+  "start_line": 46,
+  "end_line": 52,
+  "start_byte": 1486,
+  "end_byte": 1601,
+  "cut": "block",
+  "removed_text": "while (capacity < queue_cap) {\n\t\tif (capacity > INT_MAX / 2) {\n\t\t\tfree(p);\n\t\t\treturn NULL;\n\t\t}\n\t\tcapacity <<= 1;\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/quick_ask.py",
+  "language": "python",
+  "start_line": 150,
+  "end_line": 153,
+  "start_byte": 6520,
+  "end_byte": 6729,
+  "cut": "block",
+  "removed_text": "if not isinstance(criteria, dict) or len(criteria) < 2:\n                return None, (\n                    f\"question {name!r}: choice criteria must be an object \"\n                    \"with at least 2 labels\")"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/client/gameClient.h",
+  "language": "c",
+  "start_line": 51,
+  "end_line": 52,
+  "start_byte": 1304,
+  "end_byte": 1367,
+  "cut": "lines",
+  "removed_text": "\nvoid postObjects(const Client *c, const RequestData *request);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/win32_joystick.h",
+  "language": "c",
+  "start_line": 41,
+  "end_line": 43,
+  "start_byte": 1551,
+  "end_byte": 1623,
+  "cut": "lines",
+  "removed_text": "// Win32-specific per-joystick data\n//\ntypedef struct _GLFWjoystickWin32"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_config_psp.h",
+  "language": "c",
+  "start_line": 62,
+  "end_line": 64,
+  "start_byte": 1748,
+  "end_byte": 1817,
+  "cut": "lines",
+  "removed_text": "#define HAVE_MEMMOVE    1\n#define HAVE_MEMCMP 1\n#define HAVE_STRLEN 1"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/machineLearning/torchToJson.py",
+  "language": "python",
+  "start_line": 167,
+  "end_line": 169,
+  "start_byte": 6844,
+  "end_byte": 6926,
+  "cut": "lines",
+  "removed_text": "        raise SystemExit(\"torchToJson: no dense layers found\")\n\n    w, h = inputWH"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/tests/ObjectBehindCamera.c",
+  "language": "c",
+  "start_line": 16,
+  "end_line": 21,
+  "start_byte": 468,
+  "end_byte": 834,
+  "cut": "block",
+  "removed_text": "for (int i = 0; i < SAMPLES; i++) {\n\t\tobjects[i].worldBBmin = (float3){rand() / (float)RAND_MAX, rand() / (float)RAND_MAX, rand() / (float)RAND_MAX};\n\t\tobjects[i].worldBBmax = (float3){objects[i].worldBBmin.x + rand() / (float)RAND_MAX,\n\t\t\t\t\t\t\t\t\t\t objects[i].worldBBmin.y + rand() / (float)RAND_MAX,\n\t\t\t\t\t\t\t\t\t\t objects[i].worldBBmin.z + rand() / (float)RAND_MAX};\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/tests/testSSR.c",
+  "language": "c",
+  "start_line": 155,
+  "end_line": 162,
+  "start_byte": 5142,
+  "end_byte": 5507,
+  "cut": "block",
+  "removed_text": "for (int i = 0; i < SAMPLES; i++) {\n\t\tRenderSceneParallel(objects, objectCount, lib, camera, pool, renderTasks);\n\t\tstruct timespec t0, t1;\n\t\tclock_gettime(CLOCK_MONOTONIC, &t0);\n\t\tSSRPostProcess(camera, pool, ssrTasks, rowsPerTask);\n\t\tclock_gettime(CLOCK_MONOTONIC, &t1);\n\t\ttimeTook[i] = (float)(t1.tv_sec - t0.tv_sec) + (float)(t1.tv_nsec - t0.tv_nsec) * 1e-9f;\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/glad/glad.h",
+  "language": "c",
+  "start_line": 1155,
+  "end_line": 1156,
+  "start_byte": 44428,
+  "end_byte": 44523,
+  "cut": "lines",
+  "removed_text": "GLAPI PFNGLACTIVETEXTUREPROC glad_glActiveTexture;\n#define glActiveTexture glad_glActiveTexture"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_test_font.h",
+  "language": "c",
+  "start_line": 72,
+  "end_line": 72,
+  "start_byte": 2245,
+  "end_byte": 2268,
+  "cut": "lines",
+  "removed_text": "#include \"close_code.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/emit_rows.py",
+  "language": "python",
+  "start_line": 103,
+  "end_line": 105,
+  "start_byte": 4605,
+  "end_byte": 4794,
+  "cut": "lines",
+  "removed_text": "            L.append(\"    }\")\n            L.append(f\"    const int idx = (y * {W} + x) * {N} + {bterm};\")\n            L.append(\"    output[idx] = accumulate ? output[idx] + value : value;\")"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/bench/skyboxSample.c",
+  "language": "c",
+  "start_line": 189,
+  "end_line": 192,
+  "start_byte": 5359,
+  "end_byte": 5507,
+  "cut": "block",
+  "removed_text": "if (a != b) {\n\t\t\t\tprintf(\"    mismatch %s dir=(%.7g %.7g %.7g) V1=%08x got=%08x\\n\", gNames[v], rnd[i].x, rnd[i].y, rnd[i].z, a, b);\n\t\t\t\tmism++;\n\t\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_touch.h",
+  "language": "c",
+  "start_line": 8,
+  "end_line": 10,
+  "start_byte": 273,
+  "end_byte": 418,
+  "cut": "lines",
+  "removed_text": "\n  Permission is granted to anyone to use this software for any purpose,\n  including commercial applications, and to alter it and redistribute it"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_timer.h",
+  "language": "c",
+  "start_line": 85,
+  "end_line": 86,
+  "start_byte": 2685,
+  "end_byte": 2713,
+  "cut": "lines",
+  "removed_text": " */\ntypedef int SDL_TimerID;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/fsr1/FidelityFX-FSR/sample/src/VK/stdafx.h",
+  "language": "c",
+  "start_line": 55,
+  "end_line": 55,
+  "start_byte": 2148,
+  "end_byte": 2183,
+  "cut": "lines",
+  "removed_text": "#include \"Base/DynamicBufferRing.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/win32_platform.h",
+  "language": "c",
+  "start_line": 52,
+  "end_line": 54,
+  "start_byte": 1856,
+  "end_byte": 1900,
+  "cut": "lines",
+  "removed_text": "#endif\n\n// GLFW requires Windows XP or later"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/glad/glad.h",
+  "language": "c",
+  "start_line": 393,
+  "end_line": 395,
+  "start_byte": 11556,
+  "end_byte": 11639,
+  "cut": "lines",
+  "removed_text": "#define GL_TEXTURE15 0x84CF\n#define GL_TEXTURE16 0x84D0\n#define GL_TEXTURE17 0x84D1"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_config_pandora.h",
+  "language": "c",
+  "start_line": 28,
+  "end_line": 28,
+  "start_byte": 1091,
+  "end_byte": 1116,
+  "cut": "lines",
+  "removed_text": "#include \"SDL_platform.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cSim/dense.h",
+  "language": "c",
+  "start_line": 5,
+  "end_line": 6,
+  "start_byte": 49,
+  "end_byte": 65,
+  "cut": "lines",
+  "removed_text": "\tRELU,\n\tSIGMOID,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/tests/rayTriangle.h",
+  "language": "c",
+  "start_line": 135,
+  "end_line": 135,
+  "start_byte": 4614,
+  "end_byte": 4650,
+  "cut": "block",
+  "removed_text": "bsf(a) < eps) return MinFloat;\n\tfloa"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/main.py",
+  "language": "python",
+  "start_line": 1149,
+  "end_line": 1156,
+  "start_byte": 46892,
+  "end_byte": 47200,
+  "cut": "block",
+  "removed_text": "       out = subprocess.run([\"glxinfo\", \"-B\"], capture_output=True, text=True, timeout=10).stdout\n        for line in out.splitlines():\n            if \"OpenGL renderer\" in line:\n                return line.split(\":\", 1)[1].strip()\n        return \"unknown\"\n    except Exception:\n        return \"unknown\"\n\n\ndef"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_gesture.h",
+  "language": "c",
+  "start_line": 34,
+  "end_line": 36,
+  "start_byte": 1142,
+  "end_byte": 1166,
+  "cut": "lines",
+  "removed_text": "\n#include \"SDL_touch.h\"\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/glx_context.c",
+  "language": "c",
+  "start_line": 523,
+  "end_line": 538,
+  "start_byte": 16656,
+  "end_byte": 17279,
+  "cut": "block",
+  "removed_text": "f (ctxconfig->release)\n        {\n            if (_glfw.glx.ARB_context_flush_control)\n            {\n                if (ctxconfig->release == GLFW_RELEASE_BEHAVIOR_NONE)\n                {\n                    setGLXattrib(GLX_CONTEXT_RELEASE_BEHAVIOR_ARB,\n                                 GLX_CONTEXT_RELEASE_BEHAVIOR_NONE_ARB);\n                }\n                else if (ctxconfig->release == GLFW_RELEASE_BEHAVIOR_FLUSH)\n                {\n                    setGLXattrib(GLX_CONTEXT_RELEASE_BEHAVIOR_ARB,\n                                 GLX_CONTEXT_RELEASE_BEHAVIOR_FLUSH_ARB);\n                }\n            }\n        }\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/MiniFB_linux.c",
+  "language": "c",
+  "start_line": 20,
+  "end_line": 22,
+  "start_byte": 389,
+  "end_byte": 455,
+  "cut": "block",
+  "removed_text": "if (clock_gettime(kClock, &time) != 0) {\n        return 0.0;\n    }"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/context.c",
+  "language": "c",
+  "start_line": 78,
+  "end_line": 80,
+  "start_byte": 3027,
+  "end_byte": 3068,
+  "cut": "lines",
+  "removed_text": "            return GLFW_FALSE;\n        }\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_timer.h",
+  "language": "c",
+  "start_line": 21,
+  "end_line": 23,
+  "start_byte": 939,
+  "end_byte": 981,
+  "cut": "lines",
+  "removed_text": "\n#ifndef _SDL_timer_h\n#define _SDL_timer_h"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_hints.h",
+  "language": "c",
+  "start_line": 789,
+  "end_line": 790,
+  "start_byte": 32297,
+  "end_byte": 32305,
+  "cut": "lines",
+  "removed_text": "}\n#endif"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cSim/simulate.h",
+  "language": "c",
+  "start_line": 34,
+  "end_line": 34,
+  "start_byte": 1471,
+  "end_byte": 1519,
+  "cut": "lines",
+  "removed_text": "void planeSetRightFlap01(Plane *plane, float v);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_png/main.c",
+  "language": "c",
+  "start_line": 17,
+  "end_line": 18,
+  "start_byte": 308,
+  "end_byte": 382,
+  "cut": "block",
+  "removed_text": "for ( int i = 0; i < 8; ++i )\n\t\tpngs[ i ] = cp_load_png( png_names[ i ] );"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_keyboard.h",
+  "language": "c",
+  "start_line": 33,
+  "end_line": 34,
+  "start_byte": 1122,
+  "end_byte": 1169,
+  "cut": "lines",
+  "removed_text": "#include \"SDL_keycode.h\"\n#include \"SDL_video.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_config_wiz.h",
+  "language": "c",
+  "start_line": 5,
+  "end_line": 6,
+  "start_byte": 91,
+  "end_byte": 231,
+  "cut": "lines",
+  "removed_text": "  This software is provided 'as-is', without any express or implied\n  warranty.  In no event will the authors be held liable for any damages"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_scancode.h",
+  "language": "c",
+  "start_line": 382,
+  "end_line": 384,
+  "start_byte": 14433,
+  "end_byte": 14543,
+  "cut": "lines",
+  "removed_text": "    SDL_SCANCODE_KBDILLUMTOGGLE = 278,\n    SDL_SCANCODE_KBDILLUMDOWN = 279,\n    SDL_SCANCODE_KBDILLUMUP = 280,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/sound/soundTest3d.c",
+  "language": "c",
+  "start_line": 102,
+  "end_line": 102,
+  "start_byte": 3369,
+  "end_byte": 3414,
+  "cut": "lines",
+  "removed_text": "\tfloat3 listenerForward = {0.0f, 0.0f, 1.0f};"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_types.h",
+  "language": "c",
+  "start_line": 11,
+  "end_line": 12,
+  "start_byte": 419,
+  "end_byte": 468,
+  "cut": "lines",
+  "removed_text": "  freely, subject to the following restrictions:\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_test_crc32.h",
+  "language": "c",
+  "start_line": 13,
+  "end_line": 13,
+  "start_byte": 469,
+  "end_byte": 542,
+  "cut": "lines",
+  "removed_text": "  1. The origin of this software must not be misrepresented; you must not"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_config_iphoneos.h",
+  "language": "c",
+  "start_line": 31,
+  "end_line": 31,
+  "start_byte": 1098,
+  "end_byte": 1104,
+  "cut": "lines",
+  "removed_text": "#endif"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/machineLearning/bench/bench.py",
+  "language": "python",
+  "start_line": 11,
+  "end_line": 20,
+  "start_byte": 258,
+  "end_byte": 827,
+  "cut": "block",
+  "removed_text": "def printStats(doc):\n    settings = doc[\"settings\"]\n    print(\"device: %s | %s | reps %d | warmup %d | generator %s\"\n          % (settings[\"device\"], settings[\"platform\"], settings[\"reps\"],\n             settings[\"warmup\"], doc[\"generatorHash\"]))\n    print(\"%-38s\" % \"config\" + \"\".join(\"%11s\" % column for column in STAT_COLUMNS))\n    for row in doc[\"rows\"]:\n        flag = \"\" if row.get(\"ok\", True) else \"  FAIL\"\n        print(\"%-38s\" % row[\"id\"] + \"\".join(\"%11.6f\" % row.get(column, 0.0)\n                                             for column in STAT_COLUMNS) + flag)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/perf.py",
+  "language": "python",
+  "start_line": 41,
+  "end_line": 45,
+  "start_byte": 1580,
+  "end_byte": 1793,
+  "cut": "block",
+  "removed_text": "f _ensureFlameGraph(cwd: str):\n    fg = os.path.join(cwd, FLAMEGRAPH_DIR)\n    if not os.path.isdir(fg):\n        _run([\"git\", \"clone\", \"--depth=1\",\n              \"https://github.com/brendangregg/FlameGraph\", fg])\n\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/openai_pricing.py",
+  "language": "python",
+  "start_line": 371,
+  "end_line": 373,
+  "start_byte": 12613,
+  "end_byte": 12716,
+  "cut": "lines",
+  "removed_text": "        age = int(time.time() - os.path.getmtime(_cache_file()))\n    except OSError:\n        age = None"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/fsr1/FidelityFX-FSR/sample/src/DX12/SampleRenderer.h",
+  "language": "c",
+  "start_line": 56,
+  "end_line": 58,
+  "start_byte": 1887,
+  "end_byte": 1959,
+  "cut": "lines",
+  "removed_text": "\t// magnifier state\n\tbool  bUseMagnifier;\n\tbool  bLockMagnifierPosition;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_bits.h",
+  "language": "c",
+  "start_line": 57,
+  "end_line": 59,
+  "start_byte": 1730,
+  "end_byte": 1768,
+  "cut": "block",
+  "removed_text": "if (x == 0) {\n        return -1;\n    }"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/tests/editorHighlightBench.c",
+  "language": "c",
+  "start_line": 52,
+  "end_line": 57,
+  "start_byte": 2040,
+  "end_byte": 2186,
+  "cut": "block",
+  "removed_text": "static float3 TintColor(float3 color) {\n\tcolor.x *= highlightColor.x;\n\tcolor.y *= highlightColor.y;\n\tcolor.z *= highlightColor.z;\n\treturn color;\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_system.h",
+  "language": "c",
+  "start_line": 81,
+  "end_line": 83,
+  "start_byte": 2809,
+  "end_byte": 3103,
+  "cut": "lines",
+  "removed_text": "\n#define SDL_iOSSetAnimationCallback(window, interval, callback, callbackParam) SDL_iPhoneSetAnimationCallback(window, interval, callback, callbackParam)\nextern DECLSPEC int SDLCALL SDL_iPhoneSetAnimationCallback(SDL_Window * window, int interval, void (*callback)(void*), void *callbackParam);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_clipboard.h",
+  "language": "c",
+  "start_line": 37,
+  "end_line": 37,
+  "start_byte": 1213,
+  "end_byte": 1219,
+  "cut": "lines",
+  "removed_text": "#endif"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/x11_platform.h",
+  "language": "c",
+  "start_line": 241,
+  "end_line": 243,
+  "start_byte": 8467,
+  "end_byte": 8508,
+  "cut": "lines",
+  "removed_text": "\n    struct {\n        Window      source;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/wl_platform.h",
+  "language": "c",
+  "start_line": 122,
+  "end_line": 122,
+  "start_byte": 4561,
+  "end_byte": 4607,
+  "cut": "lines",
+  "removed_text": "    struct wl_surface*          cursorSurface;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/disp030/gen_backup.py",
+  "language": "python",
+  "start_line": 1874,
+  "end_line": 1876,
+  "start_byte": 94315,
+  "end_byte": 94365,
+  "cut": "lines",
+  "removed_text": "        mode = args.mode\n\n    if args is not None:"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/fsr1/FidelityFX-FSR/sample/src/DX12/SampleRenderer.h",
+  "language": "c",
+  "start_line": 161,
+  "end_line": 163,
+  "start_byte": 5369,
+  "end_byte": 5469,
+  "cut": "lines",
+  "removed_text": "\tRTV\t\t\t\t\t\t\t\tm_renderOutputRTV;\n\tTexture\t\t\t\t\t\t\tm_displayOutput;\n\tCBV_SRV_UAV\t\t\t\t\t\tm_displayOutputSRV;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/osmesa_window.c",
+  "language": "c",
+  "start_line": 105,
+  "end_line": 106,
+  "start_byte": 3377,
+  "end_byte": 3426,
+  "cut": "block",
+  "removed_text": "f (width)\n        *width = window->osmesa.width;\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/supervisor.py",
+  "language": "python",
+  "start_line": 2043,
+  "end_line": 2044,
+  "start_byte": 82826,
+  "end_byte": 82892,
+  "cut": "lines",
+  "removed_text": "        return {}\n    route = {\"routeId\": data.get(\"routeId\", \"\"),"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/machineLearning/upscale/rate.py",
+  "language": "python",
+  "start_line": 299,
+  "end_line": 301,
+  "start_byte": 10861,
+  "end_byte": 10965,
+  "cut": "lines",
+  "removed_text": "                continue\n            metrics[modelName] = (psnrValue, ssimValue)\n        if not metrics:"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_blendmode.h",
+  "language": "c",
+  "start_line": 8,
+  "end_line": 9,
+  "start_byte": 273,
+  "end_byte": 345,
+  "cut": "lines",
+  "removed_text": "\n  Permission is granted to anyone to use this software for any purpose,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/machineLearning/kernelGen.h",
+  "language": "c",
+  "start_line": 1333,
+  "end_line": 1336,
+  "start_byte": 63933,
+  "end_byte": 64074,
+  "cut": "block",
+  "removed_text": "if (layer.pip.kernel == NULL) {\n\t\tprintf(\"[KGen] failed to build kernel cnn2dFilter_w28_h28_c1_f3_n16 from %s\\n\", clPath);\n\t\treturn layer;\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_messagebox.h",
+  "language": "c",
+  "start_line": 103,
+  "end_line": 103,
+  "start_byte": 3268,
+  "end_byte": 3289,
+  "cut": "lines",
+  "removed_text": "} SDL_MessageBoxData;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/MiniFB_internal.c",
+  "language": "c",
+  "start_line": 47,
+  "end_line": 51,
+  "start_byte": 1197,
+  "end_byte": 1404,
+  "cut": "block",
+  "removed_text": "if (width == 0 || height == 0) {\n        MFB_LOG(MFB_LOG_ERROR, \"%s: mfb_set_viewport called with zero viewport size (width=%u, height=%u).\",\n                name, width, height);\n        return false;\n    }"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/xkb_unicode.h",
+  "language": "c",
+  "start_line": 26,
+  "end_line": 28,
+  "start_byte": 1190,
+  "end_byte": 1250,
+  "cut": "lines",
+  "removed_text": "\n#ifndef _glfw3_xkb_unicode_h_\n#define _glfw3_xkb_unicode_h_"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/plane.go",
+  "language": "go",
+  "start_line": 285,
+  "end_line": 287,
+  "start_byte": 7332,
+  "end_byte": 7492,
+  "cut": "lines",
+  "removed_text": "\tcopy(bytes[40:44], float32ToBytes(s.surfaceArea))\n\tcopy(bytes[44:48], float32ToBytes(s.liftCoefficient))\n\tcopy(bytes[48:52], float32ToBytes(s.dragCoefficient))"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_filesystem.h",
+  "language": "c",
+  "start_line": 8,
+  "end_line": 10,
+  "start_byte": 273,
+  "end_byte": 418,
+  "cut": "lines",
+  "removed_text": "\n  Permission is granted to anyone to use this software for any purpose,\n  including commercial applications, and to alter it and redistribute it"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/tools/perlinNoice.py",
+  "language": "python",
+  "start_line": 60,
+  "end_line": 60,
+  "start_byte": 2214,
+  "end_byte": 2249,
+  "cut": "lines",
+  "removed_text": "            for y in range(height):"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_platform.h",
+  "language": "c",
+  "start_line": 126,
+  "end_line": 126,
+  "start_byte": 3590,
+  "end_byte": 3643,
+  "cut": "lines",
+  "removed_text": "#if WINAPI_FAMILY_PARTITION(WINAPI_PARTITION_DESKTOP)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/bench/lightRowBlur.c",
+  "language": "c",
+  "start_line": 74,
+  "end_line": 74,
+  "start_byte": 2824,
+  "end_byte": 2852,
+  "cut": "lines",
+  "removed_text": "\t\t\t\tif (r == row || !hasB) {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cSim/missile.h",
+  "language": "c",
+  "start_line": 120,
+  "end_line": 122,
+  "start_byte": 3477,
+  "end_byte": 3580,
+  "cut": "block",
+  "removed_text": "static inline void missileSetBackYaw01(Missile *m, float v) {\n\tmissileSetBackYaw(m, v * 2.0f - 1.0f);\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_video.h",
+  "language": "c",
+  "start_line": 1165,
+  "end_line": 1165,
+  "start_byte": 42161,
+  "end_byte": 42221,
+  "cut": "lines",
+  "removed_text": "                                                    int *h);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/glfw3.h",
+  "language": "c",
+  "start_line": 289,
+  "end_line": 291,
+  "start_byte": 8900,
+  "end_byte": 8960,
+  "cut": "lines",
+  "removed_text": " *  @ingroup input\n */\n#define GLFW_REPEAT                 2"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/wayland/WindowData_Way.h",
+  "language": "c",
+  "start_line": 31,
+  "end_line": 33,
+  "start_byte": 603,
+  "end_byte": 640,
+  "cut": "lines",
+  "removed_text": "struct xkb_keymap;\nstruct xkb_state;\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_log.h",
+  "language": "c",
+  "start_line": 17,
+  "end_line": 17,
+  "start_byte": 730,
+  "end_byte": 806,
+  "cut": "lines",
+  "removed_text": "  2. Altered source versions must be plainly marked as such, and must not be"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/windows/WinMiniFB.c",
+  "language": "c",
+  "start_line": 1053,
+  "end_line": 1053,
+  "start_byte": 37940,
+  "end_byte": 37985,
+  "cut": "lines",
+  "removed_text": "    g_keycodes[0x027] = MFB_KB_KEY_SEMICOLON;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/util/json.h",
+  "language": "c",
+  "start_line": 20,
+  "end_line": 21,
+  "start_byte": 320,
+  "end_byte": 355,
+  "cut": "lines",
+  "removed_text": "    char *value;\n    jsonType type;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_shape.h",
+  "language": "c",
+  "start_line": 24,
+  "end_line": 25,
+  "start_byte": 982,
+  "end_byte": 1006,
+  "cut": "lines",
+  "removed_text": "\n#include \"SDL_stdinc.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_config_minimal.h",
+  "language": "c",
+  "start_line": 24,
+  "end_line": 25,
+  "start_byte": 1000,
+  "end_byte": 1026,
+  "cut": "lines",
+  "removed_text": "\n#include \"SDL_platform.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/win32_joystick.h",
+  "language": "c",
+  "start_line": 43,
+  "end_line": 45,
+  "start_byte": 1590,
+  "end_byte": 1662,
+  "cut": "lines",
+  "removed_text": "typedef struct _GLFWjoystickWin32\n{\n    GLFWbool                present;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/x11_init.c",
+  "language": "c",
+  "start_line": 49,
+  "end_line": 87,
+  "start_byte": 1655,
+  "end_byte": 3294,
+  "cut": "block",
+  "removed_text": "f (_glfw.x11.xkb.available)\n    {\n        // Try secondary keysym, for numeric keypad keys\n        // Note: This way we always force \"NumLock = ON\", which is intentional\n        // since the returned key code should correspond to a physical\n        // location.\n        keySym = XkbKeycodeToKeysym(_glfw.x11.display, scancode, 0, 1);\n        switch (keySym)\n        {\n            case XK_KP_0:           return GLFW_KEY_KP_0;\n            case XK_KP_1:           return GLFW_KEY_KP_1;\n            case XK_KP_2:           return GLFW_KEY_KP_2;\n            case XK_KP_3:           return GLFW_KEY_KP_3;\n            case XK_KP_4:           return GLFW_KEY_KP_4;\n            case XK_KP_5:           return GLFW_KEY_KP_5;\n            case XK_KP_6:           return GLFW_KEY_KP_6;\n            case XK_KP_7:           return GLFW_KEY_KP_7;\n            case XK_KP_8:           return GLFW_KEY_KP_8;\n            case XK_KP_9:           return GLFW_KEY_KP_9;\n            case XK_KP_Separator:\n            case XK_KP_Decimal:     return GLFW_KEY_KP_DECIMAL;\n            case XK_KP_Equal:       return GLFW_KEY_KP_EQUAL;\n            case XK_KP_Enter:       return GLFW_KEY_KP_ENTER;\n            default:                break;\n        }\n\n        // Now try primary keysym for function keys (non-printable keys)\n        // These should not depend on the current keyboard layout\n        keySym = XkbKeycodeToKeysym(_glfw.x11.display, scancode, 0, 0);\n    }\n    else\n    {\n        int dummy;\n        KeySym* keySyms;\n\n        keySyms = XGetKeyboardMapping(_glfw.x11.display, scancode, 1, &dummy);\n        keySym = keySyms[0];\n        XFree(keySyms);\n    }\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_events.h",
+  "language": "c",
+  "start_line": 179,
+  "end_line": 180,
+  "start_byte": 7207,
+  "end_byte": 7278,
+  "cut": "lines",
+  "removed_text": "    Uint8 event;        /**< ::SDL_WindowEventID */\n    Uint8 padding1;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/util/threadExample.c",
+  "language": "c",
+  "start_line": 13,
+  "end_line": 14,
+  "start_byte": 169,
+  "end_byte": 219,
+  "cut": "lines",
+  "removed_text": "\tlong long r = 1;\n\tfor (int i = 2; i <= a->n; i++)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/sound/soundTest3d.c",
+  "language": "c",
+  "start_line": 96,
+  "end_line": 96,
+  "start_byte": 3189,
+  "end_byte": 3276,
+  "cut": "lines",
+  "removed_text": "\t\tif (addSoundObject(&system, \"sound/samples/pitch.wav\", pos, 1.0f, 0.5f, true) != 0) {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_crc32.h",
+  "language": "c",
+  "start_line": 50,
+  "end_line": 50,
+  "start_byte": 1456,
+  "end_byte": 1473,
+  "cut": "lines",
+  "removed_text": "#ifndef CrcUint32"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_surface.h",
+  "language": "c",
+  "start_line": 452,
+  "end_line": 452,
+  "start_byte": 17196,
+  "end_byte": 17212,
+  "cut": "lines",
+  "removed_text": "    \\endverbatim"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/modelEditor/js/atlas.js",
+  "language": "javascript",
+  "start_line": 345,
+  "end_line": 347,
+  "start_byte": 11961,
+  "end_byte": 12037,
+  "cut": "lines",
+  "removed_text": "\t\t\t\t\t\t\tatlasView[dst + 1] = metal ? metal[j * 4] : metalByte;\n\t\t\t\t\t\t}\n\t\t\t\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/new_bil.h",
+  "language": "c",
+  "start_line": 20,
+  "end_line": 22,
+  "start_byte": 637,
+  "end_byte": 670,
+  "cut": "lines",
+  "removed_text": "\tsize_t localY;\n} KGenConvLayer;\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/image_compare.py",
+  "language": "python",
+  "start_line": 93,
+  "end_line": 100,
+  "start_byte": 3173,
+  "end_byte": 3424,
+  "cut": "block",
+  "removed_text": "if tag == b\"IHDR\":\n            width, height, depth, color_type, _, _, interlace = struct.unpack(\n                \">IIBBBBB\", payload\n            )\n        elif tag == b\"IDAT\":\n            idat += payload\n        elif tag == b\"IEND\":\n            break"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/machineLearning/generateKernel.py",
+  "language": "python",
+  "start_line": 2265,
+  "end_line": 2265,
+  "start_byte": 114775,
+  "end_byte": 114853,
+  "cut": "lines",
+  "removed_text": "            \"params\": {\"width\": width, \"height\": height, \"channels\": channels,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/tests/test_supervisor_cancel.py",
+  "language": "python",
+  "start_line": 219,
+  "end_line": 223,
+  "start_byte": 8265,
+  "end_byte": 8482,
+  "cut": "block",
+  "removed_text": "def fake_run_once(config, state):\n            calls.append(len(calls) + 1)\n            if len(calls) == 1:\n                return supervisor.run_session(config, state, TARGET_SHA)\n            return supervisor.EXIT_OK"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cSim/analyze_logs.py",
+  "language": "python",
+  "start_line": 57,
+  "end_line": 59,
+  "start_byte": 2037,
+  "end_byte": 2136,
+  "cut": "block",
+  "removed_text": "if not log_file.exists():\n        print(f\"No {log_file.name} found in {script_dir}\")\n        return"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/wayland/generated/fractional-scale-v1-protocol.c",
+  "language": "c",
+  "start_line": 35,
+  "end_line": 35,
+  "start_byte": 1393,
+  "end_byte": 1464,
+  "cut": "lines",
+  "removed_text": "#if (__has_attribute(visibility) || defined(__GNUC__) && __GNUC__ >= 4)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/math/transform.h",
+  "language": "c",
+  "start_line": 8,
+  "end_line": 15,
+  "start_byte": 101,
+  "end_byte": 272,
+  "cut": "block",
+  "removed_text": "static inline float3 RotateX(float3 v, float angle) {\n\tfloat c = cosf(angle);\n\tfloat s = sinf(angle);\n\treturn (float3){\n\t\tv.x,\n\t\tv.y * c - v.z * s,\n\t\tv.y * s + v.z * c};\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cSim/import.c",
+  "language": "c",
+  "start_line": 135,
+  "end_line": 137,
+  "start_byte": 4603,
+  "end_byte": 4727,
+  "cut": "lines",
+  "removed_text": "\t\t\tright = Float3_Normalize(Float3_Cross((float3){0.0f, 0.0f, 1.0f, 0.0f}, plane->forward));\n\t\t}\n\t\tplane->bodyRight = right;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/fsr1/FidelityFX-FSR/sample/src/VK/FSRSample.h",
+  "language": "c",
+  "start_line": 43,
+  "end_line": 53,
+  "start_byte": 1985,
+  "end_byte": 2280,
+  "cut": "block",
+  "removed_text": "void OnCreate() override;\n    void OnDestroy() override;\n    void OnRender() override;\n    bool OnEvent(MSG msg) override;\n    \n    void BuildUI();\n    void LoadScene(int sceneIndex);\n    \n    void OnUpdate();\n    void OnResize(bool resizeRender) override;\n    void OnUpdateDisplay() override {}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_cpuinfo.h",
+  "language": "c",
+  "start_line": 28,
+  "end_line": 29,
+  "start_byte": 1011,
+  "end_byte": 1056,
+  "cut": "lines",
+  "removed_text": "#ifndef _SDL_cpuinfo_h\n#define _SDL_cpuinfo_h"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/tests/rayTriangle.c",
+  "language": "c",
+  "start_line": 58,
+  "end_line": 60,
+  "start_byte": 2498,
+  "end_byte": 2613,
+  "cut": "block",
+  "removed_text": "for (int i = 0; i < SAMPLES; i++) {\n\t\trayTriangleNew(rayOrigin[i], rayDir[i], v0[i], v1[i], v2[i], &tOutNew[i]);\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/x11_window.c",
+  "language": "c",
+  "start_line": 1059,
+  "end_line": 1061,
+  "start_byte": 33792,
+  "end_byte": 33824,
+  "cut": "lines",
+  "removed_text": "                }\n            }\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_events.h",
+  "language": "c",
+  "start_line": 396,
+  "end_line": 398,
+  "start_byte": 15161,
+  "end_byte": 15258,
+  "cut": "lines",
+  "removed_text": " *  \\brief Audio device event structure (event.adevice.*)\n */\ntypedef struct SDL_AudioDeviceEvent"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/tools/perlinNoice.py",
+  "language": "python",
+  "start_line": 68,
+  "end_line": 69,
+  "start_byte": 2510,
+  "end_byte": 2608,
+  "cut": "lines",
+  "removed_text": "    with open(filename, \"rb\") as f:\n        width = ctypes.c_int.from_buffer_copy(f.read(4)).value"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/modelEditor/js/util.js",
+  "language": "javascript",
+  "start_line": 27,
+  "end_line": 29,
+  "start_byte": 701,
+  "end_byte": 813,
+  "cut": "lines",
+  "removed_text": "\nfunction baseNameOf(fileName) {\n\tconst slash = Math.max(fileName.lastIndexOf(\"/\"), fileName.lastIndexOf(\"\\\\\"));"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_egl.h",
+  "language": "c",
+  "start_line": 1613,
+  "end_line": 1614,
+  "start_byte": 70735,
+  "end_byte": 70834,
+  "cut": "lines",
+  "removed_text": "#define EGL_SYNC_PRIOR_COMMANDS_COMPLETE_NV 0x30E6\n#define EGL_SYNC_STATUS_NV                0x30E7"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/include/MiniFB_enums.h",
+  "language": "c",
+  "start_line": 55,
+  "end_line": 55,
+  "start_byte": 2693,
+  "end_byte": 2733,
+  "cut": "lines",
+  "removed_text": "#define MFB_MOUSE_MIDDLE MFB_MOUSE_BTN_3"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/tests/RayBoxItersect.c",
+  "language": "c",
+  "start_line": 9,
+  "end_line": 15,
+  "start_byte": 162,
+  "end_byte": 627,
+  "cut": "block",
+  "removed_text": "for (int i = 0; i < SAMPLES; i++) {\n\t\tsnprintf(objects[i].ObjectPathOrType, sizeof(objects[i].ObjectPathOrType), \"__bench_box_%d\", i);\n\t\tobjects[i].worldBBmin = (float3){rand() / (float)RAND_MAX, rand() / (float)RAND_MAX, rand() / (float)RAND_MAX};\n\t\tobjects[i].worldBBmax = (float3){objects[i].worldBBmin.x + rand() / (float)RAND_MAX,\n\t\t\t\t\t\t\t\t\t\t objects[i].worldBBmin.y + rand() / (float)RAND_MAX,\n\t\t\t\t\t\t\t\t\t\t objects[i].worldBBmin.z + rand() / (float)RAND_MAX};\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/cute_net.h",
+  "language": "c",
+  "start_line": 6431,
+  "end_line": 6448,
+  "start_byte": 199833,
+  "end_byte": 201011,
+  "cut": "block",
+  "removed_text": "if (table_count == cache->capacity) {\n\t\tcn_list_node_t* oldest_node = cn_list_pop_back(&cache->list);\n\t\tcn_protocol_connect_token_cache_node_t* oldest_entry_node = CN_LIST_HOST(cn_protocol_connect_token_cache_node_t, node, oldest_node);\n\t\tcn_hashtable_remove(&cache->table, oldest_entry_node->signature.bytes);\n\t\tCN_MEMCPY(oldest_entry_node->signature.bytes, hmac_bytes, CN_PROTOCOL_SIGNATURE_SIZE);\n\n\t\tcn_protocol_connect_token_cache_entry_t* entry_ptr = (cn_protocol_connect_token_cache_entry_t*)cn_hashtable_insert(&cache->table, hmac_bytes, &entry);\n\t\tCN_ASSERT(entry_ptr);\n\t\tentry_ptr->node = oldest_node;\n\t\tcn_list_push_front(&cache->list, entry_ptr->node);\n\t} else {\n\t\tcn_protocol_connect_token_cache_entry_t* entry_ptr = (cn_protocol_connect_token_cache_entry_t*)cn_hashtable_insert(&cache->table, hmac_bytes, &entry);\n\t\tCN_ASSERT(entry_ptr);\n\t\tentry_ptr->node = cn_list_pop_front(&cache->free_list);\n\t\tcn_protocol_connect_token_cache_node_t* entry_node = CN_LIST_HOST(cn_protocol_connect_token_cache_node_t, node, entry_ptr->node);\n\t\tCN_MEMCPY(entry_node->signature.bytes, hmac_bytes, CN_PROTOCOL_SIGNATURE_SIZE);\n\t\tcn_list_push_front(&cache->list, entry_ptr->node);\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_md5.h",
+  "language": "c",
+  "start_line": 67,
+  "end_line": 68,
+  "start_byte": 2787,
+  "end_byte": 2852,
+  "cut": "lines",
+  "removed_text": "/* typedef a 32-bit type */\n  typedef unsigned long int MD5UINT4;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/simulation/cSim/dense.c",
+  "language": "c",
+  "start_line": 213,
+  "end_line": 215,
+  "start_byte": 6695,
+  "end_byte": 6742,
+  "cut": "lines",
+  "removed_text": "\t\t\tFreeModel(model);\n\t\t\tfclose(f);\n\t\t\treturn 8;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/include/MiniFB.h",
+  "language": "c",
+  "start_line": 156,
+  "end_line": 158,
+  "start_byte": 9313,
+  "end_byte": 9334,
+  "cut": "lines",
+  "removed_text": "\n#ifdef __cplusplus\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/emit_pred.py",
+  "language": "python",
+  "start_line": 62,
+  "end_line": 63,
+  "start_byte": 2356,
+  "end_byte": 2525,
+  "cut": "lines",
+  "removed_text": "                    L.append(f\"        a{p}_{b} += v{k} * filterWeights[(n0 + {b}) * {filterStride} + {j * planeStride + i * C} + {k}];\")\n            L.append(f\"    }}\")"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/MiniFB_internal.h",
+  "language": "c",
+  "start_line": 23,
+  "end_line": 28,
+  "start_byte": 952,
+  "end_byte": 1187,
+  "cut": "block",
+  "removed_text": "static inline int\nmfb_pack_pos_id(int32_t pos, uint32_t id) {\n    uint32_t packed = (((uint32_t) pos) & MFB_COMBINED_POS_MASK)\n                    | ((id & MFB_COMBINED_ID_MASK) << MFB_COMBINED_POS_ID_SHIFT);\n    return (int) packed;\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/machineLearning/.benchShim.c",
+  "language": "c",
+  "start_line": 156,
+  "end_line": 158,
+  "start_byte": 5382,
+  "end_byte": 5460,
+  "cut": "block",
+  "removed_text": "static void destroy_6(void) {\n    KGenBilinear_w64_h64_c3_r4_Destroy(&s6_0);\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cSim/dense.c",
+  "language": "c",
+  "start_line": 57,
+  "end_line": 58,
+  "start_byte": 2134,
+  "end_byte": 2200,
+  "cut": "lines",
+  "removed_text": "\t\tfree(model->layers[i].weights);\n\t\tfree(model->layers[i].biases);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_rect.h",
+  "language": "c",
+  "start_line": 15,
+  "end_line": 15,
+  "start_byte": 617,
+  "end_byte": 691,
+  "cut": "lines",
+  "removed_text": "     in a product, an acknowledgment in the product documentation would be"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/openclRaster/raster.h",
+  "language": "c",
+  "start_line": 48,
+  "end_line": 48,
+  "start_byte": 978,
+  "end_byte": 994,
+  "cut": "lines",
+  "removed_text": "typedef struct {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/cute_gl.h",
+  "language": "c",
+  "start_line": 905,
+  "end_line": 911,
+  "start_byte": 24831,
+  "end_byte": 24980,
+  "cut": "block",
+  "removed_text": "if (gl_call_sort_pred_internal(items + i, &pivot))\n\t\t{\n\t\t\tgl_draw_call_t tmp = items[i];\n\t\t\titems[i] = items[low];\n\t\t\titems[low] = tmp;\n\t\t\tlow++;\n\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/refresh_tracked.py",
+  "language": "python",
+  "start_line": 47,
+  "end_line": 49,
+  "start_byte": 1739,
+  "end_byte": 1862,
+  "cut": "lines",
+  "removed_text": "        print(f\"MISMATCH vs HEAD generator: {name} (tracked block is not HEAD output)\")\n        continue\n    if new == old:"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/osmesa_context.h",
+  "language": "c",
+  "start_line": 59,
+  "end_line": 60,
+  "start_byte": 2706,
+  "end_byte": 2780,
+  "cut": "lines",
+  "removed_text": "\n#define _GLFW_PLATFORM_CONTEXT_STATE            _GLFWcontextOSMesa osmesa"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/linux_joystick.h",
+  "language": "c",
+  "start_line": 56,
+  "end_line": 57,
+  "start_byte": 1820,
+  "end_byte": 1875,
+  "cut": "lines",
+  "removed_text": "    int             inotify;\n    int             watch;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_touch.h",
+  "language": "c",
+  "start_line": 48,
+  "end_line": 50,
+  "start_byte": 1380,
+  "end_byte": 1426,
+  "cut": "lines",
+  "removed_text": "    float y;\n    float pressure;\n} SDL_Finger;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_opengl_glext.h",
+  "language": "c",
+  "start_line": 8104,
+  "end_line": 8105,
+  "start_byte": 540644,
+  "end_byte": 540849,
+  "cut": "lines",
+  "removed_text": "GLAPI void APIENTRY glImageTransformParameterivHP (GLenum target, GLenum pname, const GLint *params);\nGLAPI void APIENTRY glImageTransformParameterfvHP (GLenum target, GLenum pname, const GLfloat *params);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/cocoa_joystick.h",
+  "language": "c",
+  "start_line": 53,
+  "end_line": 55,
+  "start_byte": 1791,
+  "end_byte": 1839,
+  "cut": "lines",
+  "removed_text": "    unsigned char*  buttons;\n} _GLFWjoystickNS;\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/asm_tools.py",
+  "language": "python",
+  "start_line": 477,
+  "end_line": 478,
+  "start_byte": 15527,
+  "end_byte": 15637,
+  "cut": "block",
+  "removed_text": "if match and match.group(1) not in mapping:\n                mapping[match.group(1)] = f\".LL{len(mapping) + 1}\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cSim/flightBench.c",
+  "language": "c",
+  "start_line": 93,
+  "end_line": 95,
+  "start_byte": 2830,
+  "end_byte": 2893,
+  "cut": "lines",
+  "removed_text": "} ScenarioResult;\n\nstatic uint32_t fbRngNext(uint32_t *state) {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_version.h",
+  "language": "c",
+  "start_line": 17,
+  "end_line": 19,
+  "start_byte": 730,
+  "end_byte": 935,
+  "cut": "lines",
+  "removed_text": "  2. Altered source versions must be plainly marked as such, and must not be\n     misrepresented as being the original software.\n  3. This notice may not be removed or altered from any source distribution."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/machineLearning/bench/bench.py",
+  "language": "python",
+  "start_line": 30,
+  "end_line": 30,
+  "start_byte": 1102,
+  "end_byte": 1163,
+  "cut": "lines",
+  "removed_text": "                              capture_output=True, text=True)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_loadso.h",
+  "language": "c",
+  "start_line": 16,
+  "end_line": 18,
+  "start_byte": 692,
+  "end_byte": 858,
+  "cut": "lines",
+  "removed_text": "     appreciated but is not required.\n  2. Altered source versions must be plainly marked as such, and must not be\n     misrepresented as being the original software."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_shape.h",
+  "language": "c",
+  "start_line": 97,
+  "end_line": 99,
+  "start_byte": 3800,
+  "end_byte": 3940,
+  "cut": "lines",
+  "removed_text": "} SDL_WindowShapeParams;\n\n/** \\brief A struct that tags the SDL_WindowShapeParams union with an enum describing the type of its contents. */"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_config_psp.h",
+  "language": "c",
+  "start_line": 137,
+  "end_line": 137,
+  "start_byte": 3555,
+  "end_byte": 3587,
+  "cut": "lines",
+  "removed_text": "#define SDL_HAPTIC_DISABLED    1"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/render/gpu/kernels/cloadrendering/cload.h",
+  "language": "c",
+  "start_line": 6,
+  "end_line": 8,
+  "start_byte": 98,
+  "end_byte": 154,
+  "cut": "lines",
+  "removed_text": "#include \"../../../../object/format.h\"\n\ntypedef struct {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/xkb_unicode.c",
+  "language": "c",
+  "start_line": 880,
+  "end_line": 883,
+  "start_byte": 21245,
+  "end_byte": 21359,
+  "cut": "block",
+  "removed_text": "f (keysymtab[mid].keysym > keysym)\n            max = mid - 1;\n        else\n            return keysymtab[mid].ucs;\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/win32_time.c",
+  "language": "c",
+  "start_line": 58,
+  "end_line": 68,
+  "start_byte": 2082,
+  "end_byte": 2331,
+  "cut": "block",
+  "removed_text": "int64_t _glfwPlatformGetTimerValue(void)\n{\n    if (_glfw.win32_time.hasPC)\n    {\n        uint64_t value;\n        QueryPerformanceCounter((LARGE_INTEGER*) &value);\n        return value;\n    }\n    else\n        return (uint64_t) _glfw_timeGetTime();\n}\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/wayland/generated/xdg-shell-client-protocol.h",
+  "language": "c",
+  "start_line": 962,
+  "end_line": 967,
+  "start_byte": 36589,
+  "end_byte": 36880,
+  "cut": "block",
+  "removed_text": "d\nxdg_positioner_set_parent_configure(struct xdg_positioner *xdg_positioner, uint32_t serial)\n{\n\twl_proxy_marshal_flags((struct wl_proxy *) xdg_positioner,\n\t\t\t XDG_POSITIONER_SET_PARENT_CONFIGURE, NULL, wl_proxy_get_version((struct wl_proxy *) xdg_positioner), 0, serial);\n}\n\n#ifndef XDG_SUR"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/getFunc.py",
+  "language": "python",
+  "start_line": 239,
+  "end_line": 241,
+  "start_byte": 7949,
+  "end_byte": 8091,
+  "cut": "lines",
+  "removed_text": "    Lines consuming >= threshold% of samples are prefixed with /* HOT X.X% */.\n    Requires perf.data from a previous makeFlame() run.\n    \"\"\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_clipboard.h",
+  "language": "c",
+  "start_line": 28,
+  "end_line": 28,
+  "start_byte": 1020,
+  "end_byte": 1044,
+  "cut": "lines",
+  "removed_text": "#ifndef _SDL_clipboard_h"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/cute_tls.h",
+  "language": "c",
+  "start_line": 1187,
+  "end_line": 1187,
+  "start_byte": 41362,
+  "end_byte": 41368,
+  "cut": "lines",
+  "removed_text": "\t\t\t\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/cute_c2.h",
+  "language": "c",
+  "start_line": 1413,
+  "end_line": 1422,
+  "start_byte": 44351,
+  "end_byte": 44512,
+  "cut": "block",
+  "removed_text": "if (db < 0)\n\t\t{\n\t\t\tc2v e = c2Sub(ap, c2Mulvs(n, (da / c2Dot(n, n))));\n\t\t\td2 = c2Dot(e, e);\n\t\t}\n\t\telse\n\t\t{\n\t\t\tc2v bp = c2Sub(A.p, B.b);\n\t\t\td2 = c2Dot(bp, bp);\n\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/modelEditor/js/binio.js",
+  "language": "javascript",
+  "start_line": 193,
+  "end_line": 196,
+  "start_byte": 8013,
+  "end_byte": 8154,
+  "cut": "block",
+  "removed_text": "function readTexelMaterial(atlasView, texelCount, texel) {\n\tconst o = texelCount * 7 + texel * 2;\n\treturn [atlasView[o], atlasView[o + 1]];\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_opengles.h",
+  "language": "c",
+  "start_line": 35,
+  "end_line": 36,
+  "start_byte": 1205,
+  "end_byte": 1212,
+  "cut": "lines",
+  "removed_text": "#endif\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/gl/MiniFB_GL.c",
+  "language": "c",
+  "start_line": 393,
+  "end_line": 396,
+  "start_byte": 13337,
+  "end_byte": 13546,
+  "cut": "block",
+  "removed_text": "if (!glXMakeCurrent(window_data_specific->display, window_data_specific->window, window_data_specific->context)) {\n        MFB_LOG(MFB_LOG_WARNING, \"glXMakeCurrent failed during redraw\");\n        return;\n    }"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/s1114/k.h",
+  "language": "c",
+  "start_line": 126,
+  "end_line": 130,
+  "start_byte": 4003,
+  "end_byte": 4137,
+  "cut": "block",
+  "removed_text": "if (layer.hostWeights == NULL) {\n\t\tprintf(\"[KGen] weights allocation failed\\n\");\n\t\tCL_Pipeline_Destroy(&layer.pip);\n\t\treturn layer;\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/machineLearning/bench/reference.py",
+  "language": "python",
+  "start_line": 30,
+  "end_line": 31,
+  "start_byte": 898,
+  "end_byte": 940,
+  "cut": "block",
+  "removed_text": "if kind == 2:\n        return torch.tanh(t)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_error.h",
+  "language": "c",
+  "start_line": 50,
+  "end_line": 52,
+  "start_byte": 1617,
+  "end_byte": 1679,
+  "cut": "lines",
+  "removed_text": " */\n/* @{ */\n#define SDL_OutOfMemory()   SDL_Error(SDL_ENOMEM)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/s029/ab.py",
+  "language": "python",
+  "start_line": 24,
+  "end_line": 25,
+  "start_byte": 1507,
+  "end_byte": 1677,
+  "cut": "lines",
+  "removed_text": "             \"chain:c32x32x3k3n16-p32x32x16q2-c16x16x16k5n8-d2048>10-s10\",\n             \"chain:c14x14x4k3n16-ps14x14x4r2\", \"chain:c28x28x1k3n9-ps28x28x1r3-c84x84x1k5n4\"},"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_video.h",
+  "language": "c",
+  "start_line": 99,
+  "end_line": 100,
+  "start_byte": 2848,
+  "end_byte": 2972,
+  "cut": "lines",
+  "removed_text": "    /* !!! FIXME: change this to name = (1<<x). */\n    SDL_WINDOW_FULLSCREEN = 0x00000001,         /**< fullscreen window */"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_opengles2_gl2.h",
+  "language": "c",
+  "start_line": 603,
+  "end_line": 605,
+  "start_byte": 30681,
+  "end_byte": 30898,
+  "cut": "lines",
+  "removed_text": "GL_APICALL void         GL_APIENTRY glUseProgram (GLuint program);\nGL_APICALL void         GL_APIENTRY glValidateProgram (GLuint program);\nGL_APICALL void         GL_APIENTRY glVertexAttrib1f (GLuint indx, GLfloat x);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL.h",
+  "language": "c",
+  "start_line": 36,
+  "end_line": 37,
+  "start_byte": 1138,
+  "end_byte": 1187,
+  "cut": "lines",
+  "removed_text": "#include \"SDL_audio.h\"\n#include \"SDL_clipboard.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_shape.h",
+  "language": "c",
+  "start_line": 89,
+  "end_line": 91,
+  "start_byte": 3436,
+  "end_byte": 3572,
+  "cut": "lines",
+  "removed_text": "\n#define SDL_SHAPEMODEALPHA(mode) (mode == ShapeModeDefault || mode == ShapeModeBinarizeAlpha || mode == ShapeModeReverseBinarizeAlpha)\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/render/gpu/kernels/loadBuffers/loadBuffers.c",
+  "language": "c",
+  "start_line": 88,
+  "end_line": 90,
+  "start_byte": 2499,
+  "end_byte": 2546,
+  "cut": "lines",
+  "removed_text": "\tCL_CheckError(err, \"updateObjectPosition\");\n}\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/examples/hidpi.c",
+  "language": "c",
+  "start_line": 44,
+  "end_line": 45,
+  "start_byte": 1490,
+  "end_byte": 1612,
+  "cut": "block",
+  "removed_text": "if (mfb_update_ex(window_high, g_buffer_high, DIMEN_HIGH, DIMEN_HIGH) != MFB_STATE_OK)\n                window_high = NULL;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/util/glWin/glWin.c",
+  "language": "c",
+  "start_line": 296,
+  "end_line": 298,
+  "start_byte": 9363,
+  "end_byte": 9398,
+  "cut": "lines",
+  "removed_text": "\t\tmfb_close(win);\n\t\treturn NULL;\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_images.h",
+  "language": "c",
+  "start_line": 67,
+  "end_line": 68,
+  "start_byte": 1915,
+  "end_byte": 1999,
+  "cut": "lines",
+  "removed_text": "SDL_Surface *SDLTest_ImagePrimitives();\nSDL_Surface *SDLTest_ImagePrimitivesBlend();"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/render/gpu/kernels/loadBuffers/loadBuffers.h",
+  "language": "c",
+  "start_line": 52,
+  "end_line": 53,
+  "start_byte": 2697,
+  "end_byte": 2854,
+  "cut": "lines",
+  "removed_text": "// the functions above and the index of the single object that moved.\nvoid updateObjectPosition(CL_Buffer *buf, Object *objects, int index, CL_Context *ctx);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_assert.h",
+  "language": "c",
+  "start_line": 157,
+  "end_line": 157,
+  "start_byte": 5683,
+  "end_byte": 5720,
+  "cut": "block",
+  "removed_text": "while (SDL_NULL_WHILE_LOOP_CONDITION)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_rwops.h",
+  "language": "c",
+  "start_line": 29,
+  "end_line": 31,
+  "start_byte": 1111,
+  "end_byte": 1153,
+  "cut": "lines",
+  "removed_text": "#ifndef _SDL_rwops_h\n#define _SDL_rwops_h\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/fsr1/FidelityFX-FSR/sample/src/DX12/FSR_Filter.h",
+  "language": "c",
+  "start_line": 35,
+  "end_line": 36,
+  "start_byte": 1795,
+  "end_byte": 1804,
+  "cut": "lines",
+  "removed_text": "\nprivate:"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_opengles2_khrplatform.h",
+  "language": "c",
+  "start_line": 186,
+  "end_line": 187,
+  "start_byte": 7297,
+  "end_byte": 7370,
+  "cut": "lines",
+  "removed_text": "typedef unsigned long long int  khronos_uint64_t;\n#endif /* __arch64__ */"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/main.c",
+  "language": "c",
+  "start_line": 100,
+  "end_line": 121,
+  "start_byte": 2093,
+  "end_byte": 2469,
+  "cut": "block",
+  "removed_text": "for (int j = 0; j < 4; ++j)\n\t\t{\n\t\t\tfloat x = quad[j].x;\n\t\t\tfloat y = quad[j].y;\n\n\t\t\t// rotate sprite about origin\n\t\t\tfloat x0 = s->c * x - s->s * y;\n\t\t\tfloat y0 = s->s * x + s->c * y;\n\t\t\tx = x0;\n\t\t\ty = y0;\n\n\t\t\t// scale sprite about origin\n\t\t\tx *= s->sx;\n\t\t\ty *= s->sy;\n\n\t\t\t// translate sprite into the world\n\t\t\tx += s->x;\n\t\t\ty += s->y;\n\n\t\t\tquad[j].x = x;\n\t\t\tquad[j].y = y;\n\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_test_assert.h",
+  "language": "c",
+  "start_line": 11,
+  "end_line": 11,
+  "start_byte": 419,
+  "end_byte": 467,
+  "cut": "lines",
+  "removed_text": "  freely, subject to the following restrictions:"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_assert.h",
+  "language": "c",
+  "start_line": 85,
+  "end_line": 87,
+  "start_byte": 2964,
+  "end_byte": 3059,
+  "cut": "lines",
+  "removed_text": "...which would cause compiles to complain that somevalue is unused if we\ndisable assertions.\n*/"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_render.h",
+  "language": "c",
+  "start_line": 72,
+  "end_line": 74,
+  "start_byte": 2645,
+  "end_byte": 2743,
+  "cut": "lines",
+  "removed_text": "                                                     rendering to texture */\n} SDL_RendererFlags;\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/examples/multiple_windows.c",
+  "language": "c",
+  "start_line": 51,
+  "end_line": 53,
+  "start_byte": 1548,
+  "end_byte": 1612,
+  "cut": "block",
+  "removed_text": "if (key == MFB_KB_KEY_ESCAPE) {\n        mfb_close(window);\n    }"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/simulation/cSim/flightControl.c",
+  "language": "c",
+  "start_line": 162,
+  "end_line": 163,
+  "start_byte": 6667,
+  "end_byte": 6745,
+  "cut": "lines",
+  "removed_text": "void addLog(Logs *logs, PlaneControlLogs log) {\n\tif (logs->len >= logs->cap) {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/presets.go",
+  "language": "go",
+  "start_line": 903,
+  "end_line": 905,
+  "start_byte": 23003,
+  "end_byte": 23097,
+  "cut": "lines",
+  "removed_text": "\n// NewCessna172: light straight-wing trainer (experimental here).\nfunc NewCessna172() Plane {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_net/client/cute_time.h",
+  "language": "c",
+  "start_line": 120,
+  "end_line": 121,
+  "start_byte": 3201,
+  "end_byte": 3290,
+  "cut": "lines",
+  "removed_text": "\t\tQueryPerformanceCounter(&now);\n\t\treturn (int64_t)(now.QuadPart - timer->prev.QuadPart);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/glad/glad.h",
+  "language": "c",
+  "start_line": 138,
+  "end_line": 138,
+  "start_byte": 3590,
+  "end_byte": 3726,
+  "cut": "lines",
+  "removed_text": "typedef void (APIENTRY *GLDEBUGPROCAMD)(GLuint id,GLenum category,GLenum severity,GLsizei length,const GLchar *message,void *userParam);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/include/MiniFB_types.h",
+  "language": "c",
+  "start_line": 16,
+  "end_line": 16,
+  "start_byte": 520,
+  "end_byte": 601,
+  "cut": "lines",
+  "removed_text": "typedef void(*mfb_char_input_func)(struct mfb_window *window, unsigned int code);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/fsr1/FidelityFX-FSR/sample/src/VK/stdafx.h",
+  "language": "c",
+  "start_line": 63,
+  "end_line": 64,
+  "start_byte": 2360,
+  "end_byte": 2392,
+  "cut": "lines",
+  "removed_text": "#include \"GLTF/GltfDepthPass.h\"\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_render.h",
+  "language": "c",
+  "start_line": 499,
+  "end_line": 500,
+  "start_byte": 18725,
+  "end_byte": 18824,
+  "cut": "lines",
+  "removed_text": " */\nextern DECLSPEC void SDLCALL SDL_RenderGetLogicalSize(SDL_Renderer * renderer, int *w, int *h);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/win32_window.c",
+  "language": "c",
+  "start_line": 1549,
+  "end_line": 1552,
+  "start_byte": 45795,
+  "end_byte": 45878,
+  "cut": "block",
+  "removed_text": "nt _glfwPlatformGetKeyScancode(int key)\n{\n    return _glfw.win32.scancodes[key];\n}\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_gamecontroller.h",
+  "language": "c",
+  "start_line": 171,
+  "end_line": 172,
+  "start_byte": 6126,
+  "end_byte": 6217,
+  "cut": "lines",
+  "removed_text": " */\nextern DECLSPEC SDL_GameController *SDLCALL SDL_GameControllerOpen(int joystick_index);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/nsgl_context.h",
+  "language": "c",
+  "start_line": 50,
+  "end_line": 51,
+  "start_byte": 1717,
+  "end_byte": 1737,
+  "cut": "lines",
+  "removed_text": "} _GLFWlibraryNSGL;\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/glfw3.h",
+  "language": "c",
+  "start_line": 627,
+  "end_line": 629,
+  "start_byte": 21775,
+  "end_byte": 21855,
+  "cut": "lines",
+  "removed_text": " *  the user, as appropriate.\n */\n#define GLFW_FORMAT_UNAVAILABLE     0x00010009"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/s029/plan_diff.py",
+  "language": "python",
+  "start_line": 15,
+  "end_line": 15,
+  "start_byte": 611,
+  "end_byte": 661,
+  "cut": "lines",
+  "removed_text": "             (16, 16, 6, 7, 4), (8, 8, 32, 1, 8)],"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cmd/main.go",
+  "language": "go",
+  "start_line": 34,
+  "end_line": 37,
+  "start_byte": 1041,
+  "end_byte": 1174,
+  "cut": "block",
+  "removed_text": "if err := p.plane.ExportPlaneToBinary(path); err != nil {\n\t\t\tfmt.Fprintf(os.Stderr, \"export %s: %v\\n\", p.name, err)\n\t\t\tos.Exit(1)\n\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/hexDump/hexDump.c",
+  "language": "c",
+  "start_line": 61,
+  "end_line": 63,
+  "start_byte": 1935,
+  "end_byte": 2000,
+  "cut": "lines",
+  "removed_text": "\t\t\t\t   zeroStart, zeroStart, row);\n\t\t\tinZeroRun = 0;\n\t\t\tcontinue;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_opengl.h",
+  "language": "c",
+  "start_line": 1526,
+  "end_line": 1527,
+  "start_byte": 53546,
+  "end_byte": 53636,
+  "cut": "lines",
+  "removed_text": "#define GL_SMOOTH_LINE_WIDTH_RANGE\t\t0x0B22\n#define GL_SMOOTH_LINE_WIDTH_GRANULARITY\t0x0B23"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/linux_joystick.c",
+  "language": "c",
+  "start_line": 251,
+  "end_line": 253,
+  "start_byte": 7187,
+  "end_byte": 7246,
+  "cut": "lines",
+  "removed_text": "    int i;\n\n    for (i = 0;  i <= GLFW_JOYSTICK_LAST;  i++)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/osmesa_init.c",
+  "language": "c",
+  "start_line": 34,
+  "end_line": 36,
+  "start_byte": 1484,
+  "end_byte": 1514,
+  "cut": "lines",
+  "removed_text": "\nint _glfwPlatformInit(void)\n{"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/machineLearning/bench/kernelBench.c",
+  "language": "c",
+  "start_line": 283,
+  "end_line": 286,
+  "start_byte": 8731,
+  "end_byte": 8831,
+  "cut": "block",
+  "removed_text": "if (fields < 12) {\n\t\t\tMlLogError(\"bad manifest row (%d fields): %s\", fields, line);\n\t\t\tcontinue;\n\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/cute_sync.h",
+  "language": "c",
+  "start_line": 1258,
+  "end_line": 1262,
+  "start_byte": 32938,
+  "end_byte": 33053,
+  "cut": "block",
+  "removed_text": "if (pool->task_count) {\n\t\t*task = pool->tasks[--pool->task_count];\n\t\tcute_unlock(&pool->task_mutex);\n\t\treturn 1;\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/MiniFB_linux.c",
+  "language": "c",
+  "start_line": 21,
+  "end_line": 23,
+  "start_byte": 430,
+  "end_byte": 456,
+  "cut": "lines",
+  "removed_text": "        return 0.0;\n    }\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/object/material/material.h",
+  "language": "c",
+  "start_line": 49,
+  "end_line": 51,
+  "start_byte": 1493,
+  "end_byte": 1684,
+  "cut": "block",
+  "removed_text": "static inline Material Material_Make(float3 color, float roughness, float metallic, float emission, Textures *textures) {\n\treturn (Material){color, roughness, metallic, emission, textures};\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/render/color/color.c",
+  "language": "c",
+  "start_line": 192,
+  "end_line": 193,
+  "start_byte": 6226,
+  "end_byte": 6300,
+  "cut": "lines",
+  "removed_text": "\t\t\tfloat d = camera->depthBuffer[i];\n\t\t\tif (d <= 0.0f || d >= DEPTH_FAR) {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/x11/X11MiniFB_scale_funcs.h",
+  "language": "c",
+  "start_line": 5,
+  "end_line": 6,
+  "start_byte": 57,
+  "end_byte": 74,
+  "cut": "lines",
+  "removed_text": "\ntypedef struct {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/machineLearning/.benchGen.h",
+  "language": "c",
+  "start_line": 1547,
+  "end_line": 1551,
+  "start_byte": 76207,
+  "end_byte": 76341,
+  "cut": "block",
+  "removed_text": "if (layer.hostWeights == NULL) {\n\t\tprintf(\"[KGen] weights allocation failed\\n\");\n\t\tCL_Pipeline_Destroy(&layer.pip);\n\t\treturn layer;\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/client/gameClient.h",
+  "language": "c",
+  "start_line": 37,
+  "end_line": 38,
+  "start_byte": 658,
+  "end_byte": 769,
+  "cut": "lines",
+  "removed_text": "void idRegister_Remove(idRegister *reg, uint32 Id);\nbool idRegister_Contains(const idRegister *reg, uint32 Id);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glad/glad.c",
+  "language": "c",
+  "start_line": 1544,
+  "end_line": 1566,
+  "start_byte": 83708,
+  "end_byte": 85520,
+  "cut": "block",
+  "removed_text": "static void load_GL_ARB_robustness(GLADloadproc load) {\n\tif(!GLAD_GL_ARB_robustness) return;\n\tglad_glGetGraphicsResetStatusARB = (PFNGLGETGRAPHICSRESETSTATUSARBPROC)load(\"glGetGraphicsResetStatusARB\");\n\tglad_glGetnTexImageARB = (PFNGLGETNTEXIMAGEARBPROC)load(\"glGetnTexImageARB\");\n\tglad_glReadnPixelsARB = (PFNGLREADNPIXELSARBPROC)load(\"glReadnPixelsARB\");\n\tglad_glGetnCompressedTexImageARB = (PFNGLGETNCOMPRESSEDTEXIMAGEARBPROC)load(\"glGetnCompressedTexImageARB\");\n\tglad_glGetnUniformfvARB = (PFNGLGETNUNIFORMFVARBPROC)load(\"glGetnUniformfvARB\");\n\tglad_glGetnUniformivARB = (PFNGLGETNUNIFORMIVARBPROC)load(\"glGetnUniformivARB\");\n\tglad_glGetnUniformuivARB = (PFNGLGETNUNIFORMUIVARBPROC)load(\"glGetnUniformuivARB\");\n\tglad_glGetnUniformdvARB = (PFNGLGETNUNIFORMDVARBPROC)load(\"glGetnUniformdvARB\");\n\tglad_glGetnMapdvARB = (PFNGLGETNMAPDVARBPROC)load(\"glGetnMapdvARB\");\n\tglad_glGetnMapfvARB = (PFNGLGETNMAPFVARBPROC)load(\"glGetnMapfvARB\");\n\tglad_glGetnMapivARB = (PFNGLGETNMAPIVARBPROC)load(\"glGetnMapivARB\");\n\tglad_glGetnPixelMapfvARB = (PFNGLGETNPIXELMAPFVARBPROC)load(\"glGetnPixelMapfvARB\");\n\tglad_glGetnPixelMapuivARB = (PFNGLGETNPIXELMAPUIVARBPROC)load(\"glGetnPixelMapuivARB\");\n\tglad_glGetnPixelMapusvARB = (PFNGLGETNPIXELMAPUSVARBPROC)load(\"glGetnPixelMapusvARB\");\n\tglad_glGetnPolygonStippleARB = (PFNGLGETNPOLYGONSTIPPLEARBPROC)load(\"glGetnPolygonStippleARB\");\n\tglad_glGetnColorTableARB = (PFNGLGETNCOLORTABLEARBPROC)load(\"glGetnColorTableARB\");\n\tglad_glGetnConvolutionFilterARB = (PFNGLGETNCONVOLUTIONFILTERARBPROC)load(\"glGetnConvolutionFilterARB\");\n\tglad_glGetnSeparableFilterARB = (PFNGLGETNSEPARABLEFILTERARBPROC)load(\"glGetnSeparableFilterARB\");\n\tglad_glGetnHistogramARB = (PFNGLGETNHISTOGRAMARBPROC)load(\"glGetnHistogramARB\");\n\tglad_glGetnMinmaxARB = (PFNGLGETNMINMAXARBPROC)load(\"glGetnMinmaxARB\");\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/tests/test_quick_ask.py",
+  "language": "python",
+  "start_line": 141,
+  "end_line": 143,
+  "start_byte": 4302,
+  "end_byte": 4436,
+  "cut": "lines",
+  "removed_text": "        }))\n        result = self.call(recorder, question=\"Which?\", context=\"some ctx\",\n                           choices=[\"a\", \"b\"])"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_error.h",
+  "language": "c",
+  "start_line": 70,
+  "end_line": 71,
+  "start_byte": 2175,
+  "end_byte": 2183,
+  "cut": "lines",
+  "removed_text": "}\n#endif"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/posix_time.h",
+  "language": "c",
+  "start_line": 43,
+  "end_line": 45,
+  "start_byte": 1519,
+  "end_byte": 1538,
+  "cut": "lines",
+  "removed_text": "} _GLFWtimePOSIX;\n\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/KHR/khrplatform.h",
+  "language": "c",
+  "start_line": 162,
+  "end_line": 163,
+  "start_byte": 6593,
+  "end_byte": 6645,
+  "cut": "lines",
+  "removed_text": "#elif defined(_WIN32) && !defined(__SCITECH_SNAP__)\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/fsr1/FidelityFX-FSR/ffx-fsr/ffx_fsr1.h",
+  "language": "c",
+  "start_line": 1054,
+  "end_line": 1055,
+  "start_byte": 53339,
+  "end_byte": 53493,
+  "cut": "block",
+  "removed_text": "void FsrSrtmInvHx2(inout AH2 cR,inout AH2 cG,inout AH2 cB){\n  AH2 rcp=ARcpH2(max(AH2_(1.0/32768.0),AH2_(1.0)-AMax3H2(cR,cG,cB)));cR*=rcp;cG*=rcp;cB*=rcp;}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/object/material/material.c",
+  "language": "c",
+  "start_line": 25,
+  "end_line": 28,
+  "start_byte": 707,
+  "end_byte": 801,
+  "cut": "block",
+  "removed_text": "if (lib->entries[j].textures == lib->entries[i].textures) {\n\t\t\t\tduplicate = 1;\n\t\t\t\tbreak;\n\t\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/win32_monitor.c",
+  "language": "c",
+  "start_line": 126,
+  "end_line": 130,
+  "start_byte": 4279,
+  "end_byte": 4415,
+  "cut": "block",
+  "removed_text": "f (EnumDisplayDevicesW(adapter.DeviceName, 0, &display, 0))\n        {\n            hasDisplays = GLFW_TRUE;\n            break;\n        }\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/glad.c",
+  "language": "c",
+  "start_line": 53,
+  "end_line": 55,
+  "start_byte": 1248,
+  "end_byte": 1289,
+  "cut": "lines",
+  "removed_text": "static\nint open_gl(void) {\n#ifndef IS_UWP"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_bits.h",
+  "language": "c",
+  "start_line": 76,
+  "end_line": 83,
+  "start_byte": 2199,
+  "end_byte": 2331,
+  "cut": "block",
+  "removed_text": "for (i = 4; i >= 0; i--)\n    {\n        if (x & b[i])\n        {\n            x >>= S[i];\n            msbIndex |= S[i];\n        }\n    }"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/close_code.h",
+  "language": "c",
+  "start_line": 16,
+  "end_line": 16,
+  "start_byte": 692,
+  "end_byte": 729,
+  "cut": "lines",
+  "removed_text": "     appreciated but is not required."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_main.h",
+  "language": "c",
+  "start_line": 20,
+  "end_line": 22,
+  "start_byte": 936,
+  "end_byte": 959,
+  "cut": "lines",
+  "removed_text": "*/\n\n#ifndef _SDL_main_h"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/wayland/generated/fractional-scale-v1-protocol.c",
+  "language": "c",
+  "start_line": 58,
+  "end_line": 59,
+  "start_byte": 2179,
+  "end_byte": 2191,
+  "cut": "lines",
+  "removed_text": "\t0, NULL,\n};"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_config_android.h",
+  "language": "c",
+  "start_line": 6,
+  "end_line": 6,
+  "start_byte": 159,
+  "end_byte": 231,
+  "cut": "lines",
+  "removed_text": "  warranty.  In no event will the authors be held liable for any damages"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/include/MiniFB_cpp.h",
+  "language": "c",
+  "start_line": 58,
+  "end_line": 58,
+  "start_byte": 3099,
+  "end_byte": 3116,
+  "cut": "block",
+  "removed_text": "m_window(NULL) {}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/WindowData.h",
+  "language": "c",
+  "start_line": 26,
+  "end_line": 27,
+  "start_byte": 750,
+  "end_byte": 834,
+  "cut": "lines",
+  "removed_text": "    uint32_t                window_width;\n    uint32_t                window_height;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_audio.h",
+  "language": "c",
+  "start_line": 74,
+  "end_line": 76,
+  "start_byte": 2169,
+  "end_byte": 2346,
+  "cut": "lines",
+  "removed_text": "#define SDL_AUDIO_MASK_SIGNED        (1<<15)\n#define SDL_AUDIO_BITSIZE(x)         (x & SDL_AUDIO_MASK_BITSIZE)\n#define SDL_AUDIO_ISFLOAT(x)         (x & SDL_AUDIO_MASK_DATATYPE)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_gesture.h",
+  "language": "c",
+  "start_line": 41,
+  "end_line": 42,
+  "start_byte": 1272,
+  "end_byte": 1291,
+  "cut": "lines",
+  "removed_text": "extern \"C\" {\n#endif"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/win32_init.c",
+  "language": "c",
+  "start_line": 316,
+  "end_line": 321,
+  "start_byte": 12327,
+  "end_byte": 12483,
+  "cut": "block",
+  "removed_text": "f (!window)\n    {\n        _glfwInputError(GLFW_PLATFORM_ERROR,\n                        \"Win32: Failed to create helper window\");\n        return NULL;\n    }\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scripts/session-follow.py",
+  "language": "python",
+  "start_line": 122,
+  "end_line": 126,
+  "start_byte": 4663,
+  "end_byte": 4774,
+  "cut": "block",
+  "removed_text": "try:\n        with open(path, \"rb\") as fh:\n            data = fh.read()\n    except OSError:\n        return \"\", 0"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/render/gpu/format.h",
+  "language": "c",
+  "start_line": 21,
+  "end_line": 21,
+  "start_byte": 339,
+  "end_byte": 354,
+  "cut": "lines",
+  "removed_text": "\tchar name[64];"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_gamecontroller.h",
+  "language": "c",
+  "start_line": 186,
+  "end_line": 188,
+  "start_byte": 6639,
+  "end_byte": 6774,
+  "cut": "lines",
+  "removed_text": " *  or SDL_FALSE if it has not.\n */\nextern DECLSPEC SDL_bool SDLCALL SDL_GameControllerGetAttached(SDL_GameController *gamecontroller);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/wayland/generated/xdg-decoration-protocol.c",
+  "language": "c",
+  "start_line": 71,
+  "end_line": 72,
+  "start_byte": 2604,
+  "end_byte": 2717,
+  "cut": "lines",
+  "removed_text": "WL_PRIVATE const struct wl_interface zxdg_toplevel_decoration_v1_interface = {\n\t\"zxdg_toplevel_decoration_v1\", 1,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/fsr1/FidelityFX-FSR/sample/src/DX12/stdafx.h",
+  "language": "c",
+  "start_line": 51,
+  "end_line": 53,
+  "start_byte": 1996,
+  "end_byte": 2082,
+  "cut": "lines",
+  "removed_text": "#include \"Base/FreeSyncHDR.h\"\n#include \"Base/SwapChain.h\"\n#include \"Base/UploadHeap.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/simulation/cSim/flightBench.c",
+  "language": "c",
+  "start_line": 581,
+  "end_line": 592,
+  "start_byte": 19346,
+  "end_byte": 19690,
+  "cut": "block",
+  "removed_text": "for (int i = 0; i < count; i++) {\n\t\t\tif (results[i].scenario->kind != (TargetKind)tier) {\n\t\t\t\tcontinue;\n\t\t\t}\n\t\t\tmissSum += results[i].miss;\n\t\t\teffortSum += results[i].effort;\n\t\t\tcostSum += results[i].costUs;\n\t\t\thits += results[i].hit ? 1 : 0;\n\t\t\tsatSteps += results[i].satSteps;\n\t\t\tif (results[i].hit) tHitSum += results[i].tHit;\n\t\t\tseen++;\n\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/tests/test_openrouter_route.py",
+  "language": "python",
+  "start_line": 603,
+  "end_line": 622,
+  "start_byte": 25862,
+  "end_byte": 26954,
+  "cut": "block",
+  "removed_text": "def test_observer_stores_streamed_reasoning(self):\n        tap = proxy._ResponseTap(True)\n        events = [\n            {\"choices\": [{\"delta\": {\"reasoning_content\": \"step 1; \"}}]},\n            {\"choices\": [{\"delta\": {\"content\": \"I will call \"}}]},\n            {\"choices\": [{\"delta\": {\"tool_calls\": [\n                {\"index\": 0, \"id\": \"call_z\",\n                 \"function\": {\"name\": \"get_time\", \"arguments\": \"{}\"}}]}}]},\n            {\"choices\": [{\"delta\": {\"content\": \"get_time.\"}}]},\n        ]\n        for event in events:\n            tap.feed(b\"data: \" + json.dumps(event).encode() + b\"\\n\\n\")\n        proxy._reasoning_observe(\"conv-s\", {\"upstream\": \"deepseek\"}, tap)\n        body = {\"messages\": [\n            {\"role\": \"assistant\", \"content\": \"I will call get_time.\",\n             \"tool_calls\": [{\"id\": \"call_z\", \"function\": {\n                 \"name\": \"get_time\", \"arguments\": \"{}\"}}]}]}\n        cached, backfilled = proxy._reasoning_replay(\"conv-s\", body)\n        self.assertEqual((cached, backfilled), (1, 0))\n        self.assertEqual(body[\"messages\"][0][\"reasoning_content\"], \"step 1; \")"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/gen_proto.py",
+  "language": "python",
+  "start_line": 5,
+  "end_line": 8,
+  "start_byte": 116,
+  "end_byte": 273,
+  "cut": "block",
+  "removed_text": "def offset(W, C, dy, dx, yv, xv):\n    gy = f\"({yv} {dy:+d})\" if dy else yv\n    gx = f\"({xv} {dx:+d})\" if dx else xv\n    return f\"{gy} * {W * C} + {gx} * {C}\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/posix_time.h",
+  "language": "c",
+  "start_line": 29,
+  "end_line": 29,
+  "start_byte": 1272,
+  "end_byte": 1300,
+  "cut": "lines",
+  "removed_text": "#define _glfw3_posix_time_h_"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_opengles.h",
+  "language": "c",
+  "start_line": 16,
+  "end_line": 16,
+  "start_byte": 692,
+  "end_byte": 729,
+  "cut": "lines",
+  "removed_text": "     appreciated but is not required."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/bench/exampleBench.c",
+  "language": "c",
+  "start_line": 93,
+  "end_line": 98,
+  "start_byte": 2572,
+  "end_byte": 2731,
+  "cut": "block",
+  "removed_text": " (r1 != r2) {\n\t\tprintf(\"CORRECTNESS FAIL: baseline=%llu optimized=%llu\\n\",\n\t\t\t   (unsigned long long)r1, (unsigned long long)r2);\n\t\tfree(arr);\n\t\treturn 1;\n\t}\n\t"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/fsr1/FidelityFX-FSR/ffx-fsr/ffx_a.h",
+  "language": "c",
+  "start_line": 2615,
+  "end_line": 2616,
+  "start_byte": 178701,
+  "end_byte": 178886,
+  "cut": "lines",
+  "removed_text": " AF4 opAAddF4(outAF4 d,inAF4 a,inAF4 b){d=a+b;return d;}\n//------------------------------------------------------------------------------------------------------------------------------"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/machineLearning/bench/kernelBench.h",
+  "language": "c",
+  "start_line": 9,
+  "end_line": 9,
+  "start_byte": 382,
+  "end_byte": 418,
+  "cut": "lines",
+  "removed_text": "#include \"../../render/gpu/format.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/osmesa_platform.h",
+  "language": "c",
+  "start_line": 57,
+  "end_line": 58,
+  "start_byte": 2121,
+  "end_byte": 2156,
+  "cut": "lines",
+  "removed_text": "//\ntypedef struct _GLFWwindowOSMesa"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/cute_sound.h",
+  "language": "c",
+  "start_line": 1382,
+  "end_line": 1385,
+  "start_byte": 44181,
+  "end_byte": 44249,
+  "cut": "block",
+  "removed_text": "if (!samples_needed) {\n\t\tSDL_UnlockMutex(s_ctx->mutex);\n\t\treturn;\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/glfw3native.h",
+  "language": "c",
+  "start_line": 474,
+  "end_line": 476,
+  "start_byte": 14441,
+  "end_byte": 14556,
+  "cut": "lines",
+  "removed_text": " */\nGLFWAPI int glfwGetOSMesaColorBuffer(GLFWwindow* window, int* width, int* height, int* format, void** buffer);\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/KHR/khrplatform.h",
+  "language": "c",
+  "start_line": 276,
+  "end_line": 278,
+  "start_byte": 9849,
+  "end_byte": 9909,
+  "cut": "lines",
+  "removed_text": "typedef enum {\n    KHRONOS_FALSE = 0,\n    KHRONOS_TRUE  = 1,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/MiniFB_internal.c",
+  "language": "c",
+  "start_line": 75,
+  "end_line": 106,
+  "start_byte": 2362,
+  "end_byte": 4230,
+  "cut": "block",
+  "removed_text": "static uint32_t\ninterpolate(uint32_t *src_image, uint32_t x, uint32_t y, uint32_t src_offset_x, uint32_t src_offset_y, uint32_t src_width, uint32_t src_height, uint32_t src_pitch) {\n    uint32_t inc_x = x + 1 < src_width ? 1 : 0;\n    uint32_t inc_y = y + 1 < src_height ? src_pitch : 0;\n    uint8_t *p00 = (uint8_t *) &src_image[(src_offset_x >> 16)];\n    uint8_t *p01 = (uint8_t *) &src_image[(src_offset_x >> 16) + inc_x];\n    uint8_t *p10 = (uint8_t *) &src_image[(src_offset_x >> 16) + inc_y];\n    uint8_t *p11 = (uint8_t *) &src_image[(src_offset_x >> 16) + inc_y + inc_x];\n\n    uint32_t wx2 = src_offset_x & 0xffff;\n    uint32_t wy2 = src_offset_y & 0xffff;\n    uint32_t wx1 = 0x10000 - wx2;\n    uint32_t wy1 = 0x10000 - wy2;\n\n    uint32_t w1 = (uint32_t)(((uint64_t) wx1 * wy1) >> 16);\n    uint32_t w2 = (uint32_t)(((uint64_t) wx2 * wy1) >> 16);\n    uint32_t w3 = (uint32_t)(((uint64_t) wx1 * wy2) >> 16);\n    uint32_t w4 = (uint32_t)(((uint64_t) wx2 * wy2) >> 16);\n\n    // If you don't have uint64_t\n    //uint32_t b = (((p00[0] * wx1 + p01[0] * wx2) >> 16) * wy1 + ((p10[0] * wx1 + p11[0] * wx2) >> 16) * wy2) >> 16;\n    //uint32_t g = (((p00[1] * wx1 + p01[1] * wx2) >> 16) * wy1 + ((p10[1] * wx1 + p11[1] * wx2) >> 16) * wy2) >> 16;\n    //uint32_t r = (((p00[2] * wx1 + p01[2] * wx2) >> 16) * wy1 + ((p10[2] * wx1 + p11[2] * wx2) >> 16) * wy2) >> 16;\n    //uint32_t a = (((p00[3] * wx1 + p01[3] * wx2) >> 16) * wy1 + ((p10[3] * wx1 + p11[3] * wx2) >> 16) * wy2) >> 16;\n\n    uint32_t b = ((p00[0] * w1 + p01[0] * w2) + (p10[0] * w3 + p11[0] * w4)) >> 16;\n    uint32_t g = ((p00[1] * w1 + p01[1] * w2) + (p10[1] * w3 + p11[1] * w4)) >> 16;\n    uint32_t r = ((p00[2] * w1 + p01[2] * w2) + (p10[2] * w3 + p11[2] * w4)) >> 16;\n    uint32_t a = ((p00[3] * w1 + p01[3] * w2) + (p10[3] * w3 + p11[3] * w4)) >> 16;\n\n    return (a << 24) + (r << 16) + (g << 8) + b;\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/sm028/d2.h",
+  "language": "c",
+  "start_line": 110,
+  "end_line": 147,
+  "start_byte": 3272,
+  "end_byte": 5003,
+  "cut": "block",
+  "removed_text": "static inline KGenDenseLayer KGenDense_i32768_o128_Init(CL_Context *ctx, const char *clPath, const float *weights, const float *bias) {\n\tKGenDenseLayer layer = {0};\n\tlayer.inputFloats = 32768;\n\tlayer.outputFloats = 128;\n\tlayer.local = 64;\n\n\tlayer.pip = CL_Pipeline_FromFile(ctx, clPath, \"cnn2dDense_i32768_o128\", NULL);\n\tif (layer.pip.kernel == NULL) {\n\t\tprintf(\"[KGen] failed to build kernel cnn2dDense_i32768_o128 from %s\\n\", clPath);\n\t\treturn layer;\n\t}\n\n\tlayer.hostWeights = malloc(KGENDENSE_I32768_O128_WEIGHT_FLOATS * sizeof(float));\n\tif (layer.hostWeights == NULL) {\n\t\tprintf(\"[KGen] weights allocation failed\\n\");\n\t\tCL_Pipeline_Destroy(&layer.pip);\n\t\treturn layer;\n\t}\n\tif (weights != NULL) {\n\t\tmemcpy(layer.hostWeights, weights, KGENDENSE_I32768_O128_WEIGHT_FLOATS * sizeof(float));\n\t} else {\n\t\tfor (int i = 0; i < KGENDENSE_I32768_O128_WEIGHT_FLOATS; i++)\n\t\t\tlayer.hostWeights[i] = 0.013532f * (2.0f * ((float)rand() / (float)RAND_MAX) - 1.0f);\n\t}\n\tlayer.weights = CL_Buffer_CreateFromData(ctx, KGENDENSE_I32768_O128_WEIGHT_FLOATS * sizeof(float), (void *)layer.hostWeights, CL_MEM_READ_ONLY);\n\n\tif (bias != NULL) {\n\t\tlayer.bias = CL_Buffer_CreateFromData(ctx, KGENDENSE_I32768_O128_BIAS_FLOATS * sizeof(float), (void *)bias, CL_MEM_READ_ONLY);\n\t} else {\n\t\tfloat *zeroBias = calloc(KGENDENSE_I32768_O128_BIAS_FLOATS, sizeof(float));\n\t\tlayer.bias = CL_Buffer_CreateFromData(ctx, KGENDENSE_I32768_O128_BIAS_FLOATS * sizeof(float), (void *)zeroBias, CL_MEM_READ_ONLY);\n\t\tfree(zeroBias);\n\t}\n\n\tlayer.inputBuf = CL_Buffer_Create(ctx, KGENDENSE_I32768_O128_IN_FLOATS * sizeof(float), CL_MEM_READ_ONLY);\n\tlayer.outputBuf = CL_Buffer_Create(ctx, KGENDENSE_I32768_O128_OUT_FLOATS * sizeof(float), CL_MEM_READ_WRITE);\n\treturn layer;\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cSim/trainNN.h",
+  "language": "c",
+  "start_line": 19,
+  "end_line": 19,
+  "start_byte": 719,
+  "end_byte": 800,
+  "cut": "lines",
+  "removed_text": "\tfloat bankAngle;\t\t// radians / PI                                        [-1..1]"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_power.h",
+  "language": "c",
+  "start_line": 5,
+  "end_line": 6,
+  "start_byte": 91,
+  "end_byte": 231,
+  "cut": "lines",
+  "removed_text": "  This software is provided 'as-is', without any express or implied\n  warranty.  In no event will the authors be held liable for any damages"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_keycode.h",
+  "language": "c",
+  "start_line": 237,
+  "end_line": 239,
+  "start_byte": 9935,
+  "end_byte": 10148,
+  "cut": "lines",
+  "removed_text": "    SDLK_KP_LESS = SDL_SCANCODE_TO_KEYCODE(SDL_SCANCODE_KP_LESS),\n    SDLK_KP_GREATER = SDL_SCANCODE_TO_KEYCODE(SDL_SCANCODE_KP_GREATER),\n    SDLK_KP_AMPERSAND = SDL_SCANCODE_TO_KEYCODE(SDL_SCANCODE_KP_AMPERSAND),"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/x11/WindowData_X11.h",
+  "language": "c",
+  "start_line": 17,
+  "end_line": 17,
+  "start_byte": 323,
+  "end_byte": 354,
+  "cut": "lines",
+  "removed_text": "    int                 screen;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/host030/hostproto.c",
+  "language": "c",
+  "start_line": 154,
+  "end_line": 155,
+  "start_byte": 6504,
+  "end_byte": 6590,
+  "cut": "lines",
+  "removed_text": "}\nstatic void poolArgs0(CL_Context *ctx, void *state, CL_Buffer *in, CL_Buffer *out) {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/examples/hidpi.c",
+  "language": "c",
+  "start_line": 43,
+  "end_line": 44,
+  "start_byte": 1453,
+  "end_byte": 1576,
+  "cut": "lines",
+  "removed_text": "        if (window_high)\n            if (mfb_update_ex(window_high, g_buffer_high, DIMEN_HIGH, DIMEN_HIGH) != MFB_STATE_OK)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/posix_time.c",
+  "language": "c",
+  "start_line": 72,
+  "end_line": 73,
+  "start_byte": 2435,
+  "end_byte": 2450,
+  "cut": "lines",
+  "removed_text": "    else\n#endif"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_opengles2_khrplatform.h",
+  "language": "c",
+  "start_line": 167,
+  "end_line": 169,
+  "start_byte": 6662,
+  "end_byte": 6809,
+  "cut": "lines",
+  "removed_text": "typedef __int32                 khronos_int32_t;\ntypedef unsigned __int32        khronos_uint32_t;\ntypedef __int64                 khronos_int64_t;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/simulation/missiles.go",
+  "language": "go",
+  "start_line": 101,
+  "end_line": 103,
+  "start_byte": 3007,
+  "end_byte": 3076,
+  "cut": "lines",
+  "removed_text": "\t\tBackMaxDeg:     30.0,\n\t\tBackRateDeg:    180.0,\n\t\tStageCount:     1,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/web/WebMiniFB.c",
+  "language": "c",
+  "start_line": 329,
+  "end_line": 331,
+  "start_byte": 9826,
+  "end_byte": 9885,
+  "cut": "lines",
+  "removed_text": "\n//-------------------------------------\nEM_EXPORT unsigned"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/machineLearning/tests/main.c",
+  "language": "c",
+  "start_line": 98,
+  "end_line": 98,
+  "start_byte": 3932,
+  "end_byte": 3987,
+  "cut": "lines",
+  "removed_text": "\t\t\t\t\t\t\t  KGenDenseLayer *dense, KGenDenseLayer *dense2,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/util/fmt.h",
+  "language": "c",
+  "start_line": 16,
+  "end_line": 17,
+  "start_byte": 418,
+  "end_byte": 443,
+  "cut": "lines",
+  "removed_text": "\t\tbuf[out++] = tmp[i];\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_config_psp.h",
+  "language": "c",
+  "start_line": 74,
+  "end_line": 75,
+  "start_byte": 2036,
+  "end_byte": 2083,
+  "cut": "lines",
+  "removed_text": "#define HAVE_STRTOULL   1\n#define HAVE_STRTOD 1"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/modelEditor/js/facemaps.js",
+  "language": "javascript",
+  "start_line": 80,
+  "end_line": 80,
+  "start_byte": 3120,
+  "end_byte": 3149,
+  "cut": "lines",
+  "removed_text": "\t\t\t\tconst face = planes.face;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/tests/test_small_model.py",
+  "language": "python",
+  "start_line": 88,
+  "end_line": 117,
+  "start_byte": 2373,
+  "end_byte": 3556,
+  "cut": "block",
+  "removed_text": "class SmallModelTestBase(unittest.TestCase):\n    def setUp(self):\n        self._saved = {name: getattr(sm, name) for name in MODULE_DEFAULTS}\n        self.addCleanup(self._restore)\n        env_patch = mock.patch.dict(\n            os.environ, {\"GENGIN_SMALL_MODEL_ENABLE\": \"1\"}, clear=False)\n        env_patch.start()\n        self.addCleanup(env_patch.stop)\n        self.tmpdir = tempfile.mkdtemp(prefix=\"small-model-test-\")\n        sm.BASE_URL = \"http://small.test/v1\"\n        sm.MODEL = \"qwen2.5-coder-7b\"\n        sm.TIMEOUT_SECONDS = 5.0\n        sm.MAX_TASK_CHARS = 4000\n        sm.MAX_CONTEXT_CHARS = 1000\n        sm.DEFAULT_MAX_TOKENS = 600\n        sm.LOG_PATH = os.path.join(self.tmpdir, \"small_model.jsonl\")\n\n    def _restore(self):\n        for name, value in self._saved.items():\n            setattr(sm, name, value)\n\n    def call(self, recorder, **kwargs):\n        with mock.patch(\"urllib.request.urlopen\", recorder):\n            return sm.delegate(**kwargs)\n\n    def log_lines(self):\n        if not os.path.exists(sm.LOG_PATH):\n            return []\n        with open(sm.LOG_PATH, encoding=\"utf-8\") as fh:\n            return [json.loads(line) for line in fh if line.strip()]"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_stdinc.h",
+  "language": "c",
+  "start_line": 380,
+  "end_line": 387,
+  "start_byte": 10875,
+  "end_byte": 11084,
+  "cut": "block",
+  "removed_text": "switch (dwords % 4)\n    {\n        case 0: do {    *_p++ = _val;\n        case 3:         *_p++ = _val;\n        case 2:         *_p++ = _val;\n        case 1:         *_p++ = _val;\n        } while ( --_n );\n    }"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/client/client.c",
+  "language": "c",
+  "start_line": 49,
+  "end_line": 50,
+  "start_byte": 1154,
+  "end_byte": 1268,
+  "cut": "lines",
+  "removed_text": "\tif (nr == (ssize_t)sizeof(rsize) && rsize > 0 && rsize <= CLIENT_MAX_RESPONSE_SIZE) {\n\t\tres.data = malloc(rsize);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/cute_net.h",
+  "language": "c",
+  "start_line": 6757,
+  "end_line": 6769,
+  "start_byte": 212243,
+  "end_byte": 213035,
+  "cut": "block",
+  "removed_text": "if (type == CN_PROTOCOL_PACKET_TYPE_CONNECTION_ACCEPTED) {\n\t\t\t\tcn_protocol_packet_connection_accepted_t* packet = (cn_protocol_packet_connection_accepted_t*)packet_ptr;\n\t\t\t\tclient->client_id = packet->client_id;\n\t\t\t\tclient->max_clients = packet->max_clients;\n\t\t\t\tclient->connection_timeout = (double)packet->connection_timeout;\n\t\t\t\ts_protocol_client_set_state(client, CN_PROTOCOL_CLIENT_STATE_CONNECTED);\n\t\t\t\tclient->last_packet_recieved_time = 0;\n\t\t\t} else if (type == CN_PROTOCOL_PACKET_TYPE_CONNECTION_DENIED) {\n\t\t\t\tclient->goto_next_server = 1;\n\t\t\t\tclient->goto_next_server_tentative_state = CN_PROTOCOL_CLIENT_STATE_CONNECTION_DENIED;\n\t\t\t\tshould_break = 1;\n\t\t\t\t//log(CN_LOG_LEVEL_WARNING, \"Protocol Client: Received CONNECTION_DENIED packet, attempting to connect to next server.\");\n\t\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_config_winrt.h",
+  "language": "c",
+  "start_line": 198,
+  "end_line": 200,
+  "start_byte": 5575,
+  "end_byte": 5646,
+  "cut": "lines",
+  "removed_text": "\n/* Enable appropriate renderer(s) */\n#define SDL_VIDEO_RENDER_D3D11  1"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_config_windows.h",
+  "language": "c",
+  "start_line": 108,
+  "end_line": 108,
+  "start_byte": 3167,
+  "end_byte": 3189,
+  "cut": "lines",
+  "removed_text": "#define HAVE__STRREV 1"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_opengles2_khrplatform.h",
+  "language": "c",
+  "start_line": 143,
+  "end_line": 145,
+  "start_byte": 6016,
+  "end_byte": 6164,
+  "cut": "lines",
+  "removed_text": "typedef uint32_t                khronos_uint32_t;\ntypedef int64_t                 khronos_int64_t;\ntypedef uint64_t                khronos_uint64_t;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/win32_init.c",
+  "language": "c",
+  "start_line": 405,
+  "end_line": 406,
+  "start_byte": 14742,
+  "end_byte": 14809,
+  "cut": "block",
+  "removed_text": "f (!_glfwInitThreadLocalStorageWin32())\n        return GLFW_FALSE;\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_name.h",
+  "language": "c",
+  "start_line": 19,
+  "end_line": 20,
+  "start_byte": 859,
+  "end_byte": 938,
+  "cut": "lines",
+  "removed_text": "  3. This notice may not be removed or altered from any source distribution.\n*/"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/begin_code.h",
+  "language": "c",
+  "start_line": 8,
+  "end_line": 9,
+  "start_byte": 273,
+  "end_byte": 345,
+  "cut": "lines",
+  "removed_text": "\n  Permission is granted to anyone to use this software for any purpose,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/tests/testRayColumnBench.c",
+  "language": "c",
+  "start_line": 163,
+  "end_line": 164,
+  "start_byte": 6582,
+  "end_byte": 6685,
+  "cut": "lines",
+  "removed_text": "\t\tprintf(\"Speedup: %.2fx (%s is %.1f%% faster)\\n\", speedup, faster, fabsf(speedup - 1.0f) * 100.0f);\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/win32_window.c",
+  "language": "c",
+  "start_line": 473,
+  "end_line": 481,
+  "start_byte": 13589,
+  "end_byte": 13960,
+  "cut": "block",
+  "removed_text": "f (wParam == DBT_DEVICEREMOVECOMPLETE)\n                {\n                    DEV_BROADCAST_HDR* dbh = (DEV_BROADCAST_HDR*) lParam;\n                    if (dbh)\n                    {\n                        if (dbh->dbch_devicetype == DBT_DEVTYP_DEVICEINTERFACE)\n                            _glfwDetectJoystickDisconnectionWin32();\n                    }\n                }\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/new_shuf.h",
+  "language": "c",
+  "start_line": 93,
+  "end_line": 96,
+  "start_byte": 2382,
+  "end_byte": 2573,
+  "cut": "block",
+  "removed_text": "static inline void KGen_MutateWeights(float *weights, int count, float amount) {\n\tfor (int i = 0; i < count; i++)\n\t\tweights[i] += amount * (2.0f * ((float)rand() / (float)RAND_MAX) - 1.0f);\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test.h",
+  "language": "c",
+  "start_line": 8,
+  "end_line": 9,
+  "start_byte": 273,
+  "end_byte": 345,
+  "cut": "lines",
+  "removed_text": "\n  Permission is granted to anyone to use this software for any purpose,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_mutex.h",
+  "language": "c",
+  "start_line": 49,
+  "end_line": 51,
+  "start_byte": 1453,
+  "end_byte": 1495,
+  "cut": "lines",
+  "removed_text": "#define SDL_MUTEX_MAXWAIT   (~(Uint32)0)\n\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/x11_monitor.c",
+  "language": "c",
+  "start_line": 192,
+  "end_line": 193,
+  "start_byte": 6030,
+  "end_byte": 6070,
+  "cut": "block",
+  "removed_text": "f (screens)\n            XFree(screens);\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/cute_gl.h",
+  "language": "c",
+  "start_line": 1235,
+  "end_line": 1236,
+  "start_byte": 34463,
+  "end_byte": 34485,
+  "cut": "lines",
+  "removed_text": "\t\t{\n\t\t\tchar c = *file;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_compare.h",
+  "language": "c",
+  "start_line": 18,
+  "end_line": 19,
+  "start_byte": 807,
+  "end_byte": 935,
+  "cut": "lines",
+  "removed_text": "     misrepresented as being the original software.\n  3. This notice may not be removed or altered from any source distribution."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/tests/AOBench.c",
+  "language": "c",
+  "start_line": 195,
+  "end_line": 201,
+  "start_byte": 6955,
+  "end_byte": 7237,
+  "cut": "block",
+  "removed_text": "for (int s = 0; s < SAMPLES; s++) {\n\t\tstruct timespec t0, t1;\n\t\tclock_gettime(CLOCK_MONOTONIC, &t0);\n\t\tCalculateAmbientOcclusionV3Mp(&camera, pool);\n\t\tclock_gettime(CLOCK_MONOTONIC, &t1);\n\t\ttimesV3Mp[s] = (float)(t1.tv_sec - t0.tv_sec) + (float)(t1.tv_nsec - t0.tv_nsec) * 1e-9f;\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/bench/FlightSeedProbe.h",
+  "language": "c",
+  "start_line": 28,
+  "end_line": 31,
+  "start_byte": 1216,
+  "end_byte": 1394,
+  "cut": "block",
+  "removed_text": "int missileUpdate(Missile *m, float3 targetPosition, float3 targetVelocity, float deltaTime) {\n\t(void)m; (void)targetPosition; (void)targetVelocity; (void)deltaTime;\n\treturn 0;\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_opengles.h",
+  "language": "c",
+  "start_line": 7,
+  "end_line": 7,
+  "start_byte": 232,
+  "end_byte": 272,
+  "cut": "lines",
+  "removed_text": "  arising from the use of this software."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/cute_c2.h",
+  "language": "c",
+  "start_line": 2009,
+  "end_line": 2009,
+  "start_byte": 57938,
+  "end_byte": 57989,
+  "cut": "lines",
+  "removed_text": "\tif (da > db) return c2Add(A.a, c2Mulvs(dir, A.r));"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_log.h",
+  "language": "c",
+  "start_line": 60,
+  "end_line": 61,
+  "start_byte": 1836,
+  "end_byte": 1856,
+  "cut": "lines",
+  "removed_text": "#ifdef __cplusplus\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/internal.h",
+  "language": "c",
+  "start_line": 261,
+  "end_line": 261,
+  "start_byte": 9619,
+  "end_byte": 9620,
+  "cut": "lines",
+  "removed_text": "{"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/object/scene.c",
+  "language": "c",
+  "start_line": 48,
+  "end_line": 55,
+  "start_byte": 1151,
+  "end_byte": 1376,
+  "cut": "block",
+  "removed_text": "int Scene_CountTriangles(const Object *objects, int objectCount) {\n\tif (!objects || objectCount <= 0) return 0;\n\tint total = 0;\n\tfor (int i = 0; i < objectCount; i++) {\n\t\ttotal += objects[i].triangleCount;\n\t}\n\treturn total;\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_opengles2_gl2platform.h",
+  "language": "c",
+  "start_line": 22,
+  "end_line": 22,
+  "start_byte": 755,
+  "end_byte": 773,
+  "cut": "lines",
+  "removed_text": "#ifndef GL_APICALL"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glad/glad.h",
+  "language": "c",
+  "start_line": 101,
+  "end_line": 101,
+  "start_byte": 2624,
+  "end_byte": 2629,
+  "cut": "lines",
+  "removed_text": "#else"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/WindowData.h",
+  "language": "c",
+  "start_line": 23,
+  "end_line": 23,
+  "start_byte": 658,
+  "end_byte": 702,
+  "cut": "lines",
+  "removed_text": "    mfb_mouse_move_func     mouse_move_func;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/modelEditor/mcp/server.py",
+  "language": "python",
+  "start_line": 176,
+  "end_line": 192,
+  "start_byte": 6258,
+  "end_byte": 7111,
+  "cut": "block",
+  "removed_text": "def bin_atlas_export(path: str, out_path: str) -> dict:\n    \"\"\"Write the color map of a textured model as a 24 bit BMP (alpha dropped) so the atlas\n    can be inspected with an image viewer or compared with the source textures.\"\"\"\n    try:\n        data, info = binlib.loadBin(path)\n    except (binlib.BinError, OSError) as error:\n        return fail(error)\n    if not info[\"textured\"]:\n        return fail(unknownGridError(info[\"textureSize\"]))\n    size = info[\"textureSize\"]\n    rgb = bytearray(size * size * 3)\n    base = info[\"atlasOffset\"]\n    for texel in range(size * size):\n        rgb[texel * 3:texel * 3 + 3] = data[base + texel * 4:base + texel * 4 + 3]\n    binlib.writeBmp24(out_path, size, size, rgb)\n    return {\"ok\": True, \"path\": path, \"outPath\": out_path, \"width\": size, \"height\": size,\n            \"fileSize\": os.path.getsize(out_path)}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/simulation/cSim/missileTest.c",
+  "language": "c",
+  "start_line": 191,
+  "end_line": 191,
+  "start_byte": 5884,
+  "end_byte": 5895,
+  "cut": "lines",
+  "removed_text": "\t\treturn 0;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/exploration/game.py",
+  "language": "python",
+  "start_line": 224,
+  "end_line": 226,
+  "start_byte": 6617,
+  "end_byte": 6738,
+  "cut": "block",
+  "removed_text": "if sock and frame % 3 == 0:  # 10 Hz at 30 fps\n            sendUpdate(sock, player)\n            requestState(sock, stats)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_rect.h",
+  "language": "c",
+  "start_line": 90,
+  "end_line": 94,
+  "start_byte": 2310,
+  "end_byte": 2520,
+  "cut": "block",
+  "removed_text": "SDL_FORCE_INLINE SDL_bool SDL_RectEquals(const SDL_Rect *a, const SDL_Rect *b)\n{\n    return (a && b && (a->x == b->x) && (a->y == b->y) &&\n            (a->w == b->w) && (a->h == b->h)) ? SDL_TRUE : SDL_FALSE;\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/openclRaster/raster.c",
+  "language": "c",
+  "start_line": 455,
+  "end_line": 456,
+  "start_byte": 18309,
+  "end_byte": 18460,
+  "cut": "lines",
+  "removed_text": "\tif (objects != rr->objectCount || tris != rr->triCount) {\n\t\tprintf(\"[raster] scene geometry changed since Raster_UploadScene \u2014 re-upload required\\n\");"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/util/threadPool.c",
+  "language": "c",
+  "start_line": 23,
+  "end_line": 23,
+  "start_byte": 917,
+  "end_byte": 953,
+  "cut": "lines",
+  "removed_text": "\t\t\t\t\tpthread_mutex_unlock(&p->lock);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_test_md5.h",
+  "language": "c",
+  "start_line": 8,
+  "end_line": 10,
+  "start_byte": 273,
+  "end_byte": 418,
+  "cut": "lines",
+  "removed_text": "\n  Permission is granted to anyone to use this software for any purpose,\n  including commercial applications, and to alter it and redistribute it"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/linux_joystick.c",
+  "language": "c",
+  "start_line": 91,
+  "end_line": 93,
+  "start_byte": 2714,
+  "end_byte": 2800,
+  "cut": "lines",
+  "removed_text": "    js->present = GLFW_TRUE;\n    js->name = strdup(name);\n    js->path = strdup(path);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/gl/MiniFB_GL.c",
+  "language": "c",
+  "start_line": 123,
+  "end_line": 124,
+  "start_byte": 3830,
+  "end_byte": 3887,
+  "cut": "lines",
+  "removed_text": "        GLX_DOUBLEBUFFER,\n        GLX_DEPTH_SIZE,     24,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_name.h",
+  "language": "c",
+  "start_line": 13,
+  "end_line": 13,
+  "start_byte": 469,
+  "end_byte": 542,
+  "cut": "lines",
+  "removed_text": "  1. The origin of this software must not be misrepresented; you must not"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/wayland/generated/fractional-scale-v1-client-protocol.h",
+  "language": "c",
+  "start_line": 241,
+  "end_line": 245,
+  "start_byte": 8904,
+  "end_byte": 9094,
+  "cut": "block",
+  "removed_text": "tatic inline uint32_t\nwp_fractional_scale_v1_get_version(struct wp_fractional_scale_v1 *wp_fractional_scale_v1)\n{\n\treturn wl_proxy_get_version((struct wl_proxy *) wp_fractional_scale_v1);\n}\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_config_android.h",
+  "language": "c",
+  "start_line": 89,
+  "end_line": 91,
+  "start_byte": 2414,
+  "end_byte": 2477,
+  "cut": "lines",
+  "removed_text": "#define HAVE_ACOS  1\n#define HAVE_ASIN  1\n#define HAVE_CEIL   1"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_opengl.h",
+  "language": "c",
+  "start_line": 1901,
+  "end_line": 1902,
+  "start_byte": 68967,
+  "end_byte": 69036,
+  "cut": "lines",
+  "removed_text": "GLAPI void GLAPIENTRY glMultiTexCoord1s( GLenum target, GLshort s );\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/x11_platform.h",
+  "language": "c",
+  "start_line": 120,
+  "end_line": 120,
+  "start_byte": 4692,
+  "end_byte": 4722,
+  "cut": "lines",
+  "removed_text": "    GLFWbool        maximized;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/wayland/generated/xdg-shell-protocol.c",
+  "language": "c",
+  "start_line": 100,
+  "end_line": 101,
+  "start_byte": 3137,
+  "end_byte": 3238,
+  "cut": "lines",
+  "removed_text": "static const struct wl_message xdg_positioner_requests[] = {\n\t{ \"destroy\", \"\", xdg_shell_types + 0 },"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_assert.h",
+  "language": "c",
+  "start_line": 101,
+  "end_line": 102,
+  "start_byte": 3138,
+  "end_byte": 3162,
+  "cut": "lines",
+  "removed_text": "#include \"close_code.h\"\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_gamecontroller.h",
+  "language": "c",
+  "start_line": 33,
+  "end_line": 34,
+  "start_byte": 1147,
+  "end_byte": 1195,
+  "cut": "lines",
+  "removed_text": "#include \"SDL_rwops.h\"\n#include \"SDL_joystick.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/util/glWin/glWin.h",
+  "language": "c",
+  "start_line": 175,
+  "end_line": 176,
+  "start_byte": 3522,
+  "end_byte": 3622,
+  "cut": "lines",
+  "removed_text": "struct mfb_window *mfb_open_ex(const char *title, unsigned width, unsigned height, unsigned flags);\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/tests/test_asm_tools.py",
+  "language": "python",
+  "start_line": 268,
+  "end_line": 269,
+  "start_byte": 10718,
+  "end_byte": 10764,
+  "cut": "lines",
+  "removed_text": "\n    def test_show_asm_path_with_spaces(self):"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/tools/testBloomImplementation.py",
+  "language": "python",
+  "start_line": 156,
+  "end_line": 160,
+  "start_byte": 6193,
+  "end_byte": 6385,
+  "cut": "block",
+  "removed_text": "for i in range(iterations):\n        factor = 2 * (i + 1)\n        d = decimate(bloom_src.copy(), factor)\n        upsample = bilinearUpsample(d, factor)\n        decimated_images.append(upsample)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/osmesa_monitor.c",
+  "language": "c",
+  "start_line": 35,
+  "end_line": 37,
+  "start_byte": 1486,
+  "end_byte": 1566,
+  "cut": "block",
+  "removed_text": "oid _glfwPlatformGetMonitorPos(_GLFWmonitor* monitor, int* xpos, int* ypos)\n{\n}\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_opengles2_gl2platform.h",
+  "language": "c",
+  "start_line": 24,
+  "end_line": 26,
+  "start_byte": 810,
+  "end_byte": 837,
+  "cut": "lines",
+  "removed_text": "#endif\n\n#ifndef GL_APIENTRY"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_config_pandora.h",
+  "language": "c",
+  "start_line": 82,
+  "end_line": 83,
+  "start_byte": 2221,
+  "end_byte": 2273,
+  "cut": "lines",
+  "removed_text": "#define HAVE_STRCASECMP 1\n#define HAVE_STRNCASECMP 1"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/simulation/cSim/missile.h",
+  "language": "c",
+  "start_line": 150,
+  "end_line": 150,
+  "start_byte": 4512,
+  "end_byte": 4513,
+  "cut": "lines",
+  "removed_text": "}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_platform.h",
+  "language": "c",
+  "start_line": 156,
+  "end_line": 158,
+  "start_byte": 4337,
+  "end_byte": 4383,
+  "cut": "lines",
+  "removed_text": "#endif\n#if defined(__pnacl__)\n#undef __LINUX__"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/render/gpu/format.c",
+  "language": "c",
+  "start_line": 9,
+  "end_line": 12,
+  "start_byte": 214,
+  "end_byte": 404,
+  "cut": "block",
+  "removed_text": "if (err == CL_DEVICE_NOT_FOUND) {\n\t\t/* CPU-only hosts (e.g. PoCL on a VM) expose no GPU device; use any. */\n\t\terr = clGetDeviceIDs(ctx.platform, CL_DEVICE_TYPE_ALL, 1, &ctx.device, NULL);\n\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/wl_platform.h",
+  "language": "c",
+  "start_line": 62,
+  "end_line": 62,
+  "start_byte": 2444,
+  "end_byte": 2525,
+  "cut": "lines",
+  "removed_text": "#define _GLFW_EGL_NATIVE_WINDOW         ((EGLNativeWindowType) window->wl.native)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_blendmode.h",
+  "language": "c",
+  "start_line": 50,
+  "end_line": 50,
+  "start_byte": 1873,
+  "end_byte": 1933,
+  "cut": "lines",
+  "removed_text": "    SDL_BLENDMODE_MOD = 0x00000004       /**< color modulate"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/include/MiniFB_cpp.h",
+  "language": "c",
+  "start_line": 7,
+  "end_line": 8,
+  "start_byte": 82,
+  "end_byte": 102,
+  "cut": "lines",
+  "removed_text": "#include \"MiniFB.h\"\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/gen_diff.py",
+  "language": "python",
+  "start_line": 38,
+  "end_line": 40,
+  "start_byte": 1142,
+  "end_byte": 1271,
+  "cut": "lines",
+  "removed_text": "        ka = a.generateKernel(w, h, c, k, n)\n        kb = b.generateKernel(w, h, c, k, n)\n        ca = a.generateC(w, h, c, k, n)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/tests/testRayColumnBench.c",
+  "language": "c",
+  "start_line": 38,
+  "end_line": 55,
+  "start_byte": 1420,
+  "end_byte": 2165,
+  "cut": "block",
+  "removed_text": "r (int col = 0; col < GRID_COLS; col++) {\n\t\t\tfloat3 color = {\n\t\t\t\t0.2f + 0.8f * ((idx * 37) % 11) / 10.0f,\n\t\t\t\t0.2f + 0.8f * ((idx * 53) % 11) / 10.0f,\n\t\t\t\t0.2f + 0.8f * ((idx * 71) % 11) / 10.0f,\n\t\t\t};\n\t\t\tfloat emission = (idx % 4 == 0) ? 6.0f : 0.0f;\n\t\t\tfloat roughness = 0.1f + 0.7f * ((idx * 13) % 5) / 4.0f;\n\t\t\tfloat metallic = (idx % 3 == 0) ? 0.8f : 0.0f;\n\n\t\t\tCreateCube(&objects[idx], (float3){startX + col * spacingX, 1.0f, startZ + row * spacingZ},\n\t\t\t\t\t   (float3){0.0f, 0.0f, 0.0f}, (float3){2.0f, 2.0f, 2.0f}, color, lib,\n\t\t\t\t\t   emission, roughness, metallic);\n\t\t\tobjects[idx].prevPostion = objects[idx].position;\n\t\t\tobjects[idx].prevRotation = objects[idx].rotation;\n\t\t\tobjects[idx].prevScale = objects[idx].scale;\n\t\t\tidx++;\n\t\t}\n\t"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/KHR/khrplatform.h",
+  "language": "c",
+  "start_line": 135,
+  "end_line": 135,
+  "start_byte": 5809,
+  "end_byte": 5933,
+  "cut": "lines",
+  "removed_text": "#if (defined(__STDC_VERSION__) && __STDC_VERSION__ >= 199901L) || defined(__GNUC__) || defined(__SCO__) || defined(__USLC__)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/tests/SampleSkyBox.h",
+  "language": "c",
+  "start_line": 49,
+  "end_line": 59,
+  "start_byte": 1198,
+  "end_byte": 1530,
+  "cut": "block",
+  "removed_text": " (dir.y > 0) {\n\t\t\t// top: u = +X/Y, v = +Z/Y\n\t\t\tu = 0.5f + 0.5f * (dir.x / ay);\n\t\t\tv = 0.5f + 0.5f * (dir.z / ay);\n\t\t\treturn sampleFace(skybox->top, w, h, u, v);\n\t\t} else {\n\t\t\t// bottom: u = +X/Y, v = -Z/Y\n\t\t\tu = 0.5f + 0.5f * (dir.x / ay);\n\t\t\tv = 0.5f + 0.5f * (-dir.z / ay);\n\t\t\treturn sampleFace(skybox->bottom, w, h, u, v);\n\t\t}\n\t"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/testPlanes.go",
+  "language": "go",
+  "start_line": 20,
+  "end_line": 35,
+  "start_byte": 444,
+  "end_byte": 849,
+  "cut": "block",
+  "removed_text": "func testControl(relPos Float3, area, cl float32) Surface {\n\treturn Surface{\n\t\trelativePosition: relPos,\n\t\trotationAxis:     Float3{0, 0, 1},\n\t\tmaxRotationAngle: 30.0,\n\t\tminRotationAngle: -30.0,\n\t\trotationRate:     90.0,\n\t\tsurfaceArea:      area,\n\t\tliftCoefficient:  cl,\n\t\tdragCoefficient:  0.025,\n\t\taspectRatio:      3.0,\n\t\tefficiency:       0.82,\n\t\tstallAngle:       28.0,\n\t\tactive:           true,\n\t}\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/simulation/wing.py",
+  "language": "python",
+  "start_line": 97,
+  "end_line": 111,
+  "start_byte": 3686,
+  "end_byte": 4539,
+  "cut": "block",
+  "removed_text": "class Arrow:\n    def __init__(self, position, size, angle, color=(255, 0, 0)):\n        self.position = position\n        self.size = size\n        self.angle = angle\n        self.color = color\n\n    def draw(self, screen):\n        end_x = self.position[0] + self.size * math.cos(math.radians(self.angle))\n        end_y = self.position[1] + self.size * math.sin(math.radians(self.angle))\n\n        pygame.draw.line(screen, self.color, self.position, (end_x, end_y), 2)\n        pygame.draw.polygon(screen, self.color, [(end_x, end_y),\n                                                    (end_x - 5 * math.cos(math.radians(self.angle - 150)), end_y - 5 * math.sin(math.radians(self.angle - 150))),\n                                                    (end_x - 5 * math.cos(math.radians(self.angle + 150)), end_y - 5 * math.sin(math.radians(self.angle + 150)))])"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_net/client/client.c",
+  "language": "c",
+  "start_line": 104,
+  "end_line": 108,
+  "start_byte": 3591,
+  "end_byte": 3670,
+  "cut": "block",
+  "removed_text": "void panic(cn_result_t err)\n{\n\tprintf(\"ERROR: %s\\n\", err.details);\n\texit(-1);\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_fuzzer.h",
+  "language": "c",
+  "start_line": 134,
+  "end_line": 134,
+  "start_byte": 2734,
+  "end_byte": 2768,
+  "cut": "lines",
+  "removed_text": "double SDLTest_RandomUnitDouble();"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/bench/FlightSeedProbe.c",
+  "language": "c",
+  "start_line": 48,
+  "end_line": 52,
+  "start_byte": 1182,
+  "end_byte": 1343,
+  "cut": "block",
+  "removed_text": "for (uint32_t seed = 0; seed < (uint32_t)seeds; seed++) {\n\t\t\tfbDraw(&cases[caseCount].scenario, tier, seed);\n\t\t\tcases[caseCount].tier = tier;\n\t\t\tcaseCount++;\n\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/examples/timer.c",
+  "language": "c",
+  "start_line": 28,
+  "end_line": 30,
+  "start_byte": 685,
+  "end_byte": 723,
+  "cut": "block",
+  "removed_text": "if (!window) {\n        return 0;\n    }"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/fsr1/FidelityFX-FSR/sample/src/DX12/FSRTonemapping.h",
+  "language": "c",
+  "start_line": 18,
+  "end_line": 20,
+  "start_byte": 1163,
+  "end_byte": 1200,
+  "cut": "lines",
+  "removed_text": "// THE SOFTWARE.\n\n#include \"stdafx.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/s029/proto_map.py",
+  "language": "python",
+  "start_line": 34,
+  "end_line": 36,
+  "start_byte": 1399,
+  "end_byte": 1505,
+  "cut": "lines",
+  "removed_text": "    open(CL, \"w\").write(gk.SKELETON_CL)\n    for (w, h, c, f, n) in shapes:\n        emit(\"\", w, h, c, f, n)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/MiniFB_common.c",
+  "language": "c",
+  "start_line": 18,
+  "end_line": 20,
+  "start_byte": 373,
+  "end_byte": 433,
+  "cut": "lines",
+  "removed_text": "\n//-------------------------------------\nstruct mfb_window *"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/object/format.h",
+  "language": "c",
+  "start_line": 178,
+  "end_line": 178,
+  "start_byte": 3930,
+  "end_byte": 3989,
+  "cut": "lines",
+  "removed_text": "static inline uint32 SetBit(uint32 in, int pos, bool val) {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/quick_ask.py",
+  "language": "python",
+  "start_line": 222,
+  "end_line": 224,
+  "start_byte": 9277,
+  "end_byte": 9399,
+  "cut": "lines",
+  "removed_text": "        return None, \"OPENROUTER_API_KEY is not set in the environment\"\n    request = urllib.request.Request(\n        url,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/emit_gfast.py",
+  "language": "python",
+  "start_line": 28,
+  "end_line": 30,
+  "start_byte": 994,
+  "end_byte": 1216,
+  "cut": "block",
+  "removed_text": "for tag, body in ((\"xfast\", base), (\"gfast\", base.replace(oldLines, newLines))):\n    text += \"\\n\" + body.replace(name, f\"{name}_{tag}\")\n    print(f\"{name}_{tag}:32,4,{-(-((W // bx) * groups) // 32) * 32},{-(-H // 4) * 4}\")"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/simulation/cSim/maneuverTest.c",
+  "language": "c",
+  "start_line": 160,
+  "end_line": 161,
+  "start_byte": 5896,
+  "end_byte": 5941,
+  "cut": "block",
+  "removed_text": "while (d < -3.14159265f)\n\t\t\td += 6.28318531f;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/render/render.c",
+  "language": "c",
+  "start_line": 336,
+  "end_line": 338,
+  "start_byte": 10895,
+  "end_byte": 10993,
+  "cut": "lines",
+  "removed_text": "\t\tfloat z1 = Float3_Dot(v1Cam, camera->forward);\n\t\tfloat z2 = Float3_Dot(v2Cam, camera->forward);\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_loadso.h",
+  "language": "c",
+  "start_line": 5,
+  "end_line": 5,
+  "start_byte": 91,
+  "end_byte": 158,
+  "cut": "lines",
+  "removed_text": "  This software is provided 'as-is', without any express or implied"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/modelEditor/js/emission.js",
+  "language": "javascript",
+  "start_line": 394,
+  "end_line": 396,
+  "start_byte": 14771,
+  "end_byte": 14826,
+  "cut": "block",
+  "removed_text": "function () {\n\treturn this.eraser ? 1 : this.opacity;\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/egl_context.c",
+  "language": "c",
+  "start_line": 207,
+  "end_line": 212,
+  "start_byte": 7293,
+  "end_byte": 7518,
+  "cut": "block",
+  "removed_text": "f (window != _glfwPlatformGetCurrentContext())\n    {\n        _glfwInputError(GLFW_PLATFORM_ERROR,\n                        \"EGL: The context must be current on the calling thread when swapping buffers\");\n        return;\n    }\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_opengl_glext.h",
+  "language": "c",
+  "start_line": 230,
+  "end_line": 232,
+  "start_byte": 11904,
+  "end_byte": 12141,
+  "cut": "lines",
+  "removed_text": "typedef void (APIENTRYP PFNGLCLIENTACTIVETEXTUREPROC) (GLenum texture);\ntypedef void (APIENTRYP PFNGLMULTITEXCOORD1DPROC) (GLenum target, GLdouble s);\ntypedef void (APIENTRYP PFNGLMULTITEXCOORD1DVPROC) (GLenum target, const GLdouble *v);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_power.h",
+  "language": "c",
+  "start_line": 15,
+  "end_line": 17,
+  "start_byte": 617,
+  "end_byte": 806,
+  "cut": "lines",
+  "removed_text": "     in a product, an acknowledgment in the product documentation would be\n     appreciated but is not required.\n  2. Altered source versions must be plainly marked as such, and must not be"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/tools/parseObj.go",
+  "language": "go",
+  "start_line": 1364,
+  "end_line": 1366,
+  "start_byte": 37872,
+  "end_byte": 37912,
+  "cut": "lines",
+  "removed_text": "\t\t}\n\t\tencoder.Encode(f, img)\n\t\tf.Close()"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/cute_aseprite.h",
+  "language": "c",
+  "start_line": 1176,
+  "end_line": 1179,
+  "start_byte": 32964,
+  "end_byte": 33107,
+  "cut": "block",
+  "removed_text": "if (was_on_tags && !last_udata) {\n\t\t\t\t\tCUTE_ASEPRITE_ASSERT(tag_index < ase->tag_count);\n\t\t\t\t\tlast_udata = &ase->tags[tag_index++].udata;\n\t\t\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_config_iphoneos.h",
+  "language": "c",
+  "start_line": 72,
+  "end_line": 73,
+  "start_byte": 2002,
+  "end_byte": 2053,
+  "cut": "lines",
+  "removed_text": "#define HAVE_STRTOUL    1\n#define HAVE_STRTOLL    1"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_rwops.h",
+  "language": "c",
+  "start_line": 96,
+  "end_line": 98,
+  "start_byte": 3176,
+  "end_byte": 3225,
+  "cut": "lines",
+  "removed_text": "#if defined(__ANDROID__)\n        struct\n        {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_config_pandora.h",
+  "language": "c",
+  "start_line": 72,
+  "end_line": 74,
+  "start_byte": 1999,
+  "end_byte": 2065,
+  "cut": "lines",
+  "removed_text": "#define HAVE_STRRCHR 1\n#define HAVE_STRSTR 1\n#define HAVE_STRTOL 1"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_endian.h",
+  "language": "c",
+  "start_line": 191,
+  "end_line": 202,
+  "start_byte": 4827,
+  "end_byte": 5031,
+  "cut": "block",
+  "removed_text": "SDL_FORCE_INLINE float\nSDL_SwapFloat(float x)\n{\n    union\n    {\n        float f;\n        Uint32 ui32;\n    } swapper;\n    swapper.f = x;\n    swapper.ui32 = SDL_Swap32(swapper.ui32);\n    return swapper.f;\n}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/osmesa_context.h",
+  "language": "c",
+  "start_line": 58,
+  "end_line": 58,
+  "start_byte": 2649,
+  "end_byte": 2705,
+  "cut": "lines",
+  "removed_text": "#define OSMesaGetProcAddress _glfw.osmesa.GetProcAddress"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/tools/testNewPerlinNoice.py",
+  "language": "python",
+  "start_line": 20,
+  "end_line": 21,
+  "start_byte": 708,
+  "end_byte": 802,
+  "cut": "lines",
+  "removed_text": "    xs = np.arange(width, dtype=float) * scale\n    ys = np.arange(height, dtype=float) * scale"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_bits.h",
+  "language": "c",
+  "start_line": 72,
+  "end_line": 74,
+  "start_byte": 2155,
+  "end_byte": 2193,
+  "cut": "block",
+  "removed_text": "if (x == 0) {\n        return -1;\n    }"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/glfw_config.h",
+  "language": "c",
+  "start_line": 40,
+  "end_line": 42,
+  "start_byte": 2000,
+  "end_byte": 2091,
+  "cut": "lines",
+  "removed_text": "#define _GLFW_WIN32\n// Define this to 1 if building GLFW for Cocoa\n/* #undef _GLFW_COCOA */"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_keyboard.h",
+  "language": "c",
+  "start_line": 206,
+  "end_line": 208,
+  "start_byte": 6185,
+  "end_byte": 6269,
+  "cut": "lines",
+  "removed_text": " */\nextern DECLSPEC SDL_bool SDLCALL SDL_IsScreenKeyboardShown(SDL_Window *window);\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/cute_sound.h",
+  "language": "c",
+  "start_line": 2078,
+  "end_line": 2078,
+  "start_byte": 67331,
+  "end_byte": 67393,
+  "cut": "block",
+  "removed_text": "if (s_ctx->music_playing) s_ctx->music_playing->paused = true;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_bits.h",
+  "language": "c",
+  "start_line": 5,
+  "end_line": 6,
+  "start_byte": 91,
+  "end_byte": 231,
+  "cut": "lines",
+  "removed_text": "  This software is provided 'as-is', without any express or implied\n  warranty.  In no event will the authors be held liable for any damages"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_test.h",
+  "language": "c",
+  "start_line": 50,
+  "end_line": 51,
+  "start_byte": 1581,
+  "end_byte": 1588,
+  "cut": "lines",
+  "removed_text": "#endif\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/MiniFB_common.c",
+  "language": "c",
+  "start_line": 101,
+  "end_line": 101,
+  "start_byte": 2813,
+  "end_byte": 2817,
+  "cut": "lines",
+  "removed_text": "void"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_tls/linux/main.c",
+  "language": "c",
+  "start_line": 21,
+  "end_line": 22,
+  "start_byte": 647,
+  "end_byte": 664,
+  "cut": "lines",
+  "removed_text": "\t\t\treturn -1;\n\t\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_config_windows.h",
+  "language": "c",
+  "start_line": 204,
+  "end_line": 204,
+  "start_byte": 5358,
+  "end_byte": 5364,
+  "cut": "lines",
+  "removed_text": "#endif"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/win32_tls.c",
+  "language": "c",
+  "start_line": 44,
+  "end_line": 45,
+  "start_byte": 1788,
+  "end_byte": 1831,
+  "cut": "lines",
+  "removed_text": "\n    _glfw.win32_tls.allocated = GLFW_TRUE;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_timer.h",
+  "language": "c",
+  "start_line": 30,
+  "end_line": 32,
+  "start_byte": 1065,
+  "end_byte": 1112,
+  "cut": "lines",
+  "removed_text": "\n#include \"SDL_stdinc.h\"\n#include \"SDL_error.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/ml_bench.py",
+  "language": "python",
+  "start_line": 912,
+  "end_line": 917,
+  "start_byte": 39335,
+  "end_byte": 39652,
+  "cut": "block",
+  "removed_text": "for row in rows:\n        old = base.get(row[\"id\"])\n        if old and old.get(\"medianMs\") and row.get(\"medianMs\"):\n            deltas[row[\"id\"]] = (old[\"medianMs\"] - row[\"medianMs\"]) / old[\"medianMs\"] * 100.0\n            spread = max(_spread(row), _spread(old))\n            bands[row[\"id\"]] = max(3.0, 200.0 * spread)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/init.c",
+  "language": "c",
+  "start_line": 152,
+  "end_line": 153,
+  "start_byte": 4549,
+  "end_byte": 4640,
+  "cut": "block",
+  "removed_text": "hile (_glfw.windowListHead)\n        glfwDestroyWindow((GLFWwindow*) _glfw.windowListHead);\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/emit_blockx.py",
+  "language": "python",
+  "start_line": 10,
+  "end_line": 11,
+  "start_byte": 330,
+  "end_byte": 351,
+  "cut": "lines",
+  "removed_text": "\ntext = g.SKELETON_CL"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_scancode.h",
+  "language": "c",
+  "start_line": 330,
+  "end_line": 330,
+  "start_byte": 12717,
+  "end_byte": 12765,
+  "cut": "lines",
+  "removed_text": "    SDL_SCANCODE_LALT = 226, /**< alt, option */"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_egl.h",
+  "language": "c",
+  "start_line": 1008,
+  "end_line": 1008,
+  "start_byte": 41422,
+  "end_byte": 41456,
+  "cut": "lines",
+  "removed_text": "#endif /* EGL_KHR_lock_surface3 */"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_main.h",
+  "language": "c",
+  "start_line": 9,
+  "end_line": 9,
+  "start_byte": 274,
+  "end_byte": 345,
+  "cut": "lines",
+  "removed_text": "  Permission is granted to anyone to use this software for any purpose,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/openrouter_keys.py",
+  "language": "python",
+  "start_line": 70,
+  "end_line": 72,
+  "start_byte": 2082,
+  "end_byte": 2156,
+  "cut": "lines",
+  "removed_text": "\n    def _retry_delay(self, retry_after, attempt):\n        if retry_after:"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/modelEditor/mcp/server.py",
+  "language": "python",
+  "start_line": 311,
+  "end_line": 314,
+  "start_byte": 12525,
+  "end_byte": 12683,
+  "cut": "block",
+  "removed_text": "try:\n        grids, useScalar, coverage = emissionfaces.faceGrids(data, info, bmp, resolution)\n    except binlib.BinError as error:\n        return fail(error)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_quit.h",
+  "language": "c",
+  "start_line": 19,
+  "end_line": 19,
+  "start_byte": 859,
+  "end_byte": 935,
+  "cut": "lines",
+  "removed_text": "  3. This notice may not be removed or altered from any source distribution."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/render/gpu/kernels/cloadrendering/cload.c",
+  "language": "c",
+  "start_line": 228,
+  "end_line": 228,
+  "start_byte": 10883,
+  "end_byte": 10885,
+  "cut": "lines",
+  "removed_text": "\t}"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/fsr1/FidelityFX-FSR/sample/src/DX12/FSR_Filter.h",
+  "language": "c",
+  "start_line": 22,
+  "end_line": 24,
+  "start_byte": 1227,
+  "end_byte": 1259,
+  "cut": "lines",
+  "removed_text": "\nusing namespace CAULDRON_DX12;\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_config_macosx.h",
+  "language": "c",
+  "start_line": 126,
+  "end_line": 126,
+  "start_byte": 3348,
+  "end_byte": 3393,
+  "cut": "lines",
+  "removed_text": "#define SDL_THREAD_PTHREAD_RECURSIVE_MUTEX  1"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_pixels.h",
+  "language": "c",
+  "start_line": 18,
+  "end_line": 19,
+  "start_byte": 807,
+  "end_byte": 935,
+  "cut": "lines",
+  "removed_text": "     misrepresented as being the original software.\n  3. This notice may not be removed or altered from any source distribution."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/tests/rayAABB_inv.c",
+  "language": "c",
+  "start_line": 47,
+  "end_line": 48,
+  "start_byte": 1829,
+  "end_byte": 1943,
+  "cut": "lines",
+  "removed_text": "\t\tresultsV3[i] = rayAABB_invV3(biasArr[i], invRdArr[i], mnArr[i], mxArr[i]);\n\tclock_gettime(CLOCK_MONOTONIC, &t1);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/x11/X11MiniFB.c",
+  "language": "c",
+  "start_line": 866,
+  "end_line": 867,
+  "start_byte": 33023,
+  "end_byte": 33085,
+  "cut": "lines",
+  "removed_text": "        destroy_window_data(window_data);\n        return NULL;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/util/threadExample.c",
+  "language": "c",
+  "start_line": 31,
+  "end_line": 32,
+  "start_byte": 454,
+  "end_byte": 535,
+  "cut": "block",
+  "removed_text": "for (int i = 0; i < N; i++)\n\t\tprintf(\"%2d! = %lld\\n\", args[i].n, args[i].result);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_shape.h",
+  "language": "c",
+  "start_line": 98,
+  "end_line": 100,
+  "start_byte": 3825,
+  "end_byte": 3977,
+  "cut": "lines",
+  "removed_text": "\n/** \\brief A struct that tags the SDL_WindowShapeParams union with an enum describing the type of its contents. */\ntypedef struct SDL_WindowShapeMode {"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/simulation/cSim/import.h",
+  "language": "c",
+  "start_line": 10,
+  "end_line": 11,
+  "start_byte": 168,
+  "end_byte": 279,
+  "cut": "lines",
+  "removed_text": "\tfloat rotationRate;\t\t// degrees per second\n\tfloat maxRotationAngle; // maximum angle the surface can rotate to"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/internal.h",
+  "language": "c",
+  "start_line": 1059,
+  "end_line": 1061,
+  "start_byte": 34672,
+  "end_byte": 34774,
+  "cut": "lines",
+  "removed_text": " *  @ingroup utility\n */\n_GLFWmonitor* _glfwAllocMonitor(const char* name, int widthMM, int heightMM);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_keyboard.h",
+  "language": "c",
+  "start_line": 120,
+  "end_line": 121,
+  "start_byte": 3599,
+  "end_byte": 3679,
+  "cut": "lines",
+  "removed_text": "extern DECLSPEC const char *SDLCALL SDL_GetScancodeName(SDL_Scancode scancode);\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cSim/missile.c",
+  "language": "c",
+  "start_line": 70,
+  "end_line": 70,
+  "start_byte": 2140,
+  "end_byte": 2160,
+  "cut": "block",
+  "removed_text": "if (err) return err;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/disp030/gen_head.py",
+  "language": "python",
+  "start_line": 1297,
+  "end_line": 1298,
+  "start_byte": 63961,
+  "end_byte": 64083,
+  "cut": "block",
+  "removed_text": "if min(width, height, channels, upscale) < 1:\n        raise ValueError(\"width, height, channels and upscale must be >= 1\")"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/egl_context.h",
+  "language": "c",
+  "start_line": 207,
+  "end_line": 207,
+  "start_byte": 7902,
+  "end_byte": 7930,
+  "cut": "lines",
+  "removed_text": "GLFWbool _glfwInitEGL(void);"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_system.h",
+  "language": "c",
+  "start_line": 118,
+  "end_line": 119,
+  "start_byte": 4202,
+  "end_byte": 4276,
+  "cut": "lines",
+  "removed_text": "/**\n   \\brief Get the path used for internal storage for this application."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_gamecontroller.h",
+  "language": "c",
+  "start_line": 274,
+  "end_line": 275,
+  "start_byte": 9289,
+  "end_byte": 9369,
+  "cut": "lines",
+  "removed_text": "    SDL_CONTROLLER_BUTTON_LEFTSHOULDER,\n    SDL_CONTROLLER_BUTTON_RIGHTSHOULDER,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/object/object.h",
+  "language": "c",
+  "start_line": 150,
+  "end_line": 153,
+  "start_byte": 4169,
+  "end_byte": 4287,
+  "cut": "block",
+  "removed_text": "t i = 0; i < length - 1; i++) {\n\t\tint key = rand() % (int)(sizeof(charset) - 1);\n\t\tstr[i] = charset[key];\n\t}\n\tstr[leng"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_cpuinfo.h",
+  "language": "c",
+  "start_line": 35,
+  "end_line": 35,
+  "start_byte": 1219,
+  "end_byte": 1303,
+  "cut": "lines",
+  "removed_text": "#if defined(_MSC_VER) && (_MSC_VER >= 1500) && (defined(_M_IX86) || defined(_M_X64))"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/examples/input_events.c",
+  "language": "c",
+  "start_line": 291,
+  "end_line": 291,
+  "start_byte": 9839,
+  "end_byte": 9848,
+  "cut": "lines",
+  "removed_text": "        }"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/dos/DOSMiniFB.c",
+  "language": "c",
+  "start_line": 73,
+  "end_line": 74,
+  "start_byte": 1462,
+  "end_byte": 1506,
+  "cut": "lines",
+  "removed_text": "    MFB_KB_KEY_COMMA,\n    MFB_KB_KEY_PERIOD,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_system.h",
+  "language": "c",
+  "start_line": 187,
+  "end_line": 189,
+  "start_byte": 6524,
+  "end_byte": 6620,
+  "cut": "lines",
+  "removed_text": "extern DECLSPEC const wchar_t * SDLCALL SDL_WinRTGetFSPathUNICODE(SDL_WinRT_Path pathType);\n\n/**"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_messagebox.h",
+  "language": "c",
+  "start_line": 86,
+  "end_line": 86,
+  "start_byte": 2623,
+  "end_byte": 2680,
+  "cut": "lines",
+  "removed_text": "    SDL_MessageBoxColor colors[SDL_MESSAGEBOX_COLOR_MAX];"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/include/MiniFB_macros.h",
+  "language": "c",
+  "start_line": 56,
+  "end_line": 56,
+  "start_byte": 1815,
+  "end_byte": 1851,
+  "cut": "lines",
+  "removed_text": "    #define MFB_ENUM_DEPRECATED(msg)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/wayland/generated/xdg-output-unstable-v1-protocol.c",
+  "language": "c",
+  "start_line": 30,
+  "end_line": 30,
+  "start_byte": 1261,
+  "end_byte": 1284,
+  "cut": "lines",
+  "removed_text": "#ifndef __has_attribute"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_audio.h",
+  "language": "c",
+  "start_line": 173,
+  "end_line": 175,
+  "start_byte": 5584,
+  "end_byte": 5825,
+  "cut": "lines",
+  "removed_text": "    Uint8 silence;              /**< Audio buffer silence value (calculated) */\n    Uint16 samples;             /**< Audio buffer size in samples (power of 2) */\n    Uint16 padding;             /**< Necessary for some compile environments */"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/include/MiniFB_enums.h",
+  "language": "c",
+  "start_line": 31,
+  "end_line": 32,
+  "start_byte": 1232,
+  "end_byte": 1273,
+  "cut": "lines",
+  "removed_text": "    MFB_MOUSE_BTN_1,\n    MFB_MOUSE_BTN_2,"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/sound/sound.h",
+  "language": "c",
+  "start_line": 121,
+  "end_line": 123,
+  "start_byte": 3824,
+  "end_byte": 3912,
+  "cut": "lines",
+  "removed_text": "\tfloat dt = (float)(nowMs - system->lastCallMs) / 1000.0f;\n\tsystem->lastCallMs = nowMs;\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/machineLearning/tests/main.c",
+  "language": "c",
+  "start_line": 19,
+  "end_line": 19,
+  "start_byte": 361,
+  "end_byte": 407,
+  "cut": "lines",
+  "removed_text": "\treturn ts.tv_sec * 1000.0 + ts.tv_nsec / 1e6;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_keycode.h",
+  "language": "c",
+  "start_line": 258,
+  "end_line": 259,
+  "start_byte": 11483,
+  "end_byte": 11620,
+  "cut": "lines",
+  "removed_text": "    SDLK_KP_BINARY = SDL_SCANCODE_TO_KEYCODE(SDL_SCANCODE_KP_BINARY),\n    SDLK_KP_OCTAL = SDL_SCANCODE_TO_KEYCODE(SDL_SCANCODE_KP_OCTAL),"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_test_compare.h",
+  "language": "c",
+  "start_line": 16,
+  "end_line": 17,
+  "start_byte": 692,
+  "end_byte": 806,
+  "cut": "lines",
+  "removed_text": "     appreciated but is not required.\n  2. Altered source versions must be plainly marked as such, and must not be"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL.h",
+  "language": "c",
+  "start_line": 80,
+  "end_line": 82,
+  "start_byte": 2404,
+  "end_byte": 2640,
+  "cut": "lines",
+  "removed_text": "#define SDL_INIT_GAMECONTROLLER 0x00002000u  /**< SDL_INIT_GAMECONTROLLER implies SDL_INIT_JOYSTICK */\n#define SDL_INIT_EVENTS         0x00004000u\n#define SDL_INIT_NOPARACHUTE    0x00100000u  /**< compatibility; this flag is ignored. */"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/s029/proto_p1.py",
+  "language": "python",
+  "start_line": 38,
+  "end_line": 40,
+  "start_byte": 1508,
+  "end_byte": 1573,
+  "cut": "lines",
+  "removed_text": "def main():\n    open(CL, \"w\").write(gk.SKELETON_CL)\n    rows = []"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_compare.h",
+  "language": "c",
+  "start_line": 65,
+  "end_line": 65,
+  "start_byte": 2069,
+  "end_byte": 2092,
+  "cut": "lines",
+  "removed_text": "#include \"close_code.h\""
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_config_android.h",
+  "language": "c",
+  "start_line": 80,
+  "end_line": 81,
+  "start_byte": 2198,
+  "end_byte": 2245,
+  "cut": "lines",
+  "removed_text": "#define HAVE_STRCMP 1\n#define HAVE_STRNCMP    1"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gen_compile_commands.py",
+  "language": "python",
+  "start_line": 31,
+  "end_line": 32,
+  "start_byte": 893,
+  "end_byte": 948,
+  "cut": "block",
+  "removed_text": " '$(' in raw or '${' in raw:\n                continue\n "
+ },
+ {
+  "file": "/home/user/Desktop/gengin/tests/rayTriangle.h",
+  "language": "c",
+  "start_line": 6,
+  "end_line": 7,
+  "start_byte": 93,
+  "end_byte": 117,
+  "cut": "lines",
+  "removed_text": "#define MinFloat 1e-30f\n"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/minifb/src/android/AndroidMiniFB.c",
+  "language": "c",
+  "start_line": 1171,
+  "end_line": 1171,
+  "start_byte": 45357,
+  "end_byte": 45385,
+  "cut": "lines",
+  "removed_text": "    if (top)    *top    = 0;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/deps/fsr1/FidelityFX-FSR/sample/src/VK/FSR_Filter.h",
+  "language": "c",
+  "start_line": 45,
+  "end_line": 45,
+  "start_byte": 2209,
+  "end_byte": 2250,
+  "cut": "lines",
+  "removed_text": "\tVkDescriptorSet\t\t\t\t\tm_easuDescriptorSet;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/tools/testNewPerlinNoice.py",
+  "language": "python",
+  "start_line": 8,
+  "end_line": 17,
+  "start_byte": 162,
+  "end_byte": 628,
+  "cut": "block",
+  "removed_text": "def generate2DTexture(width, height, scale, iterations, contrast=3.0):\n    xs = np.arange(width, dtype=float) * scale\n    ys = np.arange(height, dtype=float) * scale\n    X, Y = np.meshgrid(xs, ys, indexing='ij')\n    texture = _pnoise3v(X, Y, 0.0)\n    for i in range(1, iterations):\n        f = 2 ** i\n        texture += (0.5 ** i) * _pnoise3v(X * f, Y * f, 0.0)\n    texture = (texture - texture.min()) / (texture.max() - texture.min())\n    return texture ** contrast"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_test_log.h",
+  "language": "c",
+  "start_line": 9,
+  "end_line": 10,
+  "start_byte": 274,
+  "end_byte": 418,
+  "cut": "lines",
+  "removed_text": "  Permission is granted to anyone to use this software for any purpose,\n  including commercial applications, and to alter it and redistribute it"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_name.h",
+  "language": "c",
+  "start_line": 15,
+  "end_line": 16,
+  "start_byte": 617,
+  "end_byte": 729,
+  "cut": "lines",
+  "removed_text": "     in a product, an acknowledgment in the product documentation would be\n     appreciated but is not required."
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/modelEditor/js/ui.js",
+  "language": "javascript",
+  "start_line": 534,
+  "end_line": 534,
+  "start_byte": 22681,
+  "end_byte": 22734,
+  "cut": "block",
+  "removed_text": "if (this.model.groupIds[i] !== group.index) continue;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/machineLearning/tests/torchModel.py",
+  "language": "python",
+  "start_line": 36,
+  "end_line": 48,
+  "start_byte": 916,
+  "end_byte": 1357,
+  "cut": "block",
+  "removed_text": "for images, labels in train_loader:\n        images, labels = images.to(device), labels.to(device)\n\n        optimizer.zero_grad()\n        outputs = model(images)\n        loss = criterion(torch.log(outputs + 1e-8), labels)\n        loss.backward()\n        optimizer.step()\n\n        total_loss += loss.item() * images.size(0)\n        preds = outputs.argmax(dim=1)\n        correct += (preds == labels).sum().item()\n        total += labels.size(0)"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/scratch/disp030/head.h",
+  "language": "c",
+  "start_line": 116,
+  "end_line": 117,
+  "start_byte": 3462,
+  "end_byte": 3492,
+  "cut": "lines",
+  "removed_text": "\tint outWidth;\n\tint outHeight;"
+ },
+ {
+  "file": "/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/tests/test_asm_tools.py",
+  "language": "python",
+  "start_line": 123,
+  "end_line": 130,
+  "start_byte": 3822,
+  "end_byte": 4260,
+  "cut": "block",
+  "removed_text": "def test_show_asm_without_compile_db(self):\n        os.remove(os.path.join(self.temp, \"compile_commands.json\"))\n        result = asm_tools.showAsm(self.temp, \"sample.c\", \"add\")\n        self.assertNotIn(\"error\", result)\n        self.assertIn(\"add:\", result[\"asm\"])\n        self.assertIn(\"-fno-inline\", result[\"flags\"])\n        self.assertTrue(any(\"no compile_commands.json\" in note\n                            for note in result[\"notes\"]))"
+ }
+]

@@ -150,7 +150,7 @@ def main(argv=None):
     with open(out_path, "w", encoding="utf-8") as f:
         for row in rows:
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
-    csv_path = args.csv or "summary_judged.csv"
+    csv_path = args.csv or "data/summary_judged.csv"
     write_csv(csv_path, summarize(rows), SUMMARY_FIELDS)
     print(f"judged {len(targets)} new rows, reused {reused} -> {out_path}")
     print(f"summary over all {len(rows)} rows -> {csv_path}")

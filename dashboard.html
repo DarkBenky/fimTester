@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Router requests</title>
+<style>
+:root {
+  --bg: #0d1117; --panel: #161b22; --line: #30363d; --text: #e6edf3; --muted: #8b949e;
+  --green: #3fb950; --blue: #58a6ff; --cyan: #39c5cf; --orange: #f0883e; --purple: #a371f7;
+  --red: #f85149; --hover: #1c2129;
+}
+* { box-sizing: border-box; scrollbar-width: thin; scrollbar-color: #3d444d var(--panel); }
+::-webkit-scrollbar { width: 11px; height: 11px; }
+::-webkit-scrollbar-track { background: var(--panel); }
+::-webkit-scrollbar-thumb { background: #3d444d; border-radius: 6px; border: 2px solid var(--panel); }
+::-webkit-scrollbar-thumb:hover { background: #4b5561; }
+::-webkit-scrollbar-corner { background: var(--panel); }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 13px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+header { display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+  padding: 14px 18px; border-bottom: 1px solid var(--line); background: var(--panel); }
+h1 { font-size: 15px; margin: 0 auto 0 0; font-weight: 600; }
+h1 span { color: var(--muted); font-weight: 400; margin-left: 8px; }
+select, input, button { background: #0d1117; color: var(--text); border: 1px solid var(--line);
+  border-radius: 6px; padding: 5px 8px; font: inherit; }
+button { cursor: pointer; }
+button:hover { border-color: var(--muted); }
+label.auto { display: flex; gap: 6px; align-items: center; color: var(--muted); }
+main { padding: 16px 18px 40px; display: grid; gap: 16px; }
+section { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+#tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px;
+  background: none; border: 0; padding: 0; }
+.tile { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.tile .label { color: var(--muted); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+.tile .value { font-size: 22px; font-weight: 600; margin-top: 6px; }
+.tile .sub { color: var(--muted); font-size: 11px; margin-top: 2px; }
+#chartHead { display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  margin-bottom: 8px; flex-wrap: wrap; }
+#chartHead .legend { display: flex; gap: 14px; color: var(--muted); font-size: 11px; flex-wrap: wrap; }
+.legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; }
+.chart { display: flex; align-items: flex-end; gap: 2px; height: 200px; padding: 6px 0 0; }
+.bar { flex: 1 1 0; min-width: 1px; display: flex; flex-direction: column; justify-content: flex-end;
+  height: 100%; border-radius: 2px 2px 0 0; }
+.bar:hover { background: rgba(255, 255, 255, .05); }
+.bar span { display: block; width: 100%; min-height: 1px; }
+.axisRow { display: flex; justify-content: space-between; color: var(--muted); font-size: 11px;
+  padding: 6px 2px 0; border-top: 1px solid var(--line); margin-top: 6px; }
+.empty { color: var(--muted); text-align: center; padding: 80px 0; }
+#tip { position: fixed; z-index: 20; pointer-events: none; display: none;
+  background: #1b222c; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px;
+  font-size: 11px; line-height: 1.5; box-shadow: 0 8px 24px rgba(0,0,0,.5); min-width: 180px; }
+#tip .t { color: var(--text); font-weight: 600; margin-bottom: 4px; }
+#tip .r { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); }
+#tip .r b { color: var(--text); font-weight: 500; }
+#tip i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 5px; }
+.axis { color: var(--muted); font-size: 10px; }
+.tableWrap { padding: 0; overflow: auto; max-height: 620px; }
+table { width: 100%; border-collapse: collapse; white-space: nowrap; }
+th { position: sticky; top: 0; z-index: 1; background: var(--panel); color: var(--muted);
+  text-align: right; font-weight: 500; font-size: 11px; text-transform: uppercase;
+  letter-spacing: .04em; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+th:first-child, td:first-child, th.l, td.l { text-align: left; }
+td { padding: 6px 10px; border-bottom: 1px solid #21262d; text-align: right; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: var(--hover); }
+.badge { padding: 1px 7px; border-radius: 999px; font-size: 10px; border: 1px solid var(--line); }
+.badge.cloud { color: var(--orange); border-color: #5a3a1a; }
+.badge.local { color: var(--green); border-color: #1f4a2a; }
+.badge.fast { color: var(--cyan); border-color: #164048; }
+.cost { color: var(--orange); }
+.zero { color: var(--green); }
+.muted { color: var(--muted); }
+dialog { background: var(--panel); color: var(--text); border: 1px solid var(--line);
+  border-radius: 10px; width: min(900px, 92vw); padding: 0; }
+dialog::backdrop { background: rgba(0,0,0,.6); }
+.dialogHead { display: flex; align-items: center; gap: 10px; padding: 12px 14px;
+  border-bottom: 1px solid var(--line); }
+.dialogHead button { margin-left: auto; }
+dialog pre { margin: 0; padding: 14px; max-height: 65vh; overflow: auto; white-space: pre-wrap;
+  word-break: break-word; font-size: 12px; }
+#statusLine { color: var(--muted); font-size: 11px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Router requests <span id="statusLine">loading</span></h1>
+  <select id="window">
+    <option value="1h">1h</option>
+    <option value="24h" selected>24h</option>
+    <option value="7d">7d</option>
+    <option value="30d">30d</option>
+    <option value="all">all</option>
+  </select>
+  <select id="interval">
+    <option value="auto" selected>auto</option>
+    <option value="1m">1m</option>
+    <option value="5m">5m</option>
+    <option value="15m">15m</option>
+    <option value="1h">1h</option>
+    <option value="6h">6h</option>
+    <option value="1d">1d</option>
+  </select>
+  <select id="metric">
+    <option value="cost" selected>cost</option>
+    <option value="requests">requests</option>
+    <option value="cache_hit_tokens">cache hit tokens</option>
+    <option value="cache_hit_pct">cache hit %</option>
+    <option value="input_tokens">input tokens</option>
+    <option value="cost_per_request">cost/request</option>
+  </select>
+  <select id="path">
+    <option value="">all paths</option>
+    <option value="/ds/v1/chat/completions">/ds</option>
+    <option value="/v1/chat/completions">/v1</option>
+    <option value="/small/v1/chat/completions">/small</option>
+    <option value="/infill">/infill</option>
+  </select>
+  <input id="tag" placeholder="tag filter" size="14">
+  <button id="refresh">refresh</button>
+  <button id="copyPath">copy requests path</button>
+  <label class="auto"><input type="checkbox" id="auto" checked> auto 30s</label>
+  <button id="csv">export CSV</button>
+  <button id="json">export JSON</button>
+</header>
+<main>
+  <section id="controlPanel">
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+      <strong>Models</strong>
+      <span id="modelStatus" class="muted">loading</span>
+      <button id="toggleLocal">stop local model</button>
+      <button id="loadBig">load big model</button>
+      <button id="unloadBig">unload big model</button>
+      <span style="flex:1"></span>
+      <label class="muted">overflow
+        <select id="overflowModel"></select>
+      </label>
+      <button id="saveOverflow">save overflow</button>
+      <button id="editModels">edit models</button>
+    </div>
+  </section>
+  <section id="tiles"></section>
+  <section>
+    <div id="chartHead">
+      <strong id="chartTitle">cost</strong>
+      <div class="legend" id="legend"></div>
+    </div>
+    <div id="chart" class="chart"></div>
+    <div class="axisRow" id="axisRow"></div>
+  </section>
+  <section class="tableWrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="l">time</th><th class="l">session</th><th class="l">model</th>
+          <th class="l">provider</th><th>input</th><th>output</th><th>tps</th><th>cached</th>
+          <th>hit %</th><th>cost</th><th>ms</th><th>status</th>
+        </tr>
+      </thead>
+      <tbody id="rowsBody"></tbody>
+    </table>
+  </section>
+</main>
+<div id="tip"></div>
+<dialog id="detail">
+  <div class="dialogHead">
+    <strong id="detailTitle">request</strong>
+    <span id="detailMeta" class="muted"></span>
+    <button id="detailClose">close</button>
+  </div>
+  <pre id="detailBody"></pre>
+</dialog>
+<dialog id="modelDialog">
+  <div class="dialogHead">
+    <strong>OpenRouter models</strong>
+    <span class="muted">one per line: name | url | tag</span>
+    <button id="modelDialogClose">close</button>
+  </div>
+  <div style="padding:14px">
+    <textarea id="modelList" spellcheck="false"
+      style="width:100%;height:260px;background:#0d1117;color:var(--text);border:1px solid var(--line);border-radius:6px;padding:10px;font:inherit"></textarea>
+    <div style="margin-top:10px;display:flex;gap:10px;align-items:center">
+      <button id="saveModels">save models</button>
+      <span id="modelSaveStatus" class="muted"></span>
+    </div>
+  </div>
+</dialog>
+<script>
+const state = { rows: [], tiles: {}, buckets: [], interval: 0, control: null };
+const $ = (id) => document.getElementById(id);
+
+function overflowValue(provider, model) { return `${provider}:${model}`; }
+
+function renderControl(c) {
+  state.control = c;
+  const loaded = c.warming ? "loading..." : c.big_loaded ? "loaded" : "unloaded";
+  const localOn = c.local !== false;
+  const local = c.local_locked ? "locked by ROUTER_NO_LOCAL" : (localOn ? "on" : "off");
+  $("modelStatus").textContent = localOn
+    ? `${c.mode} | local ${local} | big ${loaded} | idle unload in ${Math.round(c.idle_left_s / 60)}m`
+    : `local off | every request goes to the overflow model | infill disabled`;
+  const toggle = $("toggleLocal");
+  toggle.textContent = localOn ? "stop local model" : "enable local model";
+  toggle.disabled = !!c.local_locked;
+  $("loadBig").disabled = !localOn;
+  $("unloadBig").disabled = !localOn;
+  $("loadBig").title = localOn ? "" : "enable local model first";
+  $("unloadBig").title = localOn ? "" : "enable local model first";
+  const select = $("overflowModel");
+  const current = overflowValue((c.overflow || {}).provider, (c.overflow || {}).model);
+  const options = [["deepseek", "deepseek-flash", "deepseek-flash"]];
+  for (const m of (c.openrouter || [])) {
+    options.push(["openrouter", m.name, m.name + (m.tag ? " (" + m.tag + ")" : "")]);
+  }
+  select.innerHTML = options.map(([p, name, label]) => {
+    const value = overflowValue(p, name);
+    return `<option value="${value}"${value === current ? " selected" : ""}>${label}</option>`;
+  }).join("");
+}
+
+async function loadControl() {
+  try {
+    const response = await fetch("/dashboard/control");
+    if (!response.ok) throw new Error("http " + response.status);
+    renderControl(await response.json());
+  } catch (error) {
+    $("modelStatus").textContent = "control unavailable: " + error;
+  }
+}
+
+async function controlPost(payload, statusText) {
+  if (statusText) $("modelStatus").textContent = statusText;
+  try {
+    const response = await fetch("/dashboard/control", {
+      method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify(payload),
+    });
+    const result = await response.json();
+    if (!result.ok) throw new Error(result.error || "http " + response.status);
+    return result;
+  } catch (error) {
+    $("modelStatus").textContent = "action failed: " + error;
+    return null;
+  }
+}
+
+$("copyPath").addEventListener("click", async () => {
+  const path = state.control && state.control.log_dir;
+  if (!path) {
+    $("statusLine").textContent = "requests path unknown: control not loaded yet";
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(path);
+    $("statusLine").textContent = "copied: " + path;
+  } catch (error) {
+    $("statusLine").textContent = "copy failed (" + error + "): " + path;
+  }
+});
+$("toggleLocal").addEventListener("click", async () => {
+  const localOn = !(state.control && state.control.local === false);
+  const started = await controlPost(
+    {action: "set-local", enabled: !localOn},
+    localOn ? "stopping local models, freeing both cards..." : "enabling local models...");
+  if (started) setTimeout(loadControl, 1500);
+});
+$("loadBig").addEventListener("click", async () => {
+  await controlPost({action: "load-big"}, "starting big model load...");
+  setTimeout(loadControl, 1500);
+});
+$("unloadBig").addEventListener("click", async () => {
+  await controlPost({action: "unload-big"}, "unloading big model...");
+  setTimeout(loadControl, 1500);
+});
+$("saveOverflow").addEventListener("click", async () => {
+  const value = $("overflowModel").value;
+  const index = value.indexOf(":");
+  const provider = value.slice(0, index);
+  const model = value.slice(index + 1);
+  await controlPost({action: "set-overflow", provider, model}, "saving overflow...");
+  loadControl();
+});
+$("editModels").addEventListener("click", () => {
+  const models = (state.control && state.control.openrouter) || [];
+  $("modelList").value = models.map((m) => `${m.name} | ${m.url} | ${m.tag || ""}`).join("\n");
+  $("modelSaveStatus").textContent = "";
+  $("modelDialog").showModal();
+});
+$("modelDialogClose").addEventListener("click", () => $("modelDialog").close());
+$("saveModels").addEventListener("click", async () => {
+  const lines = $("modelList").value.split("\n").map((line) => line.trim()).filter(Boolean);
+  const models = [];
+  for (const line of lines) {
+    const parts = line.split("|").map((part) => part.trim());
+    if (parts.length < 2 || !parts[0] || !parts[1]) {
+      $("modelSaveStatus").textContent = "invalid line: " + line;
+      return;
+    }
+    models.push({name: parts[0], url: parts[1], tag: parts[2] || ""});
+  }
+  const result = await controlPost({action: "save-openrouter", models}, "saving models...");
+  if (result) {
+    $("modelSaveStatus").textContent = `saved ${result.count} models`;
+    loadControl();
+  }
+});
+
+function fmtInt(value) {
+  value = Number(value || 0);
+  if (value >= 1e9) return (value / 1e9).toFixed(2) + "B";
+  if (value >= 1e6) return (value / 1e6).toFixed(2) + "M";
+  if (value >= 1e3) return (value / 1e3).toFixed(1) + "K";
+  return String(value);
+}
+function fmtCost(value) {
+  if (value === null || value === undefined) return "n/a";
+  value = Number(value);
+  if (value === 0) return "0";
+  if (value >= 1) return value.toFixed(5);
+  return value.toFixed(6);
+}
+function fmtPct(value) { return (Number(value || 0) * 100).toFixed(1) + "%"; }
+function fmtTime(iso) {
+  const date = new Date(iso);
+  if (isNaN(date)) return iso || "";
+  return date.toLocaleString(undefined, { month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", second: "2-digit" });
+}
+function fmtBucket(seconds) {
+  const date = new Date(seconds * 1000);
+  if (isNaN(date)) return "";
+  if (state.interval >= 86400) return date.toLocaleDateString(undefined, { month: "2-digit", day: "2-digit" });
+  if (state.interval >= 21600) return date.toLocaleString(undefined,
+    { month: "2-digit", day: "2-digit", hour: "2-digit" });
+  if (state.interval >= 3600) return date.toLocaleTimeString(undefined, { hour: "2-digit" });
+  return date.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" });
+}
+function badge(provider) {
+  const cls = provider.startsWith("deepseek") || provider.startsWith("openrouter")
+    ? "cloud" : provider === "local-fast" ? "fast" : "local";
+  return `<span class="badge ${cls}">${provider}</span>`;
+}
+
+function renderTiles() {
+  const tiles = state.tiles;
+  const cards = [
+    ["requests", fmtInt(tiles.requests), `${fmtInt(tiles.cloud_calls)} cloud / ${fmtInt(tiles.requests - tiles.cloud_calls)} local`],
+    ["cost", "$" + fmtCost(tiles.cost_usd), `$${fmtCost(tiles.saved_usd)} saved (${fmtPct(tiles.saved_pct)})`],
+    ["input", fmtInt(tiles.input_tokens), `${fmtInt(tiles.miss_tokens)} not cached`],
+    ["output", fmtInt(tiles.output_tokens), "completion tokens"],
+    ["cache-hit", fmtInt(tiles.cached_tokens), "tokens served from cache"],
+    ["cache-hit %", fmtPct(tiles.hit_pct), `${fmtInt(tiles.requests)} requests`],
+  ];
+  $("tiles").innerHTML = cards.map(([label, value, sub]) =>
+    `<div class="tile"><div class="label">${label}</div>
+     <div class="value">${value}</div><div class="sub">${sub}</div></div>`).join("");
+}
+
+function seriesFor(metric) {
+  const buckets = state.buckets;
+  if (metric === "requests") {
+    return [["requests", buckets.map((b) => b.requests), "#3fb950"]];
+  }
+  if (metric === "cache_hit_tokens") {
+    return [["cache hit", buckets.map((b) => b.hit), "#39c5cf"]];
+  }
+  if (metric === "cache_hit_pct") {
+    return [["cache hit %", buckets.map((b) => (b.input ? b.hit / b.input : 0)), "#a371f7"]];
+  }
+  if (metric === "input_tokens") {
+    return [["cached", buckets.map((b) => b.hit), "#39c5cf"],
+            ["not cached", buckets.map((b) => b.miss), "#58a6ff"]];
+  }
+  if (metric === "cost_per_request") {
+    return [["cost/request", buckets.map((b) => (b.requests ? b.cost / b.requests : 0)), "#f0883e"]];
+  }
+  return [["hit input", buckets.map((b) => b.cost_hit), "#39c5cf"],
+          ["miss input", buckets.map((b) => b.cost_miss), "#58a6ff"],
+          ["output", buckets.map((b) => b.cost_output), "#f0883e"]];
+}
+
+function bucketTip(bucket) {
+  const hitPct = bucket.input ? (bucket.hit / bucket.input) * 100 : 0;
+  if (!bucket.requests) {
+    return `<div class="t">${new Date(bucket.t * 1000).toLocaleString()}</div>` +
+      `<div class="r"><span>no requests</span><b>-</b></div>`;
+  }
+  const rows = [
+    ["requests", fmtInt(bucket.requests), "#3fb950"],
+    ["cost", "$" + fmtCost(bucket.cost), "#f0883e"],
+    ["hit input", "$" + fmtCost(bucket.cost_hit), "#39c5cf"],
+    ["miss input", "$" + fmtCost(bucket.cost_miss), "#58a6ff"],
+    ["output", "$" + fmtCost(bucket.cost_output), "#f0883e"],
+    ["saved", "$" + fmtCost(bucket.saved), "#3fb950"],
+    ["input", fmtInt(bucket.input), "#8b949e"],
+    ["cache-hit", `${fmtInt(bucket.hit)} (${hitPct.toFixed(1)}%)`, "#a371f7"],
+    ["output tokens", fmtInt(bucket.output), "#8b949e"],
+  ];
+  if (bucket.sessions) rows.push(["sessions", fmtInt(bucket.sessions), "#8b949e"]);
+  return `<div class="t">${new Date(bucket.t * 1000).toLocaleString()}</div>` +
+    rows.map(([name, value, colour]) =>
+      `<div class="r"><span><i style="background:${colour}"></i>${name}</span><b>${value}</b></div>`).join("");
+}
+
+function moveTip(event) {
+  const tip = $("tip");
+  const pad = 14;
+  let left = event.clientX + pad;
+  let top = event.clientY + pad;
+  if (left + tip.offsetWidth + pad > window.innerWidth) left = event.clientX - tip.offsetWidth - pad;
+  if (top + tip.offsetHeight + pad > window.innerHeight) top = event.clientY - tip.offsetHeight - pad;
+  tip.style.left = left + "px";
+  tip.style.top = top + "px";
+}
+
+function renderChart() {
+  const metric = $("metric").value;
+  const buckets = state.buckets;
+  const host = $("chart");
+  const axis = $("axisRow");
+  if (!buckets.length) {
+    host.innerHTML = `<div class="empty">no requests in window</div>`;
+    axis.innerHTML = "";
+    $("legend").innerHTML = "";
+    $("chartTitle").textContent = "";
+    return;
+  }
+  const parts = seriesFor(metric);
+  const totals = buckets.map((_, index) =>
+    parts.reduce((sum, [, values]) => sum + Number(values[index] || 0), 0));
+  const peak = Math.max(...totals, 0.000001);
+  const scale = metric === "cache_hit_pct";
+  host.innerHTML = buckets.map((bucket, index) => {
+    const segments = parts.map(([, values, colour]) => {
+      const value = Number(values[index] || 0);
+      const pct = scale ? value * 100 : (value / peak) * 100;
+      if (pct <= 0) return "";
+      return `<span style="height:${pct.toFixed(2)}%;background:${colour}"></span>`;
+    }).join("");
+    return `<div class="bar" data-index="${index}">${segments}</div>`;
+  }).join("");
+  const ticks = 9;
+  const multiDay = (buckets[buckets.length - 1].t - buckets[0].t) >= 86400;
+  const labels = [];
+  for (let index = 0; index < ticks; index += 1) {
+    const at = Math.round(index * (buckets.length - 1) / (ticks - 1));
+    labels.push(`<span>${axisLabel(buckets[at].t, multiDay)}</span>`);
+  }
+  axis.innerHTML = labels.join("");
+  $("legend").innerHTML = parts.map(([name, , colour]) =>
+    `<span><i style="background:${colour}"></i>${name}</span>`).join("");
+  $("chartTitle").textContent = `${metric} per ${intervalLabel(state.interval)}`;
+}
+
+function axisLabel(seconds, multiDay) {
+  const date = new Date(seconds * 1000);
+  if (isNaN(date)) return "";
+  if (multiDay || state.interval >= 86400) {
+    return date.toLocaleString(undefined, { month: "2-digit", day: "2-digit",
+      hour: state.interval >= 86400 ? undefined : "2-digit" });
+  }
+  return date.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" });
+}
+
+function intervalLabel(seconds) {
+  if (seconds >= 86400) return "day";
+  if (seconds >= 3600) return seconds / 3600 + "h";
+  return seconds / 60 + "m";
+}
+
+function renderTable() {
+  $("rowsBody").innerHTML = state.rows.map((row) => {
+    const cost = row.cost === null || row.cost === undefined ? `<span class="muted">n/a</span>`
+      : `<span class="${row.route === "cloud" ? "cost" : "zero"}">$${fmtCost(row.cost)}</span>`;
+    return `<tr data-id="${row.id || ""}">
+      <td class="l">${fmtTime(row.ts)}</td>
+      <td class="l muted">${(row.tag || "-").slice(-26)}</td>
+      <td class="l">${row.model || ""}</td>
+      <td class="l">${badge(row.provider)}<span class="muted"> ${row.reason || ""}</span></td>
+      <td>${fmtInt(row.input)}</td>
+      <td>${fmtInt(row.output)}</td>
+      <td>${row.tps === null ? "-" : row.tps.toFixed(1)}</td>
+      <td>${fmtInt(row.hit)}</td>
+      <td>${fmtPct(row.hit_pct)}</td>
+      <td>${cost}</td>
+      <td>${Math.round((row.duration_s || 0) * 1000)}</td>
+      <td>${row.status ?? ""}</td>
+    </tr>`;
+  }).join("");
+}
+
+function queryString() {
+  const params = new URLSearchParams({
+    window: $("window").value,
+    interval: $("interval").value,
+    rows: "500",
+  });
+  if ($("path").value) params.set("path", $("path").value);
+  if ($("tag").value.trim()) params.set("tag", $("tag").value.trim());
+  return params.toString();
+}
+
+async function load() {
+  $("statusLine").textContent = "loading";
+  try {
+    const response = await fetch("/dashboard/data?" + queryString());
+    const payload = await response.json();
+    state.rows = (payload.rows || []).map((row) => ({
+      ...row,
+      tps: row.duration_s > 0 && row.output > 0 ? row.output / row.duration_s : null,
+    }));
+    state.tiles = payload.tiles || {};
+    state.buckets = payload.buckets || [];
+    state.interval = payload.interval || 60;
+    $("tip").dataset.index = "";
+    $("tip").style.display = "none";
+    renderTiles(); renderChart(); renderTable();
+    $("statusLine").textContent =
+      `${fmtInt(state.tiles.requests)} requests, ${payload.window}, ${intervalLabel(state.interval)} buckets`;
+  } catch (error) {
+    $("statusLine").textContent = "refresh failed: " + error;
+  }
+}
+
+function exportRows(kind) {
+  const rows = state.rows;
+  let blob, name;
+  if (kind === "json") {
+    blob = new Blob([JSON.stringify(rows, null, 2)], { type: "application/json" });
+    name = "router-requests.json";
+  } else {
+    const columns = ["ts", "tag", "model", "provider", "reason", "input", "output", "tps",
+      "hit", "hit_pct", "cost", "duration_s", "status"];
+    const lines = [columns.join(",")].concat(rows.map((row) =>
+      columns.map((key) => JSON.stringify(row[key] ?? "")).join(",")));
+    blob = new Blob([lines.join("\n")], { type: "text/csv" });
+    name = "router-requests.csv";
+  }
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = name;
+  link.click();
+  URL.revokeObjectURL(link.href);
+}
+
+async function openDetail(id) {
+  if (!id) return;
+  $("detailTitle").textContent = id;
+  $("detailBody").textContent = "loading";
+  $("detailMeta").textContent = "";
+  $("detail").showModal();
+  try {
+    const response = await fetch("/dashboard/detail?id=" + encodeURIComponent(id));
+    const record = await response.json();
+    $("detailMeta").textContent = `${record.provider || ""} ${record.reason || ""}`;
+    $("detailBody").textContent = JSON.stringify(record, null, 2);
+  } catch (error) {
+    $("detailBody").textContent = "load failed: " + error;
+  }
+}
+
+$("refresh").addEventListener("click", load);
+$("window").addEventListener("change", load);
+$("interval").addEventListener("change", load);
+$("path").addEventListener("change", load);
+$("tag").addEventListener("change", load);
+$("metric").addEventListener("change", renderChart);
+$("csv").addEventListener("click", () => exportRows("csv"));
+$("json").addEventListener("click", () => exportRows("json"));
+$("detailClose").addEventListener("click", () => $("detail").close());
+$("rowsBody").addEventListener("click", (event) => {
+  const row = event.target.closest("tr");
+  if (row) openDetail(row.dataset.id);
+});
+$("chart").addEventListener("mousemove", (event) => {
+  const bar = event.target.closest(".bar");
+  const tip = $("tip");
+  if (!bar) {
+    tip.style.display = "none";
+    return;
+  }
+  const bucket = state.buckets[Number(bar.dataset.index)];
+  if (!bucket) {
+    tip.style.display = "none";
+    return;
+  }
+  if (tip.dataset.index !== bar.dataset.index) {
+    tip.innerHTML = bucketTip(bucket);
+    tip.dataset.index = bar.dataset.index;
+  }
+  tip.style.display = "block";
+  moveTip(event);
+});
+$("chart").addEventListener("mouseleave", () => { $("tip").style.display = "none"; });
+setInterval(() => { if ($("auto").checked) load(); loadControl(); }, 30000);
+loadControl();
+load();
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+[Unit]
+Description=Strata qwen4-35b-a3b on the RTX 3060 (automatic budget, port 1302)
+Documentation=https://github.com/StrataEngine/strata/pull/7774
+After=graphical-session.target
+RequiresMountsFor=/media/user/2TB
+# one card at a time: this is the companion placement used while the big model
+# owns the 3090
+Conflicts=strata-qwen4-3090.service llama-server-zeta-3060.service
+
+[Service]
+Type=simple
+WorkingDirectory=/media/user/2TB/strata-qwen4
+# the config carries gpu=0 (nvidia-smi numbering) plus the engine env
+ExecStart=/media/user/sda1/Strata/.venv/bin/python /media/user/2TB/strata-qwen4/terminal/serve/server.py --engine strata --config /media/user/2TB/strata-qwen4-work/qwen4-35b-3060.json --port 1302
+Restart=no
+LimitMEMLOCK=infinity
+LimitNOFILE=65536
+KillMode=mixed
+KillSignal=SIGTERM
+TimeoutStopSec=120
+
+# Deliberately no [Install] section: the router starts and stops this unit on
+# demand, and a boot-time start would take the card before the dashboard's local
+# switch has been read.

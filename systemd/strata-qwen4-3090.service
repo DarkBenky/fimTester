@@ -1,0 +1,25 @@
+[Unit]
+Description=Strata qwen4-35b-a3b on the RTX 3090 (16 GB budget, port 1301)
+Documentation=https://github.com/StrataEngine/strata/pull/7774
+After=graphical-session.target
+RequiresMountsFor=/media/user/2TB
+# one card at a time: this is the placement used while the big model is unloaded
+Conflicts=strata-qwen4-3060.service
+
+[Service]
+Type=simple
+WorkingDirectory=/media/user/2TB/strata-qwen4
+# the config carries gpu=1 (nvidia-smi numbering) plus the engine env
+ExecStart=/media/user/sda1/Strata/.venv/bin/python /media/user/2TB/strata-qwen4/terminal/serve/server.py --engine strata --config /media/user/2TB/strata-qwen4-work/qwen4-35b-3090.json --port 1301
+Restart=no
+# the pinned expert cache page-faults to disk without an unlocked memlock limit
+LimitMEMLOCK=infinity
+LimitNOFILE=65536
+# SIGTERM lets the engine unload the model and hand the VRAM back before SIGKILL
+KillMode=mixed
+KillSignal=SIGTERM
+TimeoutStopSec=120
+
+# Deliberately no [Install] section: the router starts and stops this unit on
+# demand, and a boot-time start would take the card before the dashboard's local
+# switch has been read.

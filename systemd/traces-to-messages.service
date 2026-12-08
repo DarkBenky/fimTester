@@ -1,0 +1,10 @@
+[Unit]
+Description=Append new router traces to the Unsloth messages JSONL
+Documentation=file://%h/Desktop/fimTester/traces_to_messages.py
+After=llama-qwen-auto-router.service
+
+[Service]
+Type=oneshot
+Nice=10
+IOSchedulingClass=idle
+ExecStart=/usr/bin/python3 %h/Desktop/fimTester/traces_to_messages.py

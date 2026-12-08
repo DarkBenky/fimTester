@@ -1,0 +1,17 @@
+[
+ {
+  "name": "ornith-q5-v3",
+  "model": "ornith-1.5-9b",
+  "modes": [
+   "fim"
+  ],
+  "device_type": "gpu",
+  "endpoint": "http://127.0.0.1:8050/v1/chat/completions",
+  "fim_endpoint": "http://127.0.0.1:8050/infill",
+  "fim_protocol": "llamacpp_infill",
+  "api_key_env": null,
+  "max_context_size": 32768,
+  "max_tokens": 128,
+  "timeout": 180
+ }
+]

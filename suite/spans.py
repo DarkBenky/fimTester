@@ -110,7 +110,7 @@ def make_hole(rng, language, text, min_file_lines, span_min, span_max, cut):
     if cut == "block":
         return make_block_hole(rng, language, text, lines, n)
     if cut == "lines":
-        return make_line_hole(rng, lines, n, span_min, span_max)
+        return make_line_hole(rng, lines, n, span_min, span_max, language)
     if rng.random() < 0.5:
         hole = make_block_hole(rng, language, text, lines, n)
         if hole is not None:
@@ -225,7 +225,12 @@ def hole_from_sample(sample, text):
             f"removed_text differs at {start_line} (file changed since sampling or bad offsets)"
         )
     prefix = text[:start_byte]
-    suffix = text[end_byte:]
+    # suffix_bytes is set by the short-suffix slices: production sends "\n\n" as input_suffix in
+    # 75% of requests, so the model gets no useful right context and that has to be measurable
+    if sample.get("suffix_bytes") is not None:
+        suffix = text[end_byte:end_byte + sample["suffix_bytes"]]
+    else:
+        suffix = text[end_byte:]
     return Hole(
         file=sample["file"], language=sample["language"],
         start_line=sample["start_line"], end_line=sample["end_line"],

@@ -1,0 +1,10 @@
+[
+  {
+    "name": "judge-local-deepseek",
+    "model": "deepseek-flash",
+    "endpoint": "http://127.0.0.1:8013/ds/v1/chat/completions",
+    "api_key": null,
+    "max_tokens": 2048,
+    "timeout": 120
+  }
+]

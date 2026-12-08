@@ -1,0 +1,1502 @@
+[
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_joystick.h",
+"language": "c",
+"start_line": 215,
+"end_line": 215,
+"start_byte": 7115,
+"end_byte": 7130,
+"cut": "block",
+"removed_text": "#define SDL_HAT"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/osmesa_context.h",
+"language": "c",
+"start_line": 85,
+"end_line": 85,
+"start_byte": 3395,
+"end_byte": 3405,
+"cut": "block",
+"removed_text": "PFN_OSMesa"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/sound/soundTest3d.c",
+"language": "c",
+"start_line": 97,
+"end_line": 97,
+"start_byte": 3280,
+"end_byte": 3297,
+"cut": "block",
+"removed_text": "printf(\"Failed to"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_endian.h",
+"language": "c",
+"start_line": 92,
+"end_line": 92,
+"start_byte": 2540,
+"end_byte": 2560,
+"cut": "block",
+"removed_text": "#elif defined(__GNUC"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_test_assert.h",
+"language": "c",
+"start_line": 15,
+"end_line": 15,
+"start_byte": 622,
+"end_byte": 635,
+"cut": "block",
+"removed_text": "in a product,"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/cute_gl.h",
+"language": "c",
+"start_line": 104,
+"end_line": 104,
+"start_byte": 3573,
+"end_byte": 3581,
+"cut": "block",
+"removed_text": "uint32_t"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_rwops.h",
+"language": "c",
+"start_line": 7,
+"end_line": 7,
+"start_byte": 234,
+"end_byte": 250,
+"cut": "block",
+"removed_text": "arising from the"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/examples/android/native2026/app/src/main/cpp/noise.c",
+"language": "c",
+"start_line": 192,
+"end_line": 193,
+"start_byte": 7022,
+"end_byte": 7065,
+"cut": "block",
+"removed_text": "//-------------------------------------\nint"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_surface.h",
+"language": "c",
+"start_line": 181,
+"end_line": 182,
+"start_byte": 6988,
+"end_byte": 6995,
+"cut": "block",
+"removed_text": "/**\n * "
+},
+{
+"file": "/home/user/Desktop/gengin/bench/FlightSeedProbe.c",
+"language": "c",
+"start_line": 17,
+"end_line": 17,
+"start_byte": 279,
+"end_byte": 299,
+"cut": "block",
+"removed_text": "static int caseCount"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_tls/windows/main.c",
+"language": "c",
+"start_line": 46,
+"end_line": 46,
+"start_byte": 1198,
+"end_byte": 1213,
+"cut": "block",
+"removed_text": "int bytes = tls"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/machineLearning/bench/kernelBench.h",
+"language": "c",
+"start_line": 29,
+"end_line": 29,
+"start_byte": 1105,
+"end_byte": 1120,
+"cut": "block",
+"removed_text": "typedef int (*M"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_config_minimal.h",
+"language": "c",
+"start_line": 13,
+"end_line": 13,
+"start_byte": 471,
+"end_byte": 484,
+"cut": "block",
+"removed_text": "1. The origin"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_render.h",
+"language": "c",
+"start_line": 824,
+"end_line": 825,
+"start_byte": 31585,
+"end_byte": 31599,
+"cut": "block",
+"removed_text": "*/\nextern DECL"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_opengles2_gl2platform.h",
+"language": "c",
+"start_line": 11,
+"end_line": 11,
+"start_byte": 262,
+"end_byte": 288,
+"cut": "block",
+"removed_text": "/* Platform-specific types"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_compare.h",
+"language": "c",
+"start_line": 5,
+"end_line": 5,
+"start_byte": 93,
+"end_byte": 118,
+"cut": "block",
+"removed_text": "This software is provided"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_error.h",
+"language": "c",
+"start_line": 23,
+"end_line": 23,
+"start_byte": 945,
+"end_byte": 953,
+"cut": "block",
+"removed_text": "*  \\file"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/examples/noise.c",
+"language": "c",
+"start_line": 75,
+"end_line": 75,
+"start_byte": 2148,
+"end_byte": 2164,
+"cut": "block",
+"removed_text": "mfb_update_state"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/machineLearning/kernelGen.h",
+"language": "c",
+"start_line": 568,
+"end_line": 568,
+"start_byte": 26649,
+"end_byte": 26659,
+"cut": "block",
+"removed_text": "// Mutate:"
+},
+{
+"file": "/home/user/Desktop/gengin/tests/rayTriangle.h",
+"language": "c",
+"start_line": 254,
+"end_line": 254,
+"start_byte": 8469,
+"end_byte": 8476,
+"cut": "block",
+"removed_text": "if (v <"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/object/format.c",
+"language": "c",
+"start_line": 121,
+"end_line": 121,
+"start_byte": 5332,
+"end_byte": 5356,
+"cut": "block",
+"removed_text": "freeCameraBuffers(camera"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/x11_init.c",
+"language": "c",
+"start_line": 643,
+"end_line": 643,
+"start_byte": 27314,
+"end_byte": 27332,
+"cut": "block",
+"removed_text": "// Create a helper"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/glfw3native.h",
+"language": "c",
+"start_line": 482,
+"end_line": 482,
+"start_byte": 14862,
+"end_byte": 14871,
+"cut": "block",
+"removed_text": "*  @param"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_images.h",
+"language": "c",
+"start_line": 28,
+"end_line": 32,
+"start_byte": 1096,
+"end_byte": 1104,
+"cut": "block",
+"removed_text": "*/\n\n/*\n\n"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/MiniFB_timer.c",
+"language": "c",
+"start_line": 149,
+"end_line": 149,
+"start_byte": 3916,
+"end_byte": 3926,
+"cut": "block",
+"removed_text": "if (g_time"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/main.c",
+"language": "c",
+"start_line": 680,
+"end_line": 680,
+"start_byte": 16828,
+"end_byte": 16847,
+"cut": "block",
+"removed_text": "int failed = sprite"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/egl_context.h",
+"language": "c",
+"start_line": 51,
+"end_line": 51,
+"start_byte": 1928,
+"end_byte": 1942,
+"cut": "block",
+"removed_text": "typedef MirEGL"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_error.h",
+"language": "c",
+"start_line": 28,
+"end_line": 28,
+"start_byte": 1017,
+"end_byte": 1035,
+"cut": "block",
+"removed_text": "#ifndef _SDL_error"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glad/glad.h",
+"language": "c",
+"start_line": 899,
+"end_line": 899,
+"start_byte": 28626,
+"end_byte": 28648,
+"cut": "block",
+"removed_text": "#define GL_STREAM_DRAW"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/minifb/src/wayland/WaylandMiniFB.c",
+"language": "c",
+"start_line": 1173,
+"end_line": 1173,
+"start_byte": 42955,
+"end_byte": 42977,
+"cut": "block",
+"removed_text": "window_data_specific->"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_config_minimal.h",
+"language": "c",
+"start_line": 15,
+"end_line": 15,
+"start_byte": 622,
+"end_byte": 635,
+"cut": "block",
+"removed_text": "in a product,"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_opengles2_gl2.h",
+"language": "c",
+"start_line": 428,
+"end_line": 428,
+"start_byte": 16146,
+"end_byte": 16169,
+"cut": "block",
+"removed_text": "#define GL_RENDERBUFFER"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_touch.h",
+"language": "c",
+"start_line": 73,
+"end_line": 74,
+"start_byte": 1998,
+"end_byte": 2005,
+"cut": "block",
+"removed_text": "/**\n * "
+},
+{
+"file": "/home/user/Desktop/gengin/util/glWin/glWin.h",
+"language": "c",
+"start_line": 94,
+"end_line": 94,
+"start_byte": 1746,
+"end_byte": 1755,
+"cut": "block",
+"removed_text": "KB_KEY_F1"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/tests/testRayColumnBench.c",
+"language": "c",
+"start_line": 145,
+"end_line": 145,
+"start_byte": 5648,
+"end_byte": 5659,
+"cut": "block",
+"removed_text": "timesRow[s]"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_config_wiz.h",
+"language": "c",
+"start_line": 33,
+"end_line": 33,
+"start_byte": 1170,
+"end_byte": 1192,
+"cut": "block",
+"removed_text": "#define HAVE_SYS_TYPES"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/wayland/generated/fractional-scale-v1-client-protocol.h",
+"language": "c",
+"start_line": 225,
+"end_line": 225,
+"start_byte": 8350,
+"end_byte": 8364,
+"cut": "block",
+"removed_text": "#define WP_FRA"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/object/object.h",
+"language": "c",
+"start_line": 286,
+"end_line": 286,
+"start_byte": 7141,
+"end_byte": 7154,
+"cut": "block",
+"removed_text": "float3 scale,"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/render/gpu/kernels/cloadrendering/cload.h",
+"language": "c",
+"start_line": 6,
+"end_line": 6,
+"start_byte": 98,
+"end_byte": 133,
+"cut": "block",
+"removed_text": "#include \"../../../../object/format"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/cute_tls.h",
+"language": "c",
+"start_line": 1405,
+"end_line": 1405,
+"start_byte": 49554,
+"end_byte": 49576,
+"cut": "block",
+"removed_text": "case TLS_STATE_UNKNOWN"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_haptic.h",
+"language": "c",
+"start_line": 1093,
+"end_line": 1094,
+"start_byte": 34688,
+"end_byte": 34695,
+"cut": "block",
+"removed_text": "/**\n * "
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_test_assert.h",
+"language": "c",
+"start_line": 37,
+"end_line": 37,
+"start_byte": 1184,
+"end_byte": 1201,
+"cut": "block",
+"removed_text": "#define _SDL_test"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/cute_spritebatch.h",
+"language": "c",
+"start_line": 1197,
+"end_line": 1197,
+"start_byte": 47925,
+"end_byte": 47934,
+"cut": "block",
+"removed_text": "if (!tex)"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/minifb/src/wayland/generated/xdg-output-unstable-v1-protocol.c",
+"language": "c",
+"start_line": 27,
+"end_line": 27,
+"start_byte": 1214,
+"end_byte": 1232,
+"cut": "block",
+"removed_text": "#include <stdint.h"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_clipboard.h",
+"language": "c",
+"start_line": 26,
+"end_line": 28,
+"start_byte": 1016,
+"end_byte": 1029,
+"cut": "block",
+"removed_text": "*/\n\n#ifndef _"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/glfw/wl_window.c",
+"language": "c",
+"start_line": 1045,
+"end_line": 1045,
+"start_byte": 31285,
+"end_byte": 31294,
+"cut": "block",
+"removed_text": "_glfwGetV"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/main.c",
+"language": "c",
+"start_line": 434,
+"end_line": 434,
+"start_byte": 10575,
+"end_byte": 10592,
+"cut": "block",
+"removed_text": "push_sprite(giant"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/cute_net.h",
+"language": "c",
+"start_line": 2608,
+"end_line": 2608,
+"start_byte": 79652,
+"end_byte": 79673,
+"cut": "block",
+"removed_text": "hydro_secretbox_probe"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_net/client/cute_time.h",
+"language": "c",
+"start_line": 17,
+"end_line": 17,
+"start_byte": 451,
+"end_byte": 474,
+"cut": "block",
+"removed_text": "typedef struct ct_timer"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_keyboard.h",
+"language": "c",
+"start_line": 139,
+"end_line": 139,
+"start_byte": 4253,
+"end_byte": 4259,
+"cut": "block",
+"removed_text": "*  \\sa"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/glfw3.h",
+"language": "c",
+"start_line": 3242,
+"end_line": 3242,
+"start_byte": 114611,
+"end_byte": 114622,
+"cut": "block",
+"removed_text": "*  @ingroup"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_shape.h",
+"language": "c",
+"start_line": 114,
+"end_line": 114,
+"start_byte": 4442,
+"end_byte": 4452,
+"cut": "block",
+"removed_text": "* \\return "
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_quit.h",
+"language": "c",
+"start_line": 13,
+"end_line": 13,
+"start_byte": 471,
+"end_byte": 484,
+"cut": "block",
+"removed_text": "1. The origin"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_error.h",
+"language": "c",
+"start_line": 19,
+"end_line": 19,
+"start_byte": 861,
+"end_byte": 875,
+"cut": "block",
+"removed_text": "3. This notice"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/scratch/s1114/k.h",
+"language": "c",
+"start_line": 33,
+"end_line": 33,
+"start_byte": 836,
+"end_byte": 849,
+"cut": "block",
+"removed_text": "size_t localX"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/scratch/s029/proto_map2.c",
+"language": "c",
+"start_line": 35,
+"end_line": 35,
+"start_byte": 1472,
+"end_byte": 1485,
+"cut": "block",
+"removed_text": "double acc = "
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/glad/glad.h",
+"language": "c",
+"start_line": 216,
+"end_line": 216,
+"start_byte": 6058,
+"end_byte": 6077,
+"cut": "block",
+"removed_text": "#define GL_VIEWPORT"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_platform.h",
+"language": "c",
+"start_line": 166,
+"end_line": 166,
+"start_byte": 4513,
+"end_byte": 4533,
+"cut": "block",
+"removed_text": "#include \"begin_code"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/bench/exampleBench.c",
+"language": "c",
+"start_line": 30,
+"end_line": 30,
+"start_byte": 681,
+"end_byte": 690,
+"cut": "block",
+"removed_text": "s0 += arr"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_blendmode.h",
+"language": "c",
+"start_line": 18,
+"end_line": 18,
+"start_byte": 812,
+"end_byte": 835,
+"cut": "block",
+"removed_text": "misrepresented as being"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/KHR/khrplatform.h",
+"language": "c",
+"start_line": 233,
+"end_line": 233,
+"start_byte": 8575,
+"end_byte": 8596,
+"cut": "block",
+"removed_text": "typedef signed   long"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/glad/glad.h",
+"language": "c",
+"start_line": 1710,
+"end_line": 1710,
+"start_byte": 80357,
+"end_byte": 80377,
+"cut": "block",
+"removed_text": "#define glUniform2ui"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/begin_code.h",
+"language": "c",
+"start_line": 139,
+"end_line": 139,
+"start_byte": 4026,
+"end_byte": 4038,
+"cut": "block",
+"removed_text": "#ifndef NULL"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_test_random.h",
+"language": "c",
+"start_line": 32,
+"end_line": 32,
+"start_byte": 1105,
+"end_byte": 1110,
+"cut": "block",
+"removed_text": "A \"32"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_opengles2_gl2ext.h",
+"language": "c",
+"start_line": 1861,
+"end_line": 1863,
+"start_byte": 90650,
+"end_byte": 90663,
+"cut": "block",
+"removed_text": "#endif\n\n/* GL"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/bench/skyboxSample.h",
+"language": "c",
+"start_line": 47,
+"end_line": 47,
+"start_byte": 996,
+"end_byte": 1005,
+"cut": "block",
+"removed_text": "if (ax >="
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/cSim/trainNN.h",
+"language": "c",
+"start_line": 269,
+"end_line": 269,
+"start_byte": 12785,
+"end_byte": 12801,
+"cut": "block",
+"removed_text": ".speed = plane->"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_keycode.h",
+"language": "c",
+"start_line": 124,
+"end_line": 124,
+"start_byte": 3149,
+"end_byte": 3158,
+"cut": "block",
+"removed_text": "SDLK_CAPS"
+},
+{
+"file": "/home/user/Desktop/gengin/object/scene.c",
+"language": "c",
+"start_line": 44,
+"end_line": 44,
+"start_byte": 1130,
+"end_byte": 1131,
+"cut": "block",
+"removed_text": "}"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/fsr1/FidelityFX-FSR/sample/src/DX12/FSRTonemapping.h",
+"language": "c",
+"start_line": 25,
+"end_line": 26,
+"start_byte": 1276,
+"end_byte": 1286,
+"cut": "block",
+"removed_text": "{\n\tpublic:"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/util/bench.h",
+"language": "c",
+"start_line": 135,
+"end_line": 135,
+"start_byte": 3933,
+"end_byte": 3946,
+"cut": "block",
+"removed_text": "fprintf(f, \"{"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/minifb/src/android/AndroidMiniFB.c",
+"language": "c",
+"start_line": 287,
+"end_line": 287,
+"start_byte": 12388,
+"end_byte": 12403,
+"cut": "block",
+"removed_text": "window_data->is"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/cute_sync.h",
+"language": "c",
+"start_line": 460,
+"end_line": 460,
+"start_byte": 14126,
+"end_byte": 14145,
+"cut": "block",
+"removed_text": "return _Interlocked"
+},
+{
+"file": "/home/user/Desktop/gengin/machineLearning/tests/main.c",
+"language": "c",
+"start_line": 145,
+"end_line": 145,
+"start_byte": 6308,
+"end_byte": 6330,
+"cut": "block",
+"removed_text": "CL_Context_Destroy(ctx"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/linux_joystick.c",
+"language": "c",
+"start_line": 307,
+"end_line": 307,
+"start_byte": 8668,
+"end_byte": 8685,
+"cut": "block",
+"removed_text": "int _glfwPlatform"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_c2/cute_gl.h",
+"language": "c",
+"start_line": 1209,
+"end_line": 1212,
+"start_byte": 33721,
+"end_byte": 33726,
+"cut": "block",
+"removed_text": "}\n}\n\n"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_cpuinfo.h",
+"language": "c",
+"start_line": 23,
+"end_line": 23,
+"start_byte": 945,
+"end_byte": 953,
+"cut": "block",
+"removed_text": "*  \\file"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/wayland/generated/xdg-decoration-client-protocol.h",
+"language": "c",
+"start_line": 173,
+"end_line": 174,
+"start_byte": 6887,
+"end_byte": 6903,
+"cut": "block",
+"removed_text": "*/\nstatic inline"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/render/cpu/tile.c",
+"language": "c",
+"start_line": 59,
+"end_line": 59,
+"start_byte": 1192,
+"end_byte": 1199,
+"cut": "block",
+"removed_text": "if (y <"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_test_md5.h",
+"language": "c",
+"start_line": 118,
+"end_line": 118,
+"start_byte": 4406,
+"end_byte": 4420,
+"cut": "block",
+"removed_text": "void SDLTest_M"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/KHR/khrplatform.h",
+"language": "c",
+"start_line": 156,
+"end_line": 156,
+"start_byte": 6391,
+"end_byte": 6405,
+"cut": "block",
+"removed_text": "typedef uint32"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_video.h",
+"language": "c",
+"start_line": 344,
+"end_line": 345,
+"start_byte": 12258,
+"end_byte": 12272,
+"cut": "block",
+"removed_text": "*/\nextern DECL"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_endian.h",
+"language": "c",
+"start_line": 114,
+"end_line": 114,
+"start_byte": 3016,
+"end_byte": 3036,
+"cut": "block",
+"removed_text": "#elif defined(__GNUC"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/render/cpu/ray.c",
+"language": "c",
+"start_line": 1671,
+"end_line": 1673,
+"start_byte": 67344,
+"end_byte": 67353,
+"cut": "block",
+"removed_text": "}\n\n\tfor ("
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/minifb/src/wayland/generated/xdg-shell-client-protocol.h",
+"language": "c",
+"start_line": 363,
+"end_line": 363,
+"start_byte": 16229,
+"end_byte": 16250,
+"cut": "block",
+"removed_text": "* description) before"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/cSim/trainNN.c",
+"language": "c",
+"start_line": 147,
+"end_line": 147,
+"start_byte": 5933,
+"end_byte": 5943,
+"cut": "block",
+"removed_text": "for (int i"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/cSim/simulate.c",
+"language": "c",
+"start_line": 428,
+"end_line": 428,
+"start_byte": 15050,
+"end_byte": 15066,
+"cut": "block",
+"removed_text": "float velRight ="
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/ui/editor/editor.h",
+"language": "c",
+"start_line": 8,
+"end_line": 8,
+"start_byte": 171,
+"end_byte": 194,
+"cut": "block",
+"removed_text": "#include \"../../object/"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/wgl_context.c",
+"language": "c",
+"start_line": 276,
+"end_line": 276,
+"start_byte": 8645,
+"end_byte": 8661,
+"cut": "block",
+"removed_text": "// HACK: Disable"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_gl_and_tiled_and_spritebatch/SDL2/SDL_quit.h",
+"language": "c",
+"start_line": 14,
+"end_line": 14,
+"start_byte": 548,
+"end_byte": 568,
+"cut": "block",
+"removed_text": "claim that you wrote"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_quit.h",
+"language": "c",
+"start_line": 20,
+"end_line": 23,
+"start_byte": 936,
+"end_byte": 944,
+"cut": "block",
+"removed_text": "*/\n\n/**\n"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_mutex.h",
+"language": "c",
+"start_line": 11,
+"end_line": 11,
+"start_byte": 421,
+"end_byte": 436,
+"cut": "block",
+"removed_text": "freely, subject"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_c2/glfw/win32_window.c",
+"language": "c",
+"start_line": 247,
+"end_line": 247,
+"start_byte": 7033,
+"end_byte": 7054,
+"cut": "block",
+"removed_text": "ClientToScreen(window"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/close_code.h",
+"language": "c",
+"start_line": 13,
+"end_line": 13,
+"start_byte": 471,
+"end_byte": 484,
+"cut": "block",
+"removed_text": "1. The origin"
+},
+{
+"file": "/home/user/Desktop/gengin/deps/minifb/examples/dos/gdbstub.h",
+"language": "c",
+"start_line": 174,
+"end_line": 174,
+"start_byte": 4948,
+"end_byte": 4970,
+"cut": "block",
+"removed_text": "asm(\"_exception_return"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/deps/cute_headers/examples_cute_spritebatch/SDL2/SDL_system.h",
+"language": "c",
+"start_line": 97,
+"end_line": 97,
+"start_byte": 3426,
+"end_byte": 3447,
+"cut": "block",
+"removed_text": "This returns JNIEnv*,"
+},
+{
+"file": "/home/user/Desktop/gengin/tests/SampleSkyBox.h",
+"language": "c",
+"start_line": 133,
+"end_line": 133,
+"start_byte": 3934,
+"end_byte": 3947,
+"cut": "block",
+"removed_text": "// Extract ±1"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/tools/parseObj.go",
+"language": "go",
+"start_line": 572,
+"end_line": 572,
+"start_byte": 13840,
+"end_byte": 13849,
+"cut": "block",
+"removed_text": "for i := "
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/missiles.go",
+"language": "go",
+"start_line": 110,
+"end_line": 110,
+"start_byte": 3154,
+"end_byte": 3164,
+"cut": "block",
+"removed_text": "// NewAIM9"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/presets.go",
+"language": "go",
+"start_line": 865,
+"end_line": 865,
+"start_byte": 22051,
+"end_byte": 22069,
+"cut": "block",
+"removed_text": "verticalStabilizer"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cmd/main.go",
+"language": "go",
+"start_line": 21,
+"end_line": 21,
+"start_byte": 511,
+"end_byte": 525,
+"cut": "block",
+"removed_text": "{\"../simModels"
+},
+{
+"file": "/home/user/Desktop/gengin/tools/parseObj.go",
+"language": "go",
+"start_line": 96,
+"end_line": 97,
+"start_byte": 1796,
+"end_byte": 1810,
+"cut": "block",
+"removed_text": "}\n\treturn area"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/testPlanes.go",
+"language": "go",
+"start_line": 180,
+"end_line": 180,
+"start_byte": 5058,
+"end_byte": 5075,
+"cut": "block",
+"removed_text": "aspectRatio:     "
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/cmd/main.go",
+"language": "go",
+"start_line": 21,
+"end_line": 21,
+"start_byte": 511,
+"end_byte": 525,
+"cut": "block",
+"removed_text": "{\"../simModels"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/missiles.go",
+"language": "go",
+"start_line": 127,
+"end_line": 127,
+"start_byte": 3714,
+"end_byte": 3724,
+"cut": "block",
+"removed_text": "// NewAIM7"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/plane.go",
+"language": "go",
+"start_line": 204,
+"end_line": 207,
+"start_byte": 5139,
+"end_byte": 5144,
+"cut": "block",
+"removed_text": "}\n}\n\n"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/plane.go",
+"language": "go",
+"start_line": 24,
+"end_line": 26,
+"start_byte": 371,
+"end_byte": 380,
+"cut": "block",
+"removed_text": "}\n\nfunc ("
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/testPlanes.go",
+"language": "go",
+"start_line": 24,
+"end_line": 24,
+"start_byte": 588,
+"end_byte": 605,
+"cut": "block",
+"removed_text": "maxRotationAngle:"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/presets.go",
+"language": "go",
+"start_line": 710,
+"end_line": 711,
+"start_byte": 18309,
+"end_byte": 18323,
+"cut": "block",
+"removed_text": "return Plane{\n"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/tools/parseObj.go",
+"language": "go",
+"start_line": 1071,
+"end_line": 1071,
+"start_byte": 28430,
+"end_byte": 28438,
+"cut": "block",
+"removed_text": "Z: (norm"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/missiles.go",
+"language": "go",
+"start_line": 41,
+"end_line": 41,
+"start_byte": 1073,
+"end_byte": 1091,
+"cut": "block",
+"removed_text": "func missileName(s"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/presets.go",
+"language": "go",
+"start_line": 1340,
+"end_line": 1340,
+"start_byte": 33785,
+"end_byte": 33802,
+"cut": "block",
+"removed_text": "dragCoefficient: "
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cmd/main.go",
+"language": "go",
+"start_line": 26,
+"end_line": 26,
+"start_byte": 764,
+"end_byte": 778,
+"cut": "block",
+"removed_text": "{\"../simModels"
+},
+{
+"file": "/home/user/Desktop/gengin/tools/parseObj.go",
+"language": "go",
+"start_line": 128,
+"end_line": 129,
+"start_byte": 2611,
+"end_byte": 2630,
+"cut": "block",
+"removed_text": "}\n\treturn Normalize"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/testPlanes.go",
+"language": "go",
+"start_line": 161,
+"end_line": 161,
+"start_byte": 4537,
+"end_byte": 4554,
+"cut": "block",
+"removed_text": "dragCoefficient: "
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/cmd/main.go",
+"language": "go",
+"start_line": 49,
+"end_line": 49,
+"start_byte": 1507,
+"end_byte": 1521,
+"cut": "block",
+"removed_text": "{\"../simModels"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/missiles.go",
+"language": "go",
+"start_line": 57,
+"end_line": 57,
+"start_byte": 1529,
+"end_byte": 1542,
+"cut": "block",
+"removed_text": "m.DampingRoll"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/plane.go",
+"language": "go",
+"start_line": 60,
+"end_line": 60,
+"start_byte": 1296,
+"end_byte": 1318,
+"cut": "block",
+"removed_text": "minRotationAngle float"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/plane.go",
+"language": "go",
+"start_line": 202,
+"end_line": 202,
+"start_byte": 5088,
+"end_byte": 5099,
+"cut": "block",
+"removed_text": "stallAngle:"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/testPlanes.go",
+"language": "go",
+"start_line": 80,
+"end_line": 80,
+"start_byte": 2158,
+"end_byte": 2181,
+"cut": "block",
+"removed_text": "maxTrust:              "
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/presets.go",
+"language": "go",
+"start_line": 1243,
+"end_line": 1244,
+"start_byte": 31360,
+"end_byte": 31374,
+"cut": "block",
+"removed_text": "return Plane{\n"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/tools/parseObj.go",
+"language": "go",
+"start_line": 418,
+"end_line": 418,
+"start_byte": 9548,
+"end_byte": 9558,
+"cut": "block",
+"removed_text": "roughMap: "
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/missiles.go",
+"language": "go",
+"start_line": 110,
+"end_line": 110,
+"start_byte": 3154,
+"end_byte": 3164,
+"cut": "block",
+"removed_text": "// NewAIM9"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/presets.go",
+"language": "go",
+"start_line": 817,
+"end_line": 817,
+"start_byte": 20973,
+"end_byte": 20984,
+"cut": "block",
+"removed_text": "stallAngle:"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cmd/main.go",
+"language": "go",
+"start_line": 24,
+"end_line": 24,
+"start_byte": 662,
+"end_byte": 676,
+"cut": "block",
+"removed_text": "{\"../simModels"
+},
+{
+"file": "/home/user/Desktop/gengin/tools/parseObj.go",
+"language": "go",
+"start_line": 1028,
+"end_line": 1028,
+"start_byte": 27270,
+"end_byte": 27280,
+"cut": "block",
+"removed_text": "metallic: "
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/testPlanes.go",
+"language": "go",
+"start_line": 130,
+"end_line": 130,
+"start_byte": 3645,
+"end_byte": 3667,
+"cut": "block",
+"removed_text": "active:           true"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/cmd/main.go",
+"language": "go",
+"start_line": 22,
+"end_line": 22,
+"start_byte": 559,
+"end_byte": 573,
+"cut": "block",
+"removed_text": "{\"../simModels"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/missiles.go",
+"language": "go",
+"start_line": 146,
+"end_line": 146,
+"start_byte": 4262,
+"end_byte": 4272,
+"cut": "block",
+"removed_text": "// NewAIM1"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/plane.go",
+"language": "go",
+"start_line": 286,
+"end_line": 286,
+"start_byte": 7384,
+"end_byte": 7396,
+"cut": "block",
+"removed_text": "copy(bytes[4"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/plane.go",
+"language": "go",
+"start_line": 117,
+"end_line": 117,
+"start_byte": 3102,
+"end_byte": 3119,
+"cut": "block",
+"removed_text": "minRotationAngle:"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/testPlanes.go",
+"language": "go",
+"start_line": 103,
+"end_line": 103,
+"start_byte": 2884,
+"end_byte": 2902,
+"cut": "block",
+"removed_text": "verticalStabilizer"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/presets.go",
+"language": "go",
+"start_line": 838,
+"end_line": 840,
+"start_byte": 21487,
+"end_byte": 21503,
+"cut": "block",
+"removed_text": "}\n\n\treturn Plane"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/tools/parseObj.go",
+"language": "go",
+"start_line": 940,
+"end_line": 940,
+"start_byte": 24886,
+"end_byte": 24909,
+"cut": "block",
+"removed_text": "parts := strings.Fields"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/missiles.go",
+"language": "go",
+"start_line": 30,
+"end_line": 30,
+"start_byte": 830,
+"end_byte": 844,
+"cut": "block",
+"removed_text": "BackArea, Back"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/presets.go",
+"language": "go",
+"start_line": 1307,
+"end_line": 1307,
+"start_byte": 32878,
+"end_byte": 32886,
+"cut": "block",
+"removed_text": "// NewF1"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cmd/main.go",
+"language": "go",
+"start_line": 38,
+"end_line": 38,
+"start_byte": 1177,
+"end_byte": 1195,
+"cut": "block",
+"removed_text": "fmt.Printf(\"export"
+},
+{
+"file": "/home/user/Desktop/gengin/tools/parseObj.go",
+"language": "go",
+"start_line": 1125,
+"end_line": 1125,
+"start_byte": 30074,
+"end_byte": 30084,
+"cut": "block",
+"removed_text": "if len(fn)"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/testPlanes.go",
+"language": "go",
+"start_line": 137,
+"end_line": 137,
+"start_byte": 3812,
+"end_byte": 3835,
+"cut": "block",
+"removed_text": "burnRate:              "
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/cmd/main.go",
+"language": "go",
+"start_line": 39,
+"end_line": 41,
+"start_byte": 1226,
+"end_byte": 1234,
+"cut": "block",
+"removed_text": "}\n\n\tmiss"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/missiles.go",
+"language": "go",
+"start_line": 90,
+"end_line": 90,
+"start_byte": 2717,
+"end_byte": 2725,
+"cut": "block",
+"removed_text": "CnAlpha:"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/plane.go",
+"language": "go",
+"start_line": 319,
+"end_line": 320,
+"start_byte": 8219,
+"end_byte": 8237,
+"cut": "block",
+"removed_text": "// Write rotation\n"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/plane.go",
+"language": "go",
+"start_line": 260,
+"end_line": 262,
+"start_byte": 6674,
+"end_byte": 6687,
+"cut": "block",
+"removed_text": "}\n\nfunc float"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/testPlanes.go",
+"language": "go",
+"start_line": 68,
+"end_line": 68,
+"start_byte": 1885,
+"end_byte": 1902,
+"cut": "block",
+"removed_text": "maxRotationAngle:"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/presets.go",
+"language": "go",
+"start_line": 1078,
+"end_line": 1078,
+"start_byte": 27347,
+"end_byte": 27364,
+"cut": "block",
+"removed_text": "aspectRatio:     "
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/tools/parseObj.go",
+"language": "go",
+"start_line": 568,
+"end_line": 569,
+"start_byte": 13769,
+"end_byte": 13781,
+"cut": "block",
+"removed_text": "return nil\n\t"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/missiles.go",
+"language": "go",
+"start_line": 33,
+"end_line": 34,
+"start_byte": 956,
+"end_byte": 971,
+"cut": "block",
+"removed_text": "StageCount int\n"
+},
+{
+"file": "/home/user/Desktop/gengin/simulation/presets.go",
+"language": "go",
+"start_line": 105,
+"end_line": 105,
+"start_byte": 2969,
+"end_byte": 2981,
+"cut": "block",
+"removed_text": "rightAileron"
+},
+{
+"file": "/home/user/Desktop/gengin/llmOpt/gengin/simulation/cmd/main.go",
+"language": "go",
+"start_line": 10,
+"end_line": 10,
+"start_byte": 68,
+"end_byte": 86,
+"cut": "block",
+"removed_text": "planes := []struct"
+},
+{
+"file": "/home/user/Desktop/gengin/tools/parseObj.go",
+"language": "go",
+"start_line": 902,
+"end_line": 904,
+"start_byte": 24003,
+"end_byte": 24020,
+"cut": "block",
+"removed_text": "}\n\n\treturn loaded"
+}
+]

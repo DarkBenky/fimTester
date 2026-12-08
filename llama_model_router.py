@@ -1328,6 +1328,8 @@ class Handler(BaseHTTPRequestHandler):
 
         The answer is read before it is sent so a failure can still fall through
         to qwen4; relay_local streams and cannot be retried once it answered.
+        A timeout returns status 0 instead of raising, otherwise the exception
+        escapes the loop and the client gets a 502 with no fallback.
         """
         connection = http.client.HTTPConnection(HOST, FIM_PORT, timeout=INFILL_ORNITH_TIMEOUT_S)
         try:
@@ -1335,6 +1337,8 @@ class Handler(BaseHTTPRequestHandler):
             response = connection.getresponse()
             raw = response.read()
             status = response.status
+        except (OSError, http.client.HTTPException):
+            return 0, b""
         finally:
             connection.close()
         if status == 200:

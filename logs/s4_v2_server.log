@@ -1,0 +1,42 @@
+0.00.067.629 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.067.885 W srv  llama_server: -----------------
+0.00.067.887 W srv  llama_server: CORS is set to allow all origins ('*') and no API key is set
+0.00.067.887 W srv  llama_server: this can be a security risk (cross-origin attacks)
+0.00.067.888 W srv  llama_server: more info: https://github.com/ggml-org/llama.cpp/pull/25655
+0.00.067.888 W srv  llama_server: -----------------
+0.00.069.137 I srv    load_model: loading model '/media/user/2TB/huggingface_cache/hub/models--ornith-ai--Ornith-1.5-9B-GGUF/snapshots/abdd624b12ebf020b767fff532ff44fe552b28c3/Ornith-1.5-9B-Q5_K_M.gguf'
+0.00.878.219 W model has unused tensor blk.32.attn_norm.weight (size = 16384 bytes) -- ignoring
+0.00.878.225 W model has unused tensor blk.32.post_attention_norm.weight (size = 16384 bytes) -- ignoring
+0.00.878.230 W model has unused tensor blk.32.attn_q.weight (size = 23068672 bytes) -- ignoring
+0.00.878.232 W model has unused tensor blk.32.attn_k.weight (size = 2883584 bytes) -- ignoring
+0.00.878.235 W model has unused tensor blk.32.attn_v.weight (size = 3440640 bytes) -- ignoring
+0.00.878.242 W model has unused tensor blk.32.attn_output.weight (size = 11534336 bytes) -- ignoring
+0.00.878.244 W model has unused tensor blk.32.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.878.247 W model has unused tensor blk.32.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.878.249 W model has unused tensor blk.32.ffn_gate.weight (size = 34603008 bytes) -- ignoring
+0.00.878.251 W model has unused tensor blk.32.ffn_down.weight (size = 41287680 bytes) -- ignoring
+0.00.878.253 W model has unused tensor blk.32.ffn_up.weight (size = 34603008 bytes) -- ignoring
+0.00.878.256 W model has unused tensor blk.32.nextn.eh_proj.weight (size = 23068672 bytes) -- ignoring
+0.00.878.259 W model has unused tensor blk.32.nextn.enorm.weight (size = 16384 bytes) -- ignoring
+0.00.878.261 W model has unused tensor blk.32.nextn.hnorm.weight (size = 16384 bytes) -- ignoring
+0.00.878.268 W model has unused tensor blk.32.nextn.shared_head_norm.weight (size = 16384 bytes) -- ignoring
+0.01.515.062 I cmn          init: llama threadpool init, n_threads = 16
+0.01.640.374 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 32768, kv_unified = 'false'
+0.01.643.773 I srv          init: chat template supports preserving reasoning, consider enabling it via --reasoning-preserve
+0.01.643.790 I srv  llama_server: model loaded
+0.01.643.792 I srv  llama_server: listening on http://127.0.0.1:8051
+0.02.421.806 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+0.02.421.826 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.04.736.412 I slot print_timing: id  0 | task 0 | prompt eval time =     911.50 ms /  2056 tokens (    0.44 ms per token,  2255.63 tokens per second)
+0.04.736.415 I slot print_timing: id  0 | task 0 |        eval time =    1403.08 ms /   112 tokens (   12.64 ms per token,    79.11 tokens per second)
+0.04.736.415 I slot print_timing: id  0 | task 0 |       total time =    2314.57 ms /  2168 tokens
+0.04.736.416 I slot print_timing: id  0 | task 0 |    graphs reused =        112
+0.04.736.485 I slot      release: id  0 | task 0 | stop processing: n_tokens = 2167, truncated = 0
+0.04.770.794 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 17806497543
+0.04.770.817 I slot launch_slot_: id  0 | task 118 | processing task, is_child = 0
+0.05.655.297 I slot print_timing: id  0 | task 118 | prompt eval time =     839.21 ms /  2056 tokens (    0.41 ms per token,  2449.93 tokens per second)
+0.05.655.300 I slot print_timing: id  0 | task 118 |        eval time =      45.26 ms /     4 tokens (   15.09 ms per token,    66.29 tokens per second)
+0.05.655.301 I slot print_timing: id  0 | task 118 |       total time =     884.47 ms /  2060 tokens
+0.05.655.301 I slot print_timing: id  0 | task 118 |    graphs reused =        115
+0.05.655.393 I slot      release: id  0 | task 118 | stop processing: n_tokens = 2059, truncated = 0
+30.24.642.390 I srv    operator(): operator(): cleaning up before exit...

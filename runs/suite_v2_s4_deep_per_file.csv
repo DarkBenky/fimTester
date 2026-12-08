@@ -1,0 +1,12 @@
+model,mode,file,language,samples,exact_match,avg_similarity_char,syntax_valid,errors,cost_usd
+ornith-q5-v2,fim,/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/main.py,python,8,0.125,0.6245577050018496,0.0,0,
+ornith-q5-v2,fim,/home/user/Desktop/gengin/llmOpt/gengin/llmOpt/supervisor.py,python,8,0.0,0.32238977451897843,0.0,0,
+ornith-q5-v2,fim,/home/user/Desktop/gengin/llmOpt/gengin/machineLearning/generateKernel.py,python,8,0.0,0.3592531505444119,0.0,0,
+ornith-q5-v2,fim,/home/user/Desktop/gengin/llmOpt/gengin/machineLearning/kernelGen.h,c,8,0.25,0.7922623774889315,0.0,0,
+ornith-q5-v2,fim,/home/user/Desktop/gengin/llmOpt/gengin/render/cpu/AO.h,c,8,0.375,0.6919126945433061,0.0,0,
+ornith-q5-v2,fim,/home/user/Desktop/gengin/llmOpt/gengin/render/cpu/ray.c,c,7,0.14285714285714285,0.4273774773545642,0.0,0,
+ornith-q5-v2,fim,/home/user/Desktop/gengin/llmOpt/main.py,python,8,0.125,0.46376529024286944,0.0,0,
+ornith-q5-v2,fim,/home/user/Desktop/gengin/llmOpt/supervisor.py,python,8,0.0,0.24103306116737622,0.0,0,
+ornith-q5-v2,fim,/home/user/Desktop/gengin/machineLearning/kernelGen.h,c,1,0.0,0.661037394451146,0.0,0,
+ornith-q5-v2,fim,/home/user/Desktop/gengin/object/object.c,c,8,0.125,0.6914036508222804,0.0,0,
+ornith-q5-v2,fim,/home/user/Desktop/gengin/render/cpu/AO.h,c,8,0.125,0.6179407238787586,0.0,0,

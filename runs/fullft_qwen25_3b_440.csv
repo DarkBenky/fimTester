@@ -1,0 +1,2 @@
+model,mode,samples,ok,unsupported,errors,error_rate,exact_match,exact_match_norm,avg_similarity_char,avg_similarity_token,syntax_valid,avg_latency_ms,median_latency_ms,p95_latency_ms,avg_ttft_ms,total_prompt_tokens,total_completion_tokens,total_cost_usd,avg_judge_score
+qwen25-3b-fullft,fim,440,440,0,0,0.0,0.0022727272727272726,0.0022727272727272726,0.0968554690795378,0.056200149844761564,0.0,616.3957277999791,456.3775139995414,1733.1196539998928,616.384084247668,0,0,,

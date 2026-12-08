@@ -1,0 +1,2 @@
+model,mode,samples,ok,unsupported,errors,error_rate,exact_match,exact_match_norm,avg_similarity_char,avg_similarity_token,syntax_valid,avg_latency_ms,median_latency_ms,p95_latency_ms,avg_ttft_ms,total_prompt_tokens,total_completion_tokens,total_cost_usd,avg_judge_score
+coder15b-wd-fullft,fim,440,440,0,0,0.0,0.14772727272727273,0.18181818181818182,0.5677150880951441,0.5462800315048578,0.0,457.08310836124923,367.51216250013385,1141.235384002357,457.07194614997206,0,0,,

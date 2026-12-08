@@ -1,0 +1,30 @@
+0.00.062.342 E ggml_cuda_init: failed to initialize CUDA: no CUDA-capable device is detected
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.063.260 I srv  llama_server: initializing ...
+0.00.063.264 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.064.307 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.067.912 I srv    load_model: loading model '/media/user/2TB/fullft-coder3b-q5_k_m.gguf'
+0.00.241.582 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.396.992 I cmn          init: llama threadpool init, n_threads = 16
+0.00.570.248 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 8192, kv_unified = 'false'
+0.00.572.346 I srv  server_run_i: model loaded
+0.00.572.382 I srv  server_on_li: listening on http://127.0.0.1:8058
+0.18.863.606 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.18.863.625 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.22.581.088 I slot print_timing: id  0 | task 0 | prompt eval time =     155.91 ms /    27 tokens (    5.77 ms per token,   173.18 tokens per second)
+0.22.581.091 I slot print_timing: id  0 | task 0 |        eval time =    3561.54 ms /    64 tokens (   56.53 ms per token,    17.69 tokens per second)
+0.22.581.092 I slot print_timing: id  0 | task 0 |       total time =    3717.45 ms /    91 tokens
+0.22.581.093 I slot print_timing: id  0 | task 0 |    graphs reused =         63
+0.22.581.093 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.22.581.106 I slot      release: id  0 | task 0 | stop processing: n_tokens = 90, truncated = 0
+0.22.582.189 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.300
+0.22.583.807 I slot launch_slot_: id  0 | task 65 | processing task, is_child = 0
+0.26.244.514 I slot print_timing: id  0 | task 65 | prompt eval time =     144.84 ms /    27 tokens (    5.36 ms per token,   186.41 tokens per second)
+0.26.244.519 I slot print_timing: id  0 | task 65 |        eval time =    3515.85 ms /    64 tokens (   55.81 ms per token,    17.92 tokens per second)
+0.26.244.519 I slot print_timing: id  0 | task 65 |       total time =    3660.69 ms /    91 tokens
+0.26.244.520 I slot print_timing: id  0 | task 65 |    graphs reused =        125
+0.26.244.520 I slot print_timing: id  0 | task 65 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.26.244.539 I slot      release: id  0 | task 65 | stop processing: n_tokens = 90, truncated = 0
+0.42.196.373 I srv    operator(): operator(): cleaning up before exit...

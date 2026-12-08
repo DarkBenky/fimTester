@@ -1,0 +1,2 @@
+model,mode,samples,ok,unsupported,errors,error_rate,exact_match,exact_match_norm,avg_similarity_char,avg_similarity_token,syntax_valid,avg_latency_ms,median_latency_ms,p95_latency_ms,avg_ttft_ms,total_prompt_tokens,total_completion_tokens,total_cost_usd,avg_judge_score
+ornith-q5-v3,fim,400,400,0,0,0.0,0.0,0.0,0.2746782144293596,0.3146298829792701,0.0,1657.5718871599931,1842.5663634998273,2310.0361010001507,1657.560562824974,0,0,,1.6725

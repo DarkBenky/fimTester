@@ -1,0 +1,2 @@
+model,mode,samples,ok,unsupported,errors,error_rate,exact_match,exact_match_norm,avg_similarity_char,avg_similarity_token,syntax_valid,avg_latency_ms,median_latency_ms,p95_latency_ms,avg_ttft_ms,total_prompt_tokens,total_completion_tokens,total_cost_usd,avg_judge_score
+ornith-lora-mtp,fim,440,440,0,0,0.0,0.16590909090909092,0.20454545454545456,0.5607588629056716,0.5375692346760308,0.0,925.1610623112687,950.6340170009935,1724.4421550058178,925.1496909454462,0,0,,

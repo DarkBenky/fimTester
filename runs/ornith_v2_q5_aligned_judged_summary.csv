@@ -1,0 +1,2 @@
+model,mode,samples,ok,unsupported,errors,error_rate,exact_match,exact_match_norm,avg_similarity_char,avg_similarity_token,syntax_valid,avg_latency_ms,median_latency_ms,p95_latency_ms,avg_ttft_ms,total_prompt_tokens,total_completion_tokens,total_cost_usd,avg_judge_score
+ornith-q5-lora-v2,fim,434,434,0,0,0.0,0.23271889400921658,0.27880184331797236,0.6195326764788868,0.6022539830089645,0.0,1034.4991118985959,894.7639180005353,2245.4011929985427,1034.4873335184923,0,0,,5.036951501154735

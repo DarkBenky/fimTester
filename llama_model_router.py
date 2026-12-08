@@ -133,6 +133,7 @@ INFILL_SUFFIX_CHARS = max(200, _env_int("ROUTER_INFILL_SUFFIX_CHARS", 1200))
 INFILL_MAX_TOKENS = max(16, _env_int("ROUTER_INFILL_MAX_TOKENS", 160))
 # Ornith answers FIM in ~0.9 s median; past this it is not a keystroke any more
 INFILL_ORNITH_TIMEOUT_S = max(2.0, _env_float("ROUTER_INFILL_ORNITH_TIMEOUT_S", 8.0))
+ORNITH_MODEL = os.environ.get("ORNITH_MODEL", "ornith-1.5-9b").strip()
 # off by default: reasoning in a keystroke path costs seconds and buys nothing on
 # a completion. The switch exists so the same code path can be measured with it on.
 INFILL_THINKING = os.environ.get("ROUTER_INFILL_THINKING", "0").strip().lower() in {"1", "true", "yes"}
@@ -450,6 +451,26 @@ def mergePromptLine(body: bytes, request_obj: Any) -> bytes:
     merged["input_prefix"] = str(merged.get("input_prefix") or "") + str(prompt)
     merged["prompt"] = ""
     return json.dumps(merged).encode("utf-8")
+
+
+def infillUsage(raw: bytes) -> bytes:
+    """Add the usage block that llama.cpp /infill omits.
+
+    The reply carries tokens_evaluated and tokens_predicted instead, so without
+    this the dashboard row for an Ornith completion shows zero input, zero output
+    and no tps, even though the answer was served.
+    """
+    payload = parse_json(raw)
+    if not isinstance(payload, dict) or payload.get("usage"):
+        return raw
+    prompt = payload.get("tokens_evaluated")
+    output = payload.get("tokens_predicted")
+    if not isinstance(prompt, int) and not isinstance(output, int):
+        return raw
+    payload["usage"] = {"prompt_tokens": int(prompt or 0),
+                        "completion_tokens": int(output or 0),
+                        "total_tokens": int(prompt or 0) + int(output or 0)}
+    return json.dumps(payload).encode("utf-8")
 
 
 def callSignature(call: dict) -> tuple[str, str]:
@@ -1342,6 +1363,7 @@ class Handler(BaseHTTPRequestHandler):
         finally:
             connection.close()
         if status == 200:
+            raw = infillUsage(raw)
             capture.feed_response(raw)
             self.respond(status, raw, {"content-type": "application/json"})
         return status, raw
@@ -1680,6 +1702,9 @@ class Handler(BaseHTTPRequestHandler):
                 if reason == "infill":
                     route = "local-qwen4"
                     served_model = QWEN4_MODEL
+                elif reason == "infill-ornith":
+                    route = "local-fast"
+                    served_model = ORNITH_MODEL
                 if infill_wait:
                     record["wait_ms"] = infill_wait
             elif path == "/v1/completions":

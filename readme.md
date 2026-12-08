@@ -8,6 +8,8 @@ configs/ suite_config_* profiles      archive/  backups
 llama_model_router.py, router_dashboard.py, dashboard.html   live router on :8013
 ```
 
+Routing rules and the planned FIM order: [ROUTER_PLAN.md](ROUTER_PLAN.md)
+
 # TODOs
 - [x] for each model test / check what fim format to use maybe test few samples for each model eval whitch is best then update config with fim fomat 
 
